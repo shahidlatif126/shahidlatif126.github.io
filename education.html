@@ -1,0 +1,19 @@
+---
+layout: default
+title: Education
+permalink: /education/
+---
+<section class="page" aria-labelledby="page-title">
+  <div class="container">
+    <header class="page__head">
+      <p class="eyebrow eyebrow--accent">Academic background</p>
+      <h1 id="page-title" class="page__title">Education</h1>
+    </header>
+
+    <ol class="timeline">
+      {% for d in site.data.education %}
+        {% include entry.html item=d title=d.degree %}
+      {% endfor %}
+    </ol>
+  </div>
+</section>

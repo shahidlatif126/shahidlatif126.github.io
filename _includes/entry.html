@@ -1,0 +1,30 @@
+{% comment %}
+  One timeline card: logo on the left, title and dates, institution, location, bullet points.
+  Used by the Education page (and later by Experience).
+  Pass: item = one entry from a _data file, title = the heading text.
+{% endcomment %}
+{% assign it = include.item %}
+<li class="timeline__item">
+  <article class="entry">
+    <a class="entry__logo" href="{{ it.url }}" target="_blank" rel="noopener" aria-label="{{ it.institution }} website">
+      <img src="{{ '/assets/logos/institutions/' | append: it.logo | relative_url }}" alt="{{ it.institution }} logo" loading="lazy">
+    </a>
+    <div class="entry__body">
+      <div class="entry__top">
+        <h2 class="entry__title">{{ include.title }}</h2>
+        <span class="entry__dates">{% include icon.html name="calendar" %}{{ it.dates }}</span>
+      </div>
+      <p class="entry__org"><strong>{{ it.institution }}</strong>{% if it.unit %} · {{ it.unit }}{% endif %}</p>
+      <p class="entry__meta">
+        <span>{% include icon.html name="pin" %}{{ it.location }}</span>
+        {% if it.current %}<span class="tag tag--current">Current</span>{% endif %}
+        {% if it.note %}<span class="tag">{{ it.note }}</span>{% endif %}
+      </p>
+      {% if it.points %}
+      <ul class="entry__points">
+        {% for pt in it.points %}<li>{{ pt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </article>
+</li>

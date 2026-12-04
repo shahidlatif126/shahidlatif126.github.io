@@ -1,23 +1,26 @@
-# Menu links in the top bar.
-# A link only appears once its section exists: change ready: false to ready: true.
-- label: About
-  url: "#top"
+# Tabs in the top menu, in order. Each one is a separate page.
+# A tab only appears once its page exists: change ready: false to ready: true.
+- label: Home
+  url: /
   ready: true
+- label: Education
+  url: /education/
+  ready: true
+- label: Experience
+  url: /experience/
+  ready: false
 - label: Research
-  url: "#research"
+  url: /research/
   ready: false
 - label: Publications
-  url: "#publications"
+  url: /publications/
   ready: false
 - label: Projects
-  url: "#projects"
+  url: /projects/
   ready: false
-- label: Experience & Education
-  url: "#experience"
-  ready: true
 - label: Talks
-  url: "#talks"
+  url: /talks/
   ready: false
 - label: Contact
-  url: "#contact"
+  url: /contact/
   ready: false

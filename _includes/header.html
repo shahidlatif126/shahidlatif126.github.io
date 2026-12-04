@@ -14,7 +14,7 @@
 
     {% if nav_ready.size > 0 %}
     <nav class="nav" aria-label="Main">
-      {% for item in nav_ready %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}
+      {% for item in nav_ready %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="is-active" aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
     </nav>
     {% endif %}
 
@@ -35,7 +35,7 @@
   </div>
   {% if nav_ready.size > 0 %}
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
-    {% for item in nav_ready %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}
+    {% for item in nav_ready %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="is-active" aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
     {% if cv_file %}<a href="{{ p.cv | relative_url }}" download>Download CV</a>{% endif %}
   </nav>
   {% endif %}

@@ -69,37 +69,4 @@
     }, { threshold: 0.4 });
     counters.forEach(function (c) { io.observe(c); });
   }
-  /* 5. Tabs (Experience / Education). Arrow keys move between tabs;
-        a link to #education opens the Education tab. */
-  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
-    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
-    function select(tab, focus) {
-      tabs.forEach(function (t) {
-        var on = t === tab;
-        t.setAttribute('aria-selected', String(on));
-        t.tabIndex = on ? 0 : -1;
-        var panel = document.getElementById(t.getAttribute('aria-controls'));
-        if (panel) panel.hidden = !on;
-      });
-      if (focus) tab.focus();
-    }
-    tabs.forEach(function (t, i) {
-      t.addEventListener('click', function () { select(t, false); });
-      t.addEventListener('keydown', function (e) {
-        var k = e.key, n = null;
-        if (k === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
-        else if (k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
-        else if (k === 'Home') n = tabs[0];
-        else if (k === 'End') n = tabs[tabs.length - 1];
-        if (n) { e.preventDefault(); select(n, true); }
-      });
-    });
-    function fromHash() {
-      var id = (location.hash || '').slice(1);
-      var match = tabs.filter(function (t) { return t.id === 'tab-' + id; })[0];
-      if (match) { select(match, false); match.scrollIntoView({ block: 'center' }); }
-    }
-    window.addEventListener('hashchange', fromHash);
-    fromHash();
-  });
 })();

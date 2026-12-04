@@ -36,12 +36,19 @@ name, role, professional summary, badges, profile links, key numbers and current
 
 If something is mistyped, GitHub emails you, and the previous version of the site stays online.
 
-## Add a job or a degree
+## Pages and the top menu
 
-Open `_data/experience.yml` (jobs) or `_data/education.yml` (degrees) on GitHub and click the pencil icon.
-Copy one whole block, from `- role:` (or `- degree:`) down to the line before the next `-`, paste it at the top,
-and change the text. To add a new university logo, upload it to `assets/logos/institutions/` and put its file
-name after `logo:`. Click **Commit changes**.
+Each tab in the top menu is a separate page: **Home** (`index.html`) and **Education** (`education.html`, at `/education/`).
+More tabs are listed in `_data/navigation.yml`. Each one appears when its page is built and set to `ready: true`.
+
+## Add a degree
+
+Open `_data/education.yml` on GitHub and click the pencil icon. Copy one whole block, from `- degree:` down to
+the line before the next `- degree:`, paste it at the top, and change the text. To add a new university logo,
+upload it to `assets/logos/institutions/` and put its file name after `logo:`. Every logo is shown at the
+same height automatically. Click **Commit changes**.
+
+`_data/experience.yml` already holds your four jobs, ready for when the Experience tab is added.
 
 ## Folder guide
 
@@ -49,15 +56,16 @@ name after `logo:`. Click **Commit changes**.
 | --- | --- |
 | `_config.yml` | Site title, description, address |
 | `_data/profile.yml` | Your profile content |
-| `_data/experience.yml` | Professional experience (newest first) |
+| `_data/experience.yml` | Professional experience (saved for the future Experience tab) |
 | `_data/education.yml` | Education (newest first) |
-| `_data/navigation.yml` | Menu links (each appears when its section is built) |
-| `_includes/` | Page sections: `header.html`, `hero.html`, `experience.html`, `footer.html`, `icon.html` |
+| `_data/navigation.yml` | Tabs in the top menu (each appears when its page is built) |
+| `index.html`, `education.html` | The Home and Education pages |
+| `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |
 | `assets/css/main.css` | Colours, fonts and layout |
-| `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers, tabs |
+| `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers |
 | `assets/img/` | Your profile photo |
 
 ## Credits
