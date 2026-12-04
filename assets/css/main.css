@@ -85,9 +85,13 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 .topbar__inner { display: flex; align-items: center; gap: 24px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; }
 .brand__mark { width: 34px; height: auto; }
-.brand__text { display: flex; flex-direction: column; line-height: 1.2; }
-.brand__name { font-family: var(--font-head); font-weight: 700; font-size: 18px; color: var(--heading); }
-.brand__sub { font-size: 12px; color: var(--muted); }
+/* Name lettering in the bar: hidden while the big logo is on screen, fades in after */
+.brand__name { opacity: 0; transform: translateY(4px); transition: opacity .3s, transform .3s; }
+.brand__name img { height: 22px; width: auto; }
+.brand__name .logo-light { display: block; }
+[data-theme="dark"] .brand__name .logo-light { display: none; }
+[data-theme="dark"] .brand__name .logo-dark { display: block; }
+.topbar.show-name .brand__name { opacity: 1; transform: none; }
 .nav { display: flex; gap: 26px; font-size: 14px; font-weight: 500; }
 .nav a:hover, .mobile-nav a:hover { color: var(--accent-text); }
 .topbar__actions { display: flex; align-items: center; gap: 8px; }
@@ -126,7 +130,14 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 
 /* ---------- Hero ---------- */
 .hero { padding: 64px 0 56px; }
-.hero__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.hero__grid {
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  grid-template-areas: "head visual" "body visual";
+  column-gap: 64px; align-items: start;
+}
+.hero__head { grid-area: head; }
+.hero__body { grid-area: body; }
+.hero__visual { grid-area: visual; }
 .hero__logo { margin: 0 0 8px; max-width: 600px; }
 .hero__logo img { width: 100%; }
 .logo-dark, .logo-compact, .hero__tagline { display: none; }
@@ -136,14 +147,10 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .hero__role { margin: 24px 0 0; font-size: 18px; line-height: 1.5; color: var(--heading); }
-.hero__rotator { margin: 14px 0 0; font-size: 18px; color: var(--muted); }
-.rotator {
-  color: var(--accent-text); font-weight: 600;
-  border-bottom: 2px solid var(--teal);
-  display: inline-block; transition: opacity .35s, transform .35s;
-}
-.rotator.is-out { opacity: 0; transform: translateY(6px); }
-.hero__summary { margin: 18px 0 0; max-width: 600px; color: var(--muted); line-height: 1.65; }
+.hero__bio { margin-top: 26px; max-width: 640px; }
+.hero__bio p { margin: 0 0 14px; color: var(--text); line-height: 1.7; text-align: left; }
+.hero__bio p:last-child { margin-bottom: 0; }
+.eyebrow--bio { margin: 0 0 10px !important; color: var(--accent-text) !important; }
 
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .badge {
@@ -177,7 +184,8 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 .link-pill--email:hover .ic { color: var(--teal); }
 
 /* Photo side */
-.hero__visual { position: relative; width: 100%; max-width: 400px; margin: 0 auto; }
+.hero__visual { position: relative; width: 100%; max-width: 400px; margin: 0 auto; top: 0; }
+@media (min-width: 921px) { .hero__visual { position: sticky; top: 100px; } }
 .photo {
   position: relative; aspect-ratio: 4 / 5; border-radius: 28px; overflow: hidden;
   background: var(--photo); border: 1px solid var(--border);
@@ -225,7 +233,8 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
   .menu-btn { display: inline-flex; }
   .mobile-nav { padding: 8px 20px 20px; }
   .hero { padding: 40px 0 40px; }
-  .hero__grid { grid-template-columns: minmax(0, 1fr); gap: 56px; }
+  .hero__grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "visual" "body"; row-gap: 0; }
+  .hero__visual { margin: 36px auto 64px; }
   .hero__visual { max-width: 340px; }
   .chip--location { right: -6px; }
   .project-card { left: -8px; right: 8px; }
@@ -242,7 +251,8 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
   .hero__tagline { display: block; }
 }
 @media (max-width: 420px) {
-  .hero__role, .hero__rotator { font-size: 16px; }
+  .hero__role { font-size: 16px; }
+  .hero__bio p { font-size: 15px; }
   .btn { height: 46px; padding: 0 18px; }
 }
 

@@ -5,7 +5,7 @@
   <div class="container">
     <div class="hero__grid">
 
-      <div class="hero__text">
+      <div class="hero__head">
         <h1 id="hero-title" class="hero__logo">
           <span class="visually-hidden">{{ p.name }}: AI for Cybersecurity, Federated Learning, IIoT</span>
           <!-- Full logo on larger screens -->
@@ -19,11 +19,30 @@
 
         <p class="hero__role"><strong>{{ p.role }}</strong>, {{ p.department }}<br>{{ p.institution }}, {{ p.location }}</p>
 
-        <p class="hero__rotator">Researching
-          <span class="rotator" data-words='{{ p.research_words | jsonify }}'>{{ p.research_words | first }}</span>
-        </p>
+      </div>
 
-        <p class="hero__summary">{{ p.summary }}</p>
+      <div class="hero__visual">
+        <div class="photo">
+          {% if photo_file %}
+            <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" loading="eager">
+          {% else %}
+            <img class="photo__fallback" src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt="" width="292" height="354">
+          {% endif %}
+        </div>
+        <div class="chip chip--location">{% include icon.html name="pin" %}{{ p.location }}</div>
+        <div class="project-card">
+          <p class="project-card__label">{{ p.current_project.label }}</p>
+          <p class="project-card__title">{{ p.current_project.title }}</p>
+          <p class="project-card__meta">{{ p.current_project.partners }}</p>
+        </div>
+      </div>
+
+      <div class="hero__body">
+        <div class="hero__bio">
+          <p class="eyebrow eyebrow--bio">{{ p.summary_title }}</p>
+          {% for para in p.biography %}<p>{{ para }}</p>
+          {% endfor %}
+        </div>
 
         <ul class="badges" aria-label="Roles and awards">
           {% for b in p.badges %}
@@ -49,22 +68,6 @@
           </li>
           {% endfor %}
         </ul>
-      </div>
-
-      <div class="hero__visual">
-        <div class="photo">
-          {% if photo_file %}
-            <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" loading="eager">
-          {% else %}
-            <img class="photo__fallback" src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt="" width="292" height="354">
-          {% endif %}
-        </div>
-        <div class="chip chip--location">{% include icon.html name="pin" %}{{ p.location }}</div>
-        <div class="project-card">
-          <p class="project-card__label">{{ p.current_project.label }}</p>
-          <p class="project-card__title">{{ p.current_project.title }}</p>
-          <p class="project-card__meta">{{ p.current_project.partners }}</p>
-        </div>
       </div>
     </div>
 

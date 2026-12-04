@@ -17,20 +17,18 @@ Built with Jekyll, which GitHub Pages runs for free. There is nothing to install
 
 Your existing tools (FedSim Studio, FedSim PET Lab) keep their current addresses.
 
-## Add your photo and CV
+## Your photo and CV
 
-| What | Upload to | File name |
-| --- | --- | --- |
-| Profile photo (portrait, about 800 × 1000 px) | `assets/img/` | `profile.jpg` |
-| CV | `cv/` | `Shahid_Latif_CV.pdf` |
+Your photo is already included (`assets/img/profile.jpg`). To change it, upload a new portrait
+(about 800 × 1000 px) with the same name.
 
-Open the folder on GitHub, click **Add file → Upload files**, then **Commit changes**.
-The photo replaces the logo placeholder and the **Download CV** buttons appear automatically.
+To add your CV, open the `cv` folder on GitHub, click **Add file → Upload files**, upload it as
+**`Shahid_Latif_CV.pdf`**, then **Commit changes**. The **Download CV** buttons appear automatically.
 
 ## Update your details
 
 Everything at the top of the page comes from **`_data/profile.yml`**:
-name, role, summary, badges, profile links, key numbers and current project.
+name, role, professional summary, badges, profile links, key numbers and current project.
 
 1. Open `_data/profile.yml` on GitHub and click the pencil icon.
 2. Change the text. Keep the spaces at the start of each line exactly as they are.
@@ -49,7 +47,8 @@ If something is mistyped, GitHub emails you, and the previous version of the sit
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |
 | `assets/css/main.css` | Colours, fonts and layout |
-| `assets/js/main.js` | Theme switch, menu, rotating text, counting numbers |
+| `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers |
+| `assets/img/` | Your profile photo |
 
 ## Credits
 

@@ -4,8 +4,6 @@
 # ─────────────────────────────────────────────────────────────
 
 name: Dr Shahid Latif
-short_name: Shahid Latif
-subtitle: PhD · IEEE Senior Member
 
 role: Research Fellow
 department: School of Computing and Creative Technologies
@@ -13,17 +11,19 @@ institution: University of the West of England
 location: Bristol, UK
 email: Shahid.chakwal@gmail.com
 
-summary: >-
-  Over 10 years of research and teaching across the UK, China, Saudi Arabia and
-  Pakistan, in AI for cybersecurity, the Industrial Internet of Things, edge
-  computing and privacy-preserving machine learning.
-
-# Phrases that rotate after "Researching …"
-research_words:
-  - federated learning for IoT security
-  - AI-driven intrusion detection
-  - privacy-preserving machine learning
-  - hardware security for the IIoT
+# Professional summary on the homepage. Each "- >-" block is one paragraph.
+summary_title: Professional Summary
+biography:
+  - >-
+    Academic researcher and higher-education teacher with over 10 years of
+    experience in artificial intelligence, cybersecurity, IIoT, edge computing, and
+    privacy-preserving machine learning. Currently a Research Fellow at the
+    University of the West of England, contributing to research and teaching on
+    secure and privacy-preserving data processing in distributed machine-learning
+    systems. Experience spans UK, Chinese, Saudi Arabian, and Pakistani
+    higher-education settings, with teaching across undergraduate and postgraduate
+    modules, practical laboratories, assessment design and marking, project
+    supervision, curriculum work, and academic service.
 
 # Badges under the summary. icon: ieee | award | none
 badges:

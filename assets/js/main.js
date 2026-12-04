@@ -34,22 +34,15 @@
     mobileNav.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
   }
 
-  /* 3. Rotating research areas */
-  var rot = document.querySelector('.rotator');
-  if (rot && !reduceMotion) {
-    var words = [];
-    try { words = JSON.parse(rot.getAttribute('data-words')) || []; } catch (e) {}
-    var i = 0;
-    if (words.length > 1) {
-      setInterval(function () {
-        rot.classList.add('is-out');
-        setTimeout(function () {
-          i = (i + 1) % words.length;
-          rot.textContent = words[i];
-          rot.classList.remove('is-out');
-        }, 350);
-      }, 2800);
-    }
+  /* 3. Show the name in the top bar once the big logo has scrolled away */
+  var bar = document.querySelector('.topbar');
+  var heroLogo = document.querySelector('.hero__logo');
+  if (bar && heroLogo && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      bar.classList.toggle('show-name', !entries[0].isIntersecting);
+    }, { rootMargin: '-68px 0px 0px 0px' }).observe(heroLogo);
+  } else if (bar) {
+    bar.classList.add('show-name');
   }
 
   /* 4. Numbers count up when they come into view */

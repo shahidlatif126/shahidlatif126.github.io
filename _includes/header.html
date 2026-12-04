@@ -4,10 +4,11 @@
 <header class="topbar">
   <div class="container topbar__inner">
     <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ p.name }}, home">
-      <img class="brand__mark" src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt="" width="34" height="41">
-      <span class="brand__text">
-        <span class="brand__name">{{ p.short_name }}</span>
-        <span class="brand__sub">{{ p.subtitle }}</span>
+      <img class="brand__mark" src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt="" width="292" height="354">
+      <!-- Your name appears in the bar only after the big logo scrolls out of view -->
+      <span class="brand__name">
+        <img class="logo-light" src="{{ '/assets/brand/logo-name.png' | relative_url }}" alt="" width="988" height="167">
+        <img class="logo-dark" src="{{ '/assets/brand/logo-name-dark.png' | relative_url }}" alt="" width="988" height="167">
       </span>
     </a>
 
