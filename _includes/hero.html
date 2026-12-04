@@ -1,0 +1,80 @@
+{% assign p = site.data.profile %}
+{% assign cv_file = site.static_files | where: "path", p.cv | first %}
+{% assign photo_file = site.static_files | where: "path", p.photo | first %}
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero__grid">
+
+      <div class="hero__text">
+        <h1 id="hero-title" class="hero__logo">
+          <span class="visually-hidden">{{ p.name }}: AI for Cybersecurity, Federated Learning, IIoT</span>
+          <!-- Full logo on larger screens -->
+          <img class="logo-full logo-light" src="{{ '/assets/brand/logo-full.png' | relative_url }}" width="1756" height="390" alt="">
+          <img class="logo-full logo-dark" src="{{ '/assets/brand/logo-full-dark.png' | relative_url }}" width="1756" height="390" alt="">
+          <!-- On phones: logo without its small tagline, tagline set as readable text below -->
+          <img class="logo-compact logo-light" src="{{ '/assets/brand/logo-compact.png' | relative_url }}" width="1445" height="390" alt="">
+          <img class="logo-compact logo-dark" src="{{ '/assets/brand/logo-compact-dark.png' | relative_url }}" width="1445" height="390" alt="">
+        </h1>
+        <p class="hero__tagline" aria-hidden="true">AI for Cybersecurity · Federated Learning · IIoT</p>
+
+        <p class="hero__role"><strong>{{ p.role }}</strong>, {{ p.department }}<br>{{ p.institution }}, {{ p.location }}</p>
+
+        <p class="hero__rotator">Researching
+          <span class="rotator" data-words='{{ p.research_words | jsonify }}'>{{ p.research_words | first }}</span>
+        </p>
+
+        <p class="hero__summary">{{ p.summary }}</p>
+
+        <ul class="badges" aria-label="Roles and awards">
+          {% for b in p.badges %}
+          <li class="badge{% if b.icon == 'award' %} badge--award{% endif %}">
+            {% if b.icon == 'ieee' %}{% include icon.html name="ieee" %}{% elsif b.icon == 'award' %}{% include icon.html name="award" %}{% endif %}{{ b.label }}
+          </li>
+          {% endfor %}
+        </ul>
+
+        <div class="cta">
+          <a class="btn btn--primary" href="https://scholar.google.com/citations?user=CThRoJQAAAAJ&amp;hl=en" target="_blank" rel="noopener">View publications{% include icon.html name="arrow" %}</a>
+          {% if cv_file %}<a class="btn btn--ghost" href="{{ p.cv | relative_url }}" download>Download CV</a>{% endif %}
+          <a class="btn btn--link" href="mailto:{{ p.email }}">Get in touch</a>
+        </div>
+
+        <p class="eyebrow">Find me on</p>
+        <ul class="links">
+          {% for l in p.links %}
+          <li>
+            <a class="link-pill link-pill--{{ l.icon }}" href="{{ l.url }}"{% unless l.icon == 'email' %} target="_blank" rel="noopener"{% endunless %}>
+              {% include icon.html name=l.icon %}<span>{{ l.label }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="hero__visual">
+        <div class="photo">
+          {% if photo_file %}
+            <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" loading="eager">
+          {% else %}
+            <img class="photo__fallback" src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt="" width="292" height="354">
+          {% endif %}
+        </div>
+        <div class="chip chip--location">{% include icon.html name="pin" %}{{ p.location }}</div>
+        <div class="project-card">
+          <p class="project-card__label">{{ p.current_project.label }}</p>
+          <p class="project-card__title">{{ p.current_project.title }}</p>
+          <p class="project-card__meta">{{ p.current_project.partners }}</p>
+        </div>
+      </div>
+    </div>
+
+    <ul class="stats" aria-label="Key numbers">
+      {% for s in p.stats %}
+      <li class="stat">
+        <span class="stat__value"><span class="count" data-target="{{ s.value }}">{{ s.value }}</span>{{ s.suffix }}</span>
+        <span class="stat__label">{{ s.label }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

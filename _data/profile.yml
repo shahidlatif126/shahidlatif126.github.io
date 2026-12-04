@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────
+# YOUR PROFILE — edit this file to update the top of your homepage.
+# Keep the indentation (spaces) exactly as it is.
+# ─────────────────────────────────────────────────────────────
+
+name: Dr Shahid Latif
+short_name: Shahid Latif
+subtitle: PhD · IEEE Senior Member
+
+role: Research Fellow
+department: School of Computing and Creative Technologies
+institution: University of the West of England
+location: Bristol, UK
+email: Shahid.chakwal@gmail.com
+
+summary: >-
+  Over 10 years of research and teaching across the UK, China, Saudi Arabia and
+  Pakistan, in AI for cybersecurity, the Industrial Internet of Things, edge
+  computing and privacy-preserving machine learning.
+
+# Phrases that rotate after "Researching …"
+research_words:
+  - federated learning for IoT security
+  - AI-driven intrusion detection
+  - privacy-preserving machine learning
+  - hardware security for the IIoT
+
+# Badges under the summary. icon: ieee | award | none
+badges:
+  - label: IEEE Senior Member
+    icon: none
+  - label: Guest Editor · IEEE Trans. Consumer Electronics
+    icon: none
+  - label: Associate Editor · ICCK TISC
+    icon: none
+  - label: Highly Commended Paper · IEEE ITNAC 2025
+    icon: award
+
+# Profile links. icon must be one of: scholar, orcid, linkedin, researchgate, github, email
+links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=CThRoJQAAAAJ&hl=en
+    icon: scholar
+  - label: ORCID
+    url: https://orcid.org/0000-0002-6368-2729
+    icon: orcid
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/shahidlatifawan/
+    icon: linkedin
+  - label: ResearchGate
+    url: https://www.researchgate.net/profile/Shahid-Latif-11
+    icon: researchgate
+  - label: GitHub
+    url: https://github.com/shahidlatif126
+    icon: github
+  - label: Email
+    url: mailto:Shahid.chakwal@gmail.com
+    icon: email
+
+# Key numbers. suffix is optional (e.g. "+")
+stats:
+  - value: 57
+    label: Publications
+  - value: 10
+    suffix: "+"
+    label: Years in research and teaching
+  - value: 4
+    label: Countries worked in
+  - value: 4
+    label: Funded projects
+  - value: 9
+    label: International talks
+
+current_project:
+  label: Current project · EPSRC
+  title: "REMINDER: privacy-preserving machine learning in distributed systems"
+  partners: With University of Murcia, Siemens and AIT
+
+# Files you upload later. The page shows them automatically once they exist.
+photo: /assets/img/profile.jpg
+cv: /cv/Shahid_Latif_CV.pdf

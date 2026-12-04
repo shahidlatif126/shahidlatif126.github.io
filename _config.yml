@@ -1,0 +1,27 @@
+# Site settings — GitHub Pages reads this file automatically.
+title: Dr Shahid Latif
+description: >-
+  Research Fellow at the University of the West of England, Bristol, working on
+  AI for cybersecurity, federated learning and the Industrial Internet of Things.
+author: Dr Shahid Latif
+lang: en-GB
+
+# Your site address. If you later use a custom domain, change url to it.
+url: "https://shahidlatif126.github.io"
+baseurl: ""
+
+# Image shown when the link is shared on LinkedIn, X, WhatsApp, etc.
+image: /assets/brand/social-card.png
+logo: /assets/brand/logo-mark.png
+
+# Plugins that GitHub Pages supports out of the box
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Files that should not be published
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
