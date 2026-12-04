@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────────────────
+# EDUCATION — newest first.
+# logo: file name inside assets/logos/institutions/
+# ─────────────────────────────────────────────────────────────
+
+- degree: PhD in Electronics Science and Technology (Cybersecurity)
+  unit: School of Information Science and Technology
+  institution: Fudan University
+  location: Shanghai, China
+  dates: Sep 2019 – Jan 2024
+  logo: fudan.png
+  url: https://www.fudan.edu.cn/en/
+  thesis: Edge-assisted Cybersecurity for the Industrial Internet of Things
+  honours:
+    - Chinese Government Scholarship (CSC), 2019–2024
+
+- degree: MSc Electrical Engineering
+  institution: HITEC University
+  location: Taxila, Pakistan
+  dates: Sep 2015 – Jan 2018
+  logo: hitec.png
+  url: https://www.hitecuni.edu.pk
+  honours:
+    - HITEC Faculty Development Program MSc scholarship, 2015–2018
+
+- degree: BSc Electrical Engineering
+  institution: HITEC University
+  location: Taxila, Pakistan
+  dates: Sep 2009 – Aug 2013
+  logo: hitec.png
+  url: https://www.hitecuni.edu.pk
+  honours:
+    - Best Final Year Project Award, 2013

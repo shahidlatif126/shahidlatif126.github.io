@@ -36,18 +36,28 @@ name, role, professional summary, badges, profile links, key numbers and current
 
 If something is mistyped, GitHub emails you, and the previous version of the site stays online.
 
+## Add a job or a degree
+
+Open `_data/experience.yml` (jobs) or `_data/education.yml` (degrees) on GitHub and click the pencil icon.
+Copy one whole block, from `- role:` (or `- degree:`) down to the line before the next `-`, paste it at the top,
+and change the text. To add a new university logo, upload it to `assets/logos/institutions/` and put its file
+name after `logo:`. Click **Commit changes**.
+
 ## Folder guide
 
 | Path | What it is |
 | --- | --- |
 | `_config.yml` | Site title, description, address |
 | `_data/profile.yml` | Your profile content |
+| `_data/experience.yml` | Professional experience (newest first) |
+| `_data/education.yml` | Education (newest first) |
 | `_data/navigation.yml` | Menu links (each appears when its section is built) |
-| `_includes/` | Page sections: `header.html`, `hero.html`, `footer.html`, `icon.html` |
+| `_includes/` | Page sections: `header.html`, `hero.html`, `experience.html`, `footer.html`, `icon.html` |
+| `assets/logos/institutions/` | University logos |
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |
 | `assets/css/main.css` | Colours, fonts and layout |
-| `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers |
+| `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers, tabs |
 | `assets/img/` | Your profile photo |
 
 ## Credits

@@ -1,0 +1,86 @@
+{% comment %}
+  Experience & Education section with two tabs.
+  Content comes from _data/experience.yml and _data/education.yml.
+{% endcomment %}
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow eyebrow--accent">Career</p>
+      <h2 id="experience-title" class="section__title">Experience &amp; Education</h2>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Experience and education">
+      <button type="button" class="tab" role="tab" id="tab-experience" aria-selected="true" aria-controls="panel-experience">
+        {% include icon.html name="briefcase" %}<span><span class="tab__long">Professional </span>Experience</span>
+        <span class="tab__count">{{ site.data.experience.size }}</span>
+      </button>
+      <button type="button" class="tab" role="tab" id="tab-education" aria-selected="false" aria-controls="panel-education" tabindex="-1">
+        {% include icon.html name="cap" %}Education
+        <span class="tab__count">{{ site.data.education.size }}</span>
+      </button>
+    </div>
+
+    <!-- Professional experience -->
+    <div class="tab-panel" role="tabpanel" id="panel-experience" aria-labelledby="tab-experience" tabindex="0">
+      <ol class="timeline">
+        {% for e in site.data.experience %}
+        <li class="timeline__item">
+          <article class="entry">
+            <a class="entry__logo" href="{{ e.url }}" target="_blank" rel="noopener" aria-label="{{ e.institution }} website">
+              <img src="{{ '/assets/logos/institutions/' | append: e.logo | relative_url }}" alt="{{ e.institution }} logo" loading="lazy">
+            </a>
+            <div class="entry__body">
+              <div class="entry__top">
+                <h3 class="entry__title">{{ e.role }}</h3>
+                <span class="entry__dates">{% include icon.html name="calendar" %}{{ e.dates }}</span>
+              </div>
+              <p class="entry__org"><strong>{{ e.institution }}</strong>{% if e.unit %} · {{ e.unit }}{% endif %}</p>
+              <p class="entry__meta">
+                <span>{% include icon.html name="pin" %}{{ e.location }}</span>
+                {% if e.current %}<span class="tag tag--current">Current</span>{% endif %}
+                {% if e.note %}<span class="tag">{{ e.note }}</span>{% endif %}
+              </p>
+              {% if e.points %}
+              <ul class="entry__points">
+                {% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}
+              </ul>
+              {% endif %}
+            </div>
+          </article>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+
+    <!-- Education -->
+    <div class="tab-panel" role="tabpanel" id="panel-education" aria-labelledby="tab-education" tabindex="0" hidden>
+      <ol class="timeline">
+        {% for d in site.data.education %}
+        <li class="timeline__item">
+          <article class="entry">
+            <a class="entry__logo" href="{{ d.url }}" target="_blank" rel="noopener" aria-label="{{ d.institution }} website">
+              <img src="{{ '/assets/logos/institutions/' | append: d.logo | relative_url }}" alt="{{ d.institution }} logo" loading="lazy">
+            </a>
+            <div class="entry__body">
+              <div class="entry__top">
+                <h3 class="entry__title">{{ d.degree }}</h3>
+                <span class="entry__dates">{% include icon.html name="calendar" %}{{ d.dates }}</span>
+              </div>
+              <p class="entry__org"><strong>{{ d.institution }}</strong>{% if d.unit %} · {{ d.unit }}{% endif %}</p>
+              <p class="entry__meta"><span>{% include icon.html name="pin" %}{{ d.location }}</span></p>
+              {% if d.thesis %}
+              <p class="entry__thesis"><span>Thesis</span>{{ d.thesis }}</p>
+              {% endif %}
+              {% if d.honours %}
+              <ul class="honours">
+                {% for h in d.honours %}<li class="tag tag--award">{% include icon.html name="award" %}{{ h }}</li>{% endfor %}
+              </ul>
+              {% endif %}
+            </div>
+          </article>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>

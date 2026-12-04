@@ -1,0 +1,54 @@
+# ─────────────────────────────────────────────────────────────
+# PROFESSIONAL EXPERIENCE — newest first.
+# To add a job: copy one block (from "- role:" down), paste it at the top, edit it.
+# logo: file name inside assets/logos/institutions/
+# current: true shows a "Current" badge.
+# ─────────────────────────────────────────────────────────────
+
+- role: Research Fellow
+  unit: School of Computing and Creative Technologies
+  institution: University of the West of England (UWE Bristol)
+  location: Bristol, United Kingdom
+  dates: May 2024 – Present
+  current: true
+  logo: uwe.png
+  url: https://www.uwe.ac.uk
+  points:
+    - Research and teaching on secure and privacy-preserving data processing in distributed machine-learning systems.
+    - "Researcher on the EPSRC-funded REMINDER project: privacy-preserving machine learning through secure management of data's life-cycle in distributed systems, with the University of Murcia, Siemens SRL and the Austrian Institute of Technology."
+    - Methods and experiments on secure, privacy-preserving data processing in machine-learning models, with application to federated learning.
+
+- role: PhD Intern
+  unit: Robotics & Internet of Things Lab
+  institution: Prince Sultan University
+  location: Riyadh, Saudi Arabia
+  dates: Nov 2022 – May 2023
+  note: Six-month visiting programme
+  logo: psu.png
+  url: https://www.psu.edu.sa
+  points:
+    - "Contributed research methods and experiments to DTL-IDS: an optimised intrusion detection framework using deep transfer learning and a genetic algorithm (with Edinburgh Napier University)."
+    - Monthly progress meetings and presentations.
+
+- role: Graduate Teaching & Research Assistant
+  unit: School of Information Science and Technology
+  institution: Fudan University
+  location: Shanghai, China
+  dates: Jan 2020 – Oct 2022 · Jul 2023 – Nov 2023
+  note: Part-time alongside PhD research
+  logo: fudan.png
+  url: https://www.fudan.edu.cn/en/
+  points:
+    - Designed and implemented the hardware architecture of the Edwards-curve Digital Signature Algorithm (Ed25519) for the FPGA-enabled EdDSA for IIoT project.
+    - Regular project meetings with the PhD group at the Micro-nano System Center.
+
+- role: Lab Demonstrator, Junior Lecturer, Lecturer
+  unit: Department of Electrical Engineering and Computer Science
+  institution: HITEC University
+  location: Taxila Cantt, Pakistan
+  dates: Sep 2014 – Aug 2019
+  logo: hitec.png
+  url: https://www.hitecuni.edu.pk
+  points:
+    - Teaching across undergraduate modules and practical laboratories in electrical engineering.
+    - "Principal Investigator of the Human Aide Robot project, funded by the National Grassroots ICT Research Initiative (NGIRI), Islamabad: designed and built the hardware prototype and presented it at a national project competition."

@@ -1,8 +1,8 @@
 # Menu links in the top bar.
 # A link only appears once its section exists: change ready: false to ready: true.
 - label: About
-  url: "#about"
-  ready: false
+  url: "#top"
+  ready: true
 - label: Research
   url: "#research"
   ready: false
@@ -12,9 +12,9 @@
 - label: Projects
   url: "#projects"
   ready: false
-- label: Experience
+- label: Experience & Education
   url: "#experience"
-  ready: false
+  ready: true
 - label: Talks
   url: "#talks"
   ready: false
