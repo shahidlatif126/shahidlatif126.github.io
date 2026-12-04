@@ -28,7 +28,7 @@ To add your CV, open the `cv` folder on GitHub, click **Add file → Upload file
 ## Update your details
 
 Everything at the top of the page comes from **`_data/profile.yml`**:
-name, role, professional summary, badges, profile links, key numbers and current project.
+name, role, professional summary, badges, profile links, key numbers, current project and technical tools.
 
 1. Open `_data/profile.yml` on GitHub and click the pencil icon.
 2. Change the text. Keep the spaces at the start of each line exactly as they are.
@@ -61,6 +61,7 @@ same height automatically. Click **Commit changes**.
 | `index.html`, `education.html`, `experience.html` | The Home, Education and Experience pages |
 | `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
+| `assets/logos/tools/` | FedSim Studio and FedSim Studio PET logos |
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |
 | `assets/css/main.css` | Colours, fonts and layout |

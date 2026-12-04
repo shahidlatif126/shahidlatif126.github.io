@@ -21,6 +21,7 @@
 
       </div>
 
+      <div class="hero__side">
       <div class="hero__visual">
         <div class="photo">
           {% if photo_file %}
@@ -35,6 +36,24 @@
           <p class="project-card__title">{{ p.current_project.title }}</p>
           <p class="project-card__meta">{{ p.current_project.partners }}</p>
         </div>
+      </div>
+
+      <div class="hero__tools">
+        <h2 class="eyebrow tools__title">{{ p.tools_title }}</h2>
+        <ul class="tools">
+          {% for tool in p.tools %}
+          <li>
+            <a class="tool" href="{{ tool.url }}" target="_blank" rel="noopener">
+              <span class="tool__logo"><img src="{{ '/assets/logos/tools/' | append: tool.logo | relative_url }}" alt="{{ tool.name }} logo" loading="lazy"></span>
+              <span class="tool__foot">
+                <span class="tool__name">{{ tool.name }}</span>
+                <span class="tool__open">Open tool{% include icon.html name="external" %}</span>
+              </span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
       </div>
 
       <div class="hero__body">
@@ -69,6 +88,7 @@
           {% endfor %}
         </ul>
       </div>
+
     </div>
 
     <ul class="stats" aria-label="Key numbers">
