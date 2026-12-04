@@ -50,6 +50,8 @@
   name: 35th IEEE International Telecommunication Networks and Applications Conference
   dates: 26–28 November 2025
   city: Christchurch, New Zealand
+  photo: christchurch-itnac2025.jpg
+  landmark: Peacock Fountain and the Arts Centre, Christchurch
   papers:
     - id: 2025-two-tier-secure-federated
     - id: 2025-serverless-federated-learning-framework
@@ -77,6 +79,8 @@
   dates: 30 June – 5 July 2025
   venue: Pontifical Gregorian University
   city: Rome, Italy
+  photo: rome-ijcnn2025.jpg
+  landmark: The Colosseum, Rome
   papers:
     - id: 2025-integrated-approach-mitigate-poisoning
 
