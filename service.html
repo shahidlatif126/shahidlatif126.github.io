@@ -1,0 +1,103 @@
+---
+layout: default
+title: Service & Awards
+permalink: /service/
+---
+{% assign sv = site.data.service %}
+<section class="page" aria-labelledby="page-title">
+  <div class="container">
+    <header class="page__head">
+      <p class="eyebrow eyebrow--accent">Professional service and recognition</p>
+      <h1 id="page-title" class="page__title">Service &amp; Awards</h1>
+      <nav class="year-jump" aria-label="Sections on this page">
+        <a href="#editorial">Editorial Roles</a><a href="#organisation">Conference Organisation</a><a href="#reviewing">Peer Review</a><a href="#awards">Awards &amp; Scholarships</a>
+      </nav>
+    </header>
+
+    <!-- Editorial roles -->
+    <section class="svc" id="editorial" aria-labelledby="h-editorial">
+      <h2 class="svc__title" id="h-editorial">{% include icon.html name="pen" %}Editorial Roles</h2>
+      <div class="svc__grid">
+        {% for e in sv.editorial %}
+        <article class="scard">
+          <span class="logo-tile"><img src="{{ '/assets/' | append: e.logo | relative_url }}" alt="" loading="lazy"></span>
+          <p class="scard__role">{{ e.role }}</p>
+          {% if e.title %}<h3 class="scard__title">{{ e.title }}</h3>{% endif %}
+          <p class="scard__venue">{% if e.title %}in {% endif %}<em>{{ e.venue }}</em></p>
+          {% if e.link %}<a class="scard__link" href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_label }}{% include icon.html name="external" %}</a>{% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- Conference organisation -->
+    <section class="svc" id="organisation" aria-labelledby="h-organisation">
+      <h2 class="svc__title" id="h-organisation">{% include icon.html name="users" %}Conference Organisation</h2>
+      <div class="svc__grid">
+        {% for o in sv.organisation %}
+        <article class="scard scard--media">
+          <div class="scard__media">
+            {% if o.image %}
+              <img src="{{ '/assets/' | append: o.image | relative_url }}" alt="" loading="lazy">
+            {% else %}
+              <div class="talk__placeholder" aria-hidden="true"><img src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt=""><span>{{ o.place | split: ',' | first }}</span></div>
+            {% endif %}
+          </div>
+          <div class="scard__body">
+            <p class="scard__role">{{ o.role }}</p>
+            <h3 class="scard__title">{{ o.title }}</h3>
+            <p class="scard__venue">{{ o.event }}</p>
+            <p class="talk__meta">
+              <span>{% include icon.html name="calendar" %}{{ o.dates }}</span>
+              <span>{% include icon.html name="pin" %}{{ o.place }}</span>
+            </p>
+            {% if o.link %}<a class="scard__link" href="{{ o.link }}" target="_blank" rel="noopener">{{ o.link_label }}{% include icon.html name="external" %}</a>{% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- Peer review -->
+    <section class="svc" id="reviewing" aria-labelledby="h-reviewing">
+      <h2 class="svc__title" id="h-reviewing">{% include icon.html name="check" %}Peer Review</h2>
+      <p class="svc__intro">Reviewer for the following journals:</p>
+      <div class="review">
+        {% for g in sv.reviewing %}
+        <div class="review__group">
+          <span class="logo-tile"><img src="{{ '/assets/' | append: g.logo | relative_url }}" alt="{{ g.publisher }}" loading="lazy"></span>
+          <ul>{% for j in g.journals %}<li>{{ j }}</li>{% endfor %}</ul>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section class="svc" id="awards" aria-labelledby="h-awards">
+      <h2 class="svc__title" id="h-awards">{% include icon.html name="award" %}Awards &amp; Scholarships</h2>
+      <div class="awards">
+        {% for a in sv.awards %}
+        <article class="acard{% if a.image %} acard--image{% endif %}">
+          {% if a.image %}
+          <a class="acard__media" href="{{ '/assets/' | append: a.image | relative_url }}" target="_blank" rel="noopener" aria-label="View larger: {{ a.image_alt }}">
+            <img src="{{ '/assets/' | append: a.image | relative_url }}" alt="{{ a.image_alt }}" loading="lazy">
+            {% if a.logo %}<span class="acard__badge"><img src="{{ '/assets/' | append: a.logo | relative_url }}" alt=""></span>{% endif %}
+          </a>
+          {% endif %}
+          <div class="acard__body">
+            {% unless a.image %}<span class="logo-tile logo-tile--sm"><img src="{{ '/assets/' | append: a.logo | relative_url }}" alt="" loading="lazy"></span>{% endunless %}
+            <span class="acard__year">{% include icon.html name="award" %}{{ a.year }}</span>
+            <h3 class="acard__title">{{ a.title }}</h3>
+            <p class="acard__by">{{ a.by }}</p>
+            {% if a.note %}<p class="acard__note">{{ a.note }}</p>{% endif %}
+            {% if a.paper_id %}
+              {% assign ap = site.data.publications | where: "id", a.paper_id | first %}
+              {% if ap %}<p class="acard__paper"><span>Paper</span><a class="talk__paper" href="{{ '/publications/' | relative_url }}#{{ a.paper_id }}">{{ ap.title }}</a></p>{% endif %}
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</section>

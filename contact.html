@@ -1,0 +1,59 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+---
+{% assign p = site.data.profile %}
+<section class="page" aria-labelledby="page-title">
+  <div class="container">
+    <header class="page__head">
+      <p class="eyebrow eyebrow--accent">Get in touch</p>
+      <h1 id="page-title" class="page__title">Contact</h1>
+      <p class="page__intro">The best way to reach me is by email.</p>
+    </header>
+
+    <div class="contact">
+      <!-- Email addresses (assembled by the browser, which keeps them away from spam robots) -->
+      <div class="contact__emails">
+        {% for e in p.emails %}
+        {% assign parts = e.address | split: "@" %}
+        <article class="ccard">
+          <span class="ccard__icon">{% include icon.html name="email" %}</span>
+          <div class="ccard__body">
+            <p class="ccard__label">{{ e.label }} email</p>
+            <a class="ccard__value js-email" href="#" data-u="{{ parts[0] }}" data-d="{{ parts[1] }}">{{ parts[0] }} [at] {{ parts[1] }}</a>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm js-copy-email" data-u="{{ parts[0] }}" data-d="{{ parts[1] }}">Copy</button>
+        </article>
+        {% endfor %}
+      </div>
+
+      <!-- Postal address -->
+      <article class="ccard ccard--address">
+        <span class="ccard__icon">{% include icon.html name="pin" %}</span>
+        <div class="ccard__body">
+          <p class="ccard__label">Office address</p>
+          <address class="ccard__address">{% for line in p.address_lines %}{{ line }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</address>
+          <a class="scard__link" href="{{ p.map_url }}" target="_blank" rel="noopener">Open in Google Maps{% include icon.html name="external" %}</a>
+        </div>
+        <span class="logo-tile ccard__logo"><img src="{{ '/assets/logos/institutions/uwe.png' | relative_url }}" alt="UWE Bristol" loading="lazy"></span>
+      </article>
+
+      <!-- Profiles -->
+      <article class="ccard ccard--profiles">
+        <div class="ccard__body">
+          <p class="ccard__label">Find me online</p>
+          <ul class="links">
+            {% for l in p.links %}{% unless l.icon == 'email' %}
+            <li>
+              <a class="link-pill link-pill--{{ l.icon }}" href="{{ l.url }}" target="_blank" rel="noopener">
+                {% include icon.html name=l.icon %}<span>{{ l.label }}</span>
+              </a>
+            </li>
+            {% endunless %}{% endfor %}
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,77 @@
+# ─────────────────────────────────────────────────────────────
+# SERVICE & AWARDS — the four sections of the Service & Awards page.
+# To add an item: copy one block in the right section, paste it, and edit it.
+# logo / image paths are inside assets/ (e.g. logos/publishers/ieee.png).
+# ─────────────────────────────────────────────────────────────
+
+editorial:
+  - role: Guest Editor
+    title: "Special Section on “Trustworthy Consumer Applications: Proactive Defense and Cyber Threat Analysis”"
+    venue: IEEE Transactions on Consumer Electronics
+    logo: logos/publishers/ieee.png
+    link: https://ctsoc.ieee.org/images/TCE_FILES/Approved_CFP/May_2025/TCE_SS_CFP_Trustworthy_Consumer_Applications__Proactive_Defense_and_Cyber_Threat_Analysis_-_online.pdf
+    link_label: Call for Papers
+  - role: Associate Editor
+    venue: ICCK Transactions on Information Security and Cryptography
+    logo: logos/publishers/icck.png
+    link: https://www.icck.org/tisc
+    link_label: Journal website
+
+organisation:
+  - role: Leading Organizing Committee Member
+    title: Workshop on Trustworthy and Privacy-Preserving Artificial Intelligence (AI) for Secure Vehicular Networks
+    event: 2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall)
+    place: Boston, MA, USA
+    dates: 6–9 September 2026
+    image: img/talks/boston-vtc2026.jpg
+    link: https://sites.google.com/view/workshop-tpai-svn/call-for-papers
+    link_label: Call for Papers
+  - role: Organizing Committee Member
+    title: Workshop on Quantum-Safe and Intelligent Security for IoT and Cyber-Physical Systems
+    event: 16th International Conference on the Internet of Things (IoT 2026)
+    place: Newcastle upon Tyne, United Kingdom
+    dates: 17 November 2026
+    link: https://sites.google.com/view/qsiot2026/home
+    link_label: Call for Papers
+
+reviewing:
+  - publisher: IEEE
+    logo: logos/publishers/ieee.png
+    journals:
+      - IEEE Transactions on Industrial Informatics
+      - IEEE Transactions on Systems, Man, and Cybernetics
+      - IEEE Internet of Things Journal
+      - IEEE Transactions on Consumer Electronics
+      - IEEE Transactions on Dependable and Secure Computing
+  - publisher: Elsevier
+    logo: logos/publishers/elsevier-wordmark.png
+    journals:
+      - Journal of Industrial Information Integration
+      - Internet of Things
+  - publisher: ACM
+    logo: logos/publishers/acm.png
+    journals:
+      - ACM Transactions on Privacy and Security
+
+awards:
+  - title: Highly Commended Paper Award
+    by: IEEE ITNAC 2025, New Zealand
+    year: "2025"
+    image: img/awards/itnac2025-certificate.jpg
+    image_alt: Highly Commended Paper Award certificate, IEEE ITNAC 2025
+    note: Presented to Shahid Latif and Djamel Djenouri, 25 November 2025
+    paper_id: 2025-two-tier-secure-federated
+  - title: Chinese Government Scholarship (CSC) for PhD studies
+    by: China Scholarship Council · Fudan University
+    year: 2019–2024
+    image: img/awards/fudan-campus.jpg
+    image_alt: Fudan University campus, Shanghai
+    logo: logos/projects/csc.png
+  - title: HITEC Faculty Development Program MSc scholarship
+    by: HITEC University
+    year: 2015–2018
+    logo: logos/institutions/hitec.png
+  - title: Best Final Year Project Award
+    by: HITEC University
+    year: "2013"
+    logo: logos/institutions/hitec.png

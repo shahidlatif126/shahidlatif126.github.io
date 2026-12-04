@@ -21,6 +21,9 @@
 - label: Presentations
   url: /talks/
   ready: true
+- label: Service & Awards
+  url: /service/
+  ready: true
 - label: Contact
   url: /contact/
-  ready: false
+  ready: true

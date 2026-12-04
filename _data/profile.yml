@@ -87,6 +87,19 @@ current_project:
   title: "REMINDER: privacy-preserving machine learning in distributed systems"
   partners: With University of Murcia, Siemens and AIT
 
+# Contact page
+emails:
+  - label: Personal
+    address: shahid.chakwal@gmail.com
+  - label: University
+    address: Shahid.Latif@uwe.ac.uk
+address_lines:
+  - School of Computing and Creative Technologies
+  - University of the West of England (UWE Bristol)
+  - Frenchay Campus, Coldharbour Lane
+  - Bristol BS16 1QY, United Kingdom
+map_url: https://www.google.com/maps/search/?api=1&query=UWE+Bristol+Frenchay+Campus+Coldharbour+Lane+Bristol+BS16+1QY
+
 # Files you upload later. The page shows them automatically once they exist.
 photo: /assets/img/profile.jpg
 cv: /cv/Shahid_Latif_CV.pdf

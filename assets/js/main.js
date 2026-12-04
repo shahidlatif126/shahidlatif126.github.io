@@ -69,4 +69,18 @@
     }, { threshold: 0.4 });
     counters.forEach(function (c) { io.observe(c); });
   }
+  /* 5. Email addresses: built in the browser so spam robots reading the page source do not see them */
+  document.querySelectorAll('.js-email').forEach(function (a) {
+    var addr = a.getAttribute('data-u') + '@' + a.getAttribute('data-d');
+    a.href = 'mailto:' + addr;
+    a.textContent = addr;
+  });
+  document.querySelectorAll('.js-copy-email').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var addr = btn.getAttribute('data-u') + '@' + btn.getAttribute('data-d');
+      var done = function () { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = t; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).then(done, function () { window.prompt('Copy:', addr); });
+      else window.prompt('Copy:', addr);
+    });
+  });
 })();

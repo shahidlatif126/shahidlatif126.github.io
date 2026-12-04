@@ -39,8 +39,8 @@ If something is mistyped, GitHub emails you, and the previous version of the sit
 ## Pages and the top menu
 
 Each tab in the top menu is a separate page: **Home** (`index.html`), **Education** (`/education/`),
-**Experience** (`/experience/`), **Publications** (`/publications/`), **Research Projects** (`/projects/`)
-and **Presentations** (`/talks/`).
+**Experience** (`/experience/`), **Publications** (`/publications/`), **Research Projects** (`/projects/`),
+**Presentations** (`/talks/`), **Service & Awards** (`/service/`) and **Contact** (`/contact/`).
 More tabs are listed in `_data/navigation.yml`. Each one appears when its page is built and set to `ready: true`.
 
 ## Add a degree or a position
@@ -83,6 +83,14 @@ or a `title:` for a paper that is not in the list yet.
 Projects are in **`_data/projects.yml`**, newest first. Copy a block, paste it at the top and edit it.
 Funder and partner logos go in `assets/logos/projects/`; every logo is shown at the same height automatically.
 
+## Service & Awards and Contact
+
+Editorial roles, conference organisation, peer review and awards are in **`_data/service.yml`**, in four sections.
+Copy a block in the right section, paste it and edit it. Award photos go in `assets/img/awards/`.
+
+The Contact page uses `emails`, `address_lines` and `map_url` in **`_data/profile.yml`**. Email addresses are put
+together by the browser, so spam robots that read the page's source code do not see them.
+
 ## Folder guide
 
 | Path | What it is |
@@ -96,8 +104,9 @@ Funder and partner logos go in `assets/logos/projects/`; every logo is shown at 
 | `_data/publishers.yml` | Publisher names and logos |
 | `_data/talks.yml` | Conference presentations |
 | `_data/projects.yml` | Research projects |
+| `_data/service.yml` | Service & Awards |
 | `_data/navigation.yml` | Tabs in the top menu (each appears when its page is built) |
-| `index.html`, `education.html`, `experience.html`, `publications.html`, `projects.html`, `talks.html` | The pages |
+| `index.html`, `education.html`, `experience.html`, `publications.html`, `projects.html`, `talks.html`, `service.html`, `contact.html` | The pages |
 | `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `pub-item.html` (one publication), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
 | `assets/logos/tools/` | FedSim Studio and FedSim Studio PET logos |
@@ -109,7 +118,7 @@ Funder and partner logos go in `assets/logos/projects/`; every logo is shown at 
 | `assets/css/main.css` | Colours, fonts and layout |
 | `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers |
 | `assets/js/publications.js` | Publication filters, search and the detail panel |
-| `assets/img/` | Your profile photo; `talks/` holds the landmark photos |
+| `assets/img/` | Your profile photo; `talks/` holds the landmark photos, `awards/` the award photos |
 
 ## Credits
 

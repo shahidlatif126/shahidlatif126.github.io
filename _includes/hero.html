@@ -74,7 +74,7 @@
         <div class="cta">
           <a class="btn btn--primary" href="{{ '/publications/' | relative_url }}">View publications{% include icon.html name="arrow" %}</a>
           {% if cv_file %}<a class="btn btn--ghost" href="{{ p.cv | relative_url }}" download>Download CV</a>{% endif %}
-          <a class="btn btn--link" href="mailto:{{ p.email }}">Get in touch</a>
+          <a class="btn btn--link" href="{{ '/contact/' | relative_url }}">Get in touch</a>
         </div>
 
         <p class="eyebrow">Find me on</p>
