@@ -39,7 +39,8 @@ If something is mistyped, GitHub emails you, and the previous version of the sit
 ## Pages and the top menu
 
 Each tab in the top menu is a separate page: **Home** (`index.html`), **Education** (`/education/`),
-**Experience** (`/experience/`), **Publications** (`/publications/`) and **Presentations** (`/talks/`).
+**Experience** (`/experience/`), **Publications** (`/publications/`), **Research Projects** (`/projects/`)
+and **Presentations** (`/talks/`).
 More tabs are listed in `_data/navigation.yml`. Each one appears when its page is built and set to `ready: true`.
 
 ## Add a degree or a position
@@ -77,6 +78,11 @@ it is cropped to the same shape automatically). Without a photo, the card shows 
 Under `papers:`, put the paper's `id` from `_data/publications.yml` to link the talk to its paper,
 or a `title:` for a paper that is not in the list yet.
 
+## Research projects
+
+Projects are in **`_data/projects.yml`**, newest first. Copy a block, paste it at the top and edit it.
+Funder and partner logos go in `assets/logos/projects/`; every logo is shown at the same height automatically.
+
 ## Folder guide
 
 | Path | What it is |
@@ -89,12 +95,14 @@ or a `title:` for a paper that is not in the list yet.
 | `_data/pub_meta.yml` | DOIs and abstracts (filled automatically) |
 | `_data/publishers.yml` | Publisher names and logos |
 | `_data/talks.yml` | Conference presentations |
+| `_data/projects.yml` | Research projects |
 | `_data/navigation.yml` | Tabs in the top menu (each appears when its page is built) |
-| `index.html`, `education.html`, `experience.html`, `publications.html`, `talks.html` | The pages |
+| `index.html`, `education.html`, `experience.html`, `publications.html`, `projects.html`, `talks.html` | The pages |
 | `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `pub-item.html` (one publication), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
 | `assets/logos/tools/` | FedSim Studio and FedSim Studio PET logos |
 | `assets/logos/publishers/` | Publisher logos |
+| `assets/logos/projects/` | Funder and partner logos |
 | `scripts/fetch_metadata.py`, `.github/workflows/` | The tool that collects abstracts and DOIs |
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |

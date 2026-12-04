@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────────────────────
+# RESEARCH PROJECTS — newest first.
+# To add a project: copy one block (from "- short:" down), paste it at the top, and edit it.
+#   logo:     the lead institution's logo, from assets/logos/institutions/
+#   funder_logos / partner_logos: files from assets/logos/projects/ or assets/logos/institutions/
+#             (write the folder name in front, as below)
+#   Leave out any line you do not need.
+# ─────────────────────────────────────────────────────────────
+
+- short: REMINDER
+  title: Privacy-Preserving Machine Learning through Secure Management of Data’s Life-cycle in Distributed Systems
+  institution: University of the West of England
+  years: 2024–present
+  funding: UWE share £315,525
+  funder: EPSRC
+  pi: Prof. Djamel Djenouri
+  logo: institutions/uwe.png
+  funder_logos: [projects/epsrc.png]
+  partners: University of Murcia, Siemens SRL and Austrian Institute of Technology (AIT), and UWE Bristol
+  partner_logos: [projects/murcia.png, projects/siemens.png, projects/ait.png, institutions/uwe.png]
+  role_label: Contribution
+  role: Research, methods and experiments on secure and privacy-preserving data processing in machine-learning models, with application to federated learning; regular project meetings and research outputs.
+
+- short: DTL-IDS
+  title: An Optimized Intrusion Detection Framework using Deep Transfer Learning and Genetic Algorithm
+  institution: Prince Sultan University and Edinburgh Napier University
+  years: "2023"
+  funder: Research and Initiatives Center, Prince Sultan University
+  pi: Prof. Wadii Boulila
+  logo: institutions/psu.png
+  funder_logos: [projects/ric.png]
+  partner_logos: [institutions/psu.png, projects/napier.png]
+  role_label: Role
+  role: Contribution to research methods and experiments for AI-enabled intrusion detection; monthly progress meetings and presentations.
+
+- short: FPGA-enabled EdDSA for IIoT
+  institution: Fudan University, Shanghai
+  years: "2023"
+  funder: Guangdong Province Special Fund for Science and Technology Innovation Strategy, National Natural Science Foundation of China, and MoE–China Mobile Project
+  pi: Prof. Zhuo Zou
+  logo: institutions/fudan.png
+  funder_logos: [projects/nsfc.png]
+  role_label: Role
+  role: Designed and implemented the hardware architecture of the Edwards-curve Digital Signature Algorithm (Ed25519). Regular project meetings with the PhD group at the Micro-nano System Center, Fudan University.
+
+- short: PCB Prototyping Machine
+  title: Designing And Development of PCB Prototyping Machine
+  institution: HITEC University
+  years: "2018"
+  funding: 75000 PKR
+  funder: National Grassroots ICT Research Initiative (NGIRI), Islamabad, Pakistan
+  pi: Shahid Latif
+  logo: institutions/hitec.png
+  funder_logos: [projects/ignite.png]
+  role_label: Role
+  role: Designed and developed a PCB Prototyping Machine and presented the working model at a national-level project competition.

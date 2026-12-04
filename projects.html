@@ -1,0 +1,69 @@
+---
+layout: default
+title: Research Projects
+permalink: /projects/
+---
+<section class="page" aria-labelledby="page-title">
+  <div class="container">
+    <header class="page__head">
+      <p class="eyebrow eyebrow--accent">Research and funding</p>
+      <h1 id="page-title" class="page__title">Research Projects</h1>
+    </header>
+
+    <ol class="projects">
+      {% for pr in site.data.projects %}
+      <li>
+        <article class="project" aria-labelledby="proj-{{ forloop.index }}">
+          <div class="project__head">
+            <div class="project__logos">
+              <div class="logo-group">
+                <span class="logo-group__label">Institution</span>
+                <span class="logo-tile"><img src="{{ '/assets/logos/' | append: pr.logo | relative_url }}" alt="{{ pr.institution }}" loading="lazy"></span>
+              </div>
+              {% if pr.funder_logos %}
+              <div class="logo-group">
+                <span class="logo-group__label">Funded by</span>
+                <span class="logo-group__tiles">
+                  {% for fl in pr.funder_logos %}<span class="logo-tile"><img src="{{ '/assets/logos/' | append: fl | relative_url }}" alt="{{ pr.funder }}" loading="lazy"></span>{% endfor %}
+                </span>
+              </div>
+              {% endif %}
+            </div>
+            <span class="entry__dates">{% include icon.html name="calendar" %}{{ pr.years }}</span>
+          </div>
+
+          {% if pr.title %}
+          <p class="project__short">{{ pr.short }}</p>
+          <h2 class="project__title" id="proj-{{ forloop.index }}">{{ pr.title }}</h2>
+          {% else %}
+          <h2 class="project__title" id="proj-{{ forloop.index }}">{{ pr.short }}</h2>
+          {% endif %}
+
+          <dl class="facts">
+            <div><dt>Institution</dt><dd>{{ pr.institution }}</dd></div>
+            <div><dt>Funder</dt><dd>{{ pr.funder }}</dd></div>
+            {% if pr.pi %}<div><dt>Principal Investigator</dt><dd>{{ pr.pi }}</dd></div>{% endif %}
+            {% if pr.funding %}<div><dt>Funding</dt><dd>{{ pr.funding }}</dd></div>{% endif %}
+          </dl>
+
+          {% if pr.role %}
+          <p class="project__role"><span>{{ pr.role_label | default: "Role" }}</span>{{ pr.role }}</p>
+          {% endif %}
+
+          {% if pr.partner_logos or pr.partners %}
+          <div class="project__partners">
+            <span class="logo-group__label">Partners</span>
+            {% if pr.partner_logos %}
+            <span class="logo-group__tiles">
+              {% for pl in pr.partner_logos %}<span class="logo-tile logo-tile--sm"><img src="{{ '/assets/logos/' | append: pl | relative_url }}" alt="" loading="lazy"></span>{% endfor %}
+            </span>
+            {% endif %}
+            {% if pr.partners %}<p class="project__partners-text">{{ pr.partners }}</p>{% endif %}
+          </div>
+          {% endif %}
+        </article>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

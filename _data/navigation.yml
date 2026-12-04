@@ -15,9 +15,9 @@
 - label: Publications
   url: /publications/
   ready: true
-- label: Projects
+- label: Research Projects
   url: /projects/
-  ready: false
+  ready: true
 - label: Presentations
   url: /talks/
   ready: true
