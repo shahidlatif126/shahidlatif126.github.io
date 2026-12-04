@@ -72,7 +72,7 @@
         </ul>
 
         <div class="cta">
-          <a class="btn btn--primary" href="https://scholar.google.com/citations?user=CThRoJQAAAAJ&amp;hl=en" target="_blank" rel="noopener">View publications{% include icon.html name="arrow" %}</a>
+          <a class="btn btn--primary" href="{{ '/publications/' | relative_url }}">View publications{% include icon.html name="arrow" %}</a>
           {% if cv_file %}<a class="btn btn--ghost" href="{{ p.cv | relative_url }}" download>Download CV</a>{% endif %}
           <a class="btn btn--link" href="mailto:{{ p.email }}">Get in touch</a>
         </div>
@@ -94,7 +94,7 @@
     <ul class="stats" aria-label="Key numbers">
       {% for s in p.stats %}
       <li class="stat">
-        <span class="stat__value"><span class="count" data-target="{{ s.value }}">{{ s.value }}</span>{{ s.suffix }}</span>
+        <span class="stat__value">{% assign sv = s.value %}{% if s.auto == "publications" %}{% assign sv = site.data.publications.size %}{% endif %}<span class="count" data-target="{{ sv }}">{{ sv }}</span>{{ s.suffix }}</span>
         <span class="stat__label">{{ s.label }}</span>
       </li>
       {% endfor %}

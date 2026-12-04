@@ -1,0 +1,560 @@
+# ─────────────────────────────────────────────────────────────
+# PUBLICATIONS — one block per paper. The page groups them by year and type automatically.
+#
+# To add a paper: copy one block (from "- id:" down), paste it anywhere, and edit it.
+#   id:        short unique name, lowercase with dashes (used in the paper's web link)
+#   authors:   put your own name between double stars, like **S. Latif**, to show it in bold
+#   type:      journal | conference | book
+#   venue:     journal or conference name;  details: volume (issue), pages — optional
+#   publisher: ieee | acm | elsevier | springer | mdpi | frontiers | wiley | techscience | iop | cabi | icck
+#   doi:       e.g. 10.1109/ACCESS.2025.1234567 — optional; filled automatically by the
+#              "Fetch publication details" tool if left empty
+#   featured:  true  → also shown in "Featured Publications" at the top
+#   award:     text of an award badge — optional
+# Abstracts are collected automatically into _data/pub_meta.yml (see README).
+# ─────────────────────────────────────────────────────────────
+
+- id: 2026-adversarially-robust-few-shot
+  title: Adversarially Robust Few-Shot Learning for AI-Enabled Attack Mitigation in the Internet of Things
+  authors: F. Asiri, N. Alturki, N. Alnazzawi, A.A. Khattak, H. Ali, U. Naeem, **S. Latif**
+  year: 2026
+  type: journal
+  venue: Cluster Computing
+  details: 29 (12), 731
+  publisher: springer
+  doi: ""
+
+- id: 2026-toward-practical-migration-post
+  title: "Toward Practical Migration to Post-Quantum SSH: System-Level Design and Evaluation"
+  authors: S.A. Bakhsh, I. Haq, T. Helmy, F.A. Khan, **S. Latif**, J. Ahmad, M.S. Khan
+  year: 2026
+  type: journal
+  venue: Frontiers in Computer Science
+  details: 8, 1844445
+  publisher: frontiers
+  doi: ""
+
+- id: 2026-topology-aware-hybrid-graph
+  title: Topology-Aware Hybrid Graph–Transformer Network for Alzheimer's Disease Diagnosis from Structural Magnetic Resonance Imaging
+  authors: N.A. Gazem, **S. Latif**, W. Ghaban, S.N. Qasem
+  year: 2026
+  type: journal
+  venue: Frontiers in Computational Neuroscience
+  details: 20, 1–16
+  publisher: frontiers
+  doi: ""
+
+- id: 2026-secure-federated-intrusion-detection
+  title: "Secure Federated Intrusion Detection for Resource-Constrained IoT Devices Using Lightweight Cryptography: A Hardware-Validated Study"
+  authors: Y. Tursynbek, N. Albanbay, D. Djenouri, **S. Latif**, A. Akhmediyarova, et al.
+  year: 2026
+  type: journal
+  venue: Future Internet
+  details: 18 (6), 306
+  publisher: mdpi
+  doi: ""
+
+- id: 2026-adaptive-multi-model-hierarchical
+  title: Adaptive Multi-Model Hierarchical Federated Learning for Robust IoT Intrusion Detection
+  authors: "**S. Latif**, D. Djenouri"
+  year: 2026
+  type: journal
+  venue: Sensors
+  details: 26 (10), 3198
+  publisher: mdpi
+  doi: ""
+
+- id: 2026-lightweight-authentication-protocols-secure
+  title: "Lightweight Authentication Protocols for Secure IoT Communication Networks: A Comprehensive Survey, Taxonomy, and Open Challenges"
+  authors: B. Ghaleb, J. Ahmad, A. Al-Dubai, M.K. Khan, **S. Latif**, M.S. Khan
+  year: 2026
+  type: journal
+  venue: IEEE Communications Surveys & Tutorials
+  publisher: ieee
+  doi: ""
+
+- id: 2026-adversarially-optimized-multi-space
+  title: Adversarially Optimized Multi-Space Prototypical Network for Intrusion Detection in 5G-Enabled IoT Systems
+  authors: "**S. Latif**, J. Ahmad, W. Boulila, D. Djenouri"
+  year: 2026
+  type: journal
+  venue: IEEE Transactions on Machine Learning in Communications and Networking
+  publisher: ieee
+  doi: ""
+  featured: true
+
+- id: 2026-neuromorphic-computing-energy-efficient
+  title: Neuromorphic Computing for Energy-Efficient Machine Intelligence
+  authors: "**S. Latif**, S. Zafar, J. Ahmad, M.Z. Khan, F. Ullah, A.A. Khattak"
+  year: 2026
+  type: journal
+  venue: Engineering Research Express
+  details: 8 (3), 032202
+  publisher: iop
+  doi: ""
+
+- id: 2026-digital-twin-loop-federated
+  title: Digital Twin-in-The-Loop Federated Unlearning for Secure and Resilient Vehicular Networks
+  authors: "**S. Latif**, D. Djenouri, J. Ahmad"
+  year: 2026
+  type: conference
+  venue: 2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall)
+  details: 1–5
+  publisher: ieee
+  doi: ""
+
+- id: 2026-cross-silo-federated-domain
+  title: Cross-Silo Federated Domain Adaptation for Trustworthy and Privacy-Preserving IoT Security in 5G-to-6G Wireless Systems
+  authors: S. Zakzouk, **S. Latif**, L.A. Said, D. Djenouri
+  year: 2026
+  type: conference
+  venue: 2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications
+  publisher: ieee
+  doi: ""
+
+- id: 2026-verifiable-adaptive-federated-learning
+  title: A Verifiable and Adaptive Federated Learning Framework via Zero-Knowledge Proofs and Reputation-Weighted Blockchain
+  authors: D. Djenouri, **S. Latif**, J. Ahmad
+  year: 2026
+  type: conference
+  venue: Proceedings of the Workshop on Advanced Tools, Programming Languages, and PLatforms for Implementing and Evaluating Algorithms for Distributed Systems (ApPLIED 2026)
+  publisher: acm
+  doi: ""
+  featured: true
+
+- id: 2026-federated-few-shot-learning
+  title: "Federated Few-Shot Learning for Internet of Medical Things Applications: Towards Effective AFib Detection"
+  authors: "**S. Latif**, D. Djenouri, J. Ahmad"
+  year: 2026
+  type: conference
+  venue: ICC 2026 – IEEE International Conference on Communications
+  details: 1–6
+  publisher: ieee
+  doi: ""
+
+- id: 2026-lightweight-cryptography-enhanced-federated
+  title: Lightweight Cryptography-Enhanced Federated Learning for Secure IoT Environments
+  authors: Y. Tursynbek, N. Albanbay, D. Djenouri, **S. Latif**, R. Usskenbayeva
+  year: 2026
+  type: conference
+  venue: 2026 IEEE 6th International Conference on Smart Information Systems and Technologies (SIST)
+  publisher: ieee
+  doi: ""
+
+- id: 2026-iotector-integrated-platform-monitoring
+  title: "IoTector: An Integrated Platform for Monitoring and Intelligent Attack Detection in IoT Networks"
+  authors: Y. Tursynbek, N. Albanbay, D. Djenouri, **S. Latif**, I. Samat, A. Akhankyzy
+  year: 2026
+  type: conference
+  venue: 2026 IEEE 6th International Conference on Smart Information Systems and Technologies (SIST)
+  publisher: ieee
+  doi: ""
+
+- id: 2026-gossip-learning-framework-distributed
+  title: A Gossip Learning Framework for Distributed Intrusion Detection in Robot Operating System
+  authors: J. Ahmad, **S. Latif**, E. Rehman, G.B. Brahim, D. Djenouri
+  year: 2026
+  type: conference
+  venue: 2026 12th International Conference on Automation, Robotics and Applications
+  publisher: ieee
+  doi: ""
+
+- id: 2026-edge-intelligence-advanced-deep
+  title: Edge Intelligence Advanced Deep Transfer Learning for IoT Security
+  authors: J. Ahmad, **S. Latif**, W. Boulila, A. Koubaa, M.U. Rehman, I.U. Khan
+  year: 2026
+  type: book
+  venue: Elsevier
+  details: Edited volume
+  role: editor
+  publisher: elsevier
+  doi: 10.1016/C2024-0-01578-0
+
+- id: 2025-mgnn-ids-multi-graph
+  title: "MGNN-IDS: A Multi-Graph Neural Network Approach for Robust Intrusion Detection in the Internet of Things"
+  authors: N. Alnazzawi, F. Asiri, N. Alturki, Z. Laula, S. Zafar, **S. Latif**, J. Ahmad
+  year: 2025
+  type: journal
+  venue: Telecommunication Systems
+  details: 88 (4), 120
+  publisher: springer
+  doi: ""
+
+- id: 2025-optimizing-agricultural-health-compact
+  title: Optimizing Agricultural Health Using a Compact Convolutional Transformer Model for Plant Disease Detection
+  authors: S. Latif, Q.U.A. Mastoi, N.A. Almujally, N. Alnazzawi, M. Hanif, **S. Latif**
+  year: 2025
+  type: journal
+  venue: CABI Agriculture and Bioscience
+  publisher: cabi
+  doi: ""
+
+- id: 2025-interpretable-deep-learning-framework
+  title: An Interpretable Deep Learning Framework for Intrusion Detection in Industrial Internet of Things
+  authors: J. Ahmad, **S. Latif**, I.U. Khan, M.S. Alshehri, M.S. Khan, N. Alasbali, W. Jiang
+  year: 2025
+  type: journal
+  venue: Internet of Things
+  details: 33, 101681
+  publisher: elsevier
+  doi: ""
+
+- id: 2025-enhancing-ieee-1588-ptp
+  title: "Enhancing IEEE 1588 PTP Security for IIoT Networks: A Lightweight Attack Detection and Mitigation Framework"
+  authors: Z. Idrees, **S. Latif**, H. Tahir, L. Zheng
+  year: 2025
+  type: journal
+  venue: Internet of Things
+  details: 33, 101669
+  publisher: elsevier
+  doi: ""
+
+- id: 2025-mitigating-model-poisoning-tampering
+  title: Mitigating Model Poisoning and Tampering in Consumer IoT with HMAC in Split Federated Learning
+  authors: "**S. Latif**, J. Ahmad, W. Al Malwi, F. Asiri, N. Alnazzawi, J. Yang, T.R. Gadekallu"
+  year: 2025
+  type: journal
+  venue: IEEE Transactions on Consumer Electronics
+  publisher: ieee
+  doi: ""
+
+- id: 2025-hardware-security-modules-secure
+  title: Hardware Security Modules for Secure Communications in the Industrial Internet of Things
+  authors: "**S. Latif**, D. Djenouri, Z. Idrees, J. Ahmad, Q. Mastoi, Z. Zou"
+  year: 2025
+  type: journal
+  venue: IEEE Communications Surveys & Tutorials
+  publisher: ieee
+  doi: ""
+  featured: true
+
+- id: 2025-stochastic-prototypical-network-few
+  title: A Stochastic Prototypical Network for Few-Shot Intrusion Detection in CAN-Based IoV Network
+  authors: J. Ahmad, **S. Latif**, D. Djenouri, F. Ullah, M.S. Khan, M.M. Saad, R.H. Jhaveri, et al.
+  year: 2025
+  type: journal
+  venue: IEEE Open Journal of the Communications Society
+  publisher: ieee
+  doi: ""
+  featured: true
+
+- id: 2025-hybrid-wasserstein-gan-autoencoder
+  title: A Hybrid Wasserstein GAN and Autoencoder Model for Robust Intrusion Detection in IoT
+  authors: M.S. Alshehri, O. Saidani, W. Al Malwi, F. Asiri, **S. Latif**, A.A. Khattak, J. Ahmad
+  year: 2025
+  type: journal
+  venue: Computer Modeling in Engineering & Sciences
+  details: 143 (3), 3899–3920
+  publisher: techscience
+  doi: ""
+
+- id: 2025-aruc-gan-cyclegan-based
+  title: "ARUC-GAN: A CycleGAN-Based Attention Residual U-Net for Low-Dose CT Denoising in Smart Healthcare"
+  authors: M. Mansour, D. Djenouri, L.A. Said, **S. Latif**, A. Maalel, A.M.S. Abdelhadi
+  year: 2025
+  type: journal
+  venue: IEEE Access
+  details: 13, 72544–72557
+  publisher: ieee
+  doi: ""
+
+- id: 2025-federated-learning-iot-environments
+  title: "Federated Learning in IoT Environments: Examining the Three-Way See-Saw for Privacy, Model-Performance, and Network-Efficiency"
+  authors: R. Laidi, N. Merabtine, D. Djenouri, **S. Latif**, H.A. Qadir, Y. Djenouri, et al.
+  year: 2025
+  type: journal
+  venue: IEEE Communications Surveys & Tutorials
+  details: 28, 1025–1058
+  publisher: ieee
+  doi: ""
+
+- id: 2025-explainable-ai-medical-imaging
+  title: "Explainable AI in Medical Imaging: An Interpretable and Collaborative Federated Learning Model for Brain Tumor Classification"
+  authors: Q. Mastoi, **S. Latif**, S. Brohi, J. Ahmad, A. Alqhatani, M.S. Alshehri, et al.
+  year: 2025
+  type: journal
+  venue: Frontiers in Oncology
+  details: 15, 1–16
+  publisher: frontiers
+  doi: ""
+
+- id: 2025-enhancing-fall-detection-alzheimer
+  title: Enhancing Fall Detection in Alzheimer's Patients Using Unsupervised Domain Adaptation
+  authors: N.A. Gazem, S.N. Qasem, U. Naeem, **S. Latif**, I. Nafea, F. Saeed, M.U. Rehman
+  year: 2025
+  type: journal
+  venue: Computer Modeling in Engineering & Sciences
+  details: 144 (1)
+  publisher: techscience
+  doi: ""
+
+- id: 2025-neuroprivatevr-differential-privacy-framework
+  title: "NeuroPrivateVR: A Differential Privacy Framework for Secure Emotion Data in Immersive Virtual Reality"
+  authors: H. Nasir, W. Riaz, R. Ullah, **S. Latif**, M. Khan
+  year: 2025
+  type: journal
+  venue: ICCK Transactions on Information Security and Cryptography
+  details: 1 (1), 42–51
+  publisher: icck
+  doi: ""
+
+- id: 2025-x-tinybert-explainable-lightweight
+  title: "X-TinyBERT: An Explainable and Lightweight BERT Framework for Intrusion Detection in IoT"
+  authors: "**S. Latif**, Q.U.A. Mastoi, D. Djenouri, M.S.S. Alshehri, J. Ahmad"
+  year: 2025
+  type: conference
+  venue: 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+  publisher: ieee
+  doi: ""
+
+- id: 2025-few-shot-learning-iot
+  title: "Few-Shot Learning for IoT Intrusion Detection: An Attention-Based Siamese Network Approach"
+  authors: "**S. Latif**, J. Ahmad, W. Boulila, M.S. Khan, D. Djenouri"
+  year: 2025
+  type: conference
+  venue: 29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems (KES 2025)
+  details: Procedia Computer Science, 270, 4553–4562
+  publisher: elsevier
+  doi: ""
+
+- id: 2025-two-tier-secure-federated
+  title: A Two-Tier Secure Federated Learning Framework with Lightweight Cryptography for Edge-Cloud Collaboration
+  authors: "**S. Latif**, D. Djenouri"
+  year: 2025
+  type: conference
+  venue: 2025 IEEE 35th International Telecommunication Networks and Applications Conference
+  publisher: ieee
+  doi: ""
+  award: Highly Commended Paper Award, IEEE ITNAC 2025
+
+- id: 2025-serverless-federated-learning-framework
+  title: A Serverless Federated Learning Framework with Blockchain and Homomorphic Encryption
+  authors: "**S. Latif**, D. Djenouri, J. Ahmad"
+  year: 2025
+  type: conference
+  venue: 2025 IEEE 35th International Telecommunication Networks and Applications Conference
+  publisher: ieee
+  doi: ""
+
+- id: 2025-adaptive-edge-cloud-collaboration
+  title: Adaptive Edge-Cloud Collaboration for Dynamic Threat Detection in IoT Networks
+  authors: J. Ahmad, T. Zhukabayeva, **S. Latif**, L. Zholshiyeva
+  year: 2025
+  type: conference
+  venue: 2025 IEEE Conference on Standards for Communications and Networking (CSCN)
+  publisher: ieee
+  doi: ""
+
+- id: 2025-integrated-approach-mitigate-poisoning
+  title: An Integrated Approach to Mitigate Poisoning Attacks in Federated Learning Frameworks
+  authors: "**S. Latif**, D. Djenouri, A. Adamatzky"
+  year: 2025
+  type: conference
+  venue: 2025 International Joint Conference on Neural Networks (IJCNN)
+  publisher: ieee
+  doi: ""
+
+- id: 2025-enhancing-security-privacy-federated
+  title: "Enhancing Security and Privacy in Federated Learning for Distributed Systems: The REMINDER Approach"
+  authors: F.J. Cortés-Delgado, E.M. Campos, J.L. Hernández-Ramos, A. Skarmeta, et al.
+  year: 2025
+  type: conference
+  venue: Global Internet of Things and Edge Computing Summit
+  publisher: ""
+  doi: ""
+
+- id: 2025-federated-learning-meets-recursive
+  title: "Federated Learning Meets Recursive Self-Distillation: A Scalable Malware Detection Framework for IoVs"
+  authors: "**S. Latif**, R. Louadj, D. Djenouri"
+  year: 2025
+  type: conference
+  venue: 2025 IEEE 101st Vehicular Technology Conference (VTC2025-Spring)
+  publisher: ieee
+  doi: ""
+
+- id: 2024-dtl-ids-optimized-intrusion
+  title: "DTL-IDS: An Optimized Intrusion Detection Framework Using Deep Transfer Learning and Genetic Algorithm"
+  authors: "**S. Latif**, W. Boulila, A. Koubaa, Z. Zou, J. Ahmad"
+  year: 2024
+  type: journal
+  venue: Journal of Network and Computer Applications
+  details: 221, 103784
+  publisher: elsevier
+  doi: ""
+  featured: true
+
+- id: 2024-novel-hybrid-framework-realistic
+  title: A Novel Hybrid Framework for Realistic UAV Detection Using a Mixed RF Signal Database
+  authors: N. Merabtine, V. Loscri, D. Djenouri, **S. Latif**
+  year: 2024
+  type: conference
+  venue: 2024 IEEE Future Networks World Forum (FNWF)
+  details: 669–674
+  publisher: ieee
+  doi: ""
+
+- id: 2024-lightweight-integrity-driven-federated
+  title: A Lightweight Integrity-Driven Federated Learning Approach to Mitigate Poisoning Attacks in IoT
+  authors: "**S. Latif**, D. Djenouri, J.L. Hernandez-Ramos, A. Skarmeta, J. Ahmad"
+  year: 2024
+  type: conference
+  venue: 2024 IEEE Future Networks World Forum (FNWF)
+  details: 771–776
+  publisher: ieee
+  doi: ""
+
+- id: 2023-exploring-chatgpt-capabilities-limitations
+  title: "Exploring ChatGPT Capabilities and Limitations: A Survey"
+  authors: A. Koubaa, W. Boulila, L. Ghouti, A. Alzahem, **S. Latif**
+  year: 2023
+  type: journal
+  venue: IEEE Access
+  details: 11, 118698–118721
+  publisher: ieee
+  doi: ""
+
+- id: 2023-unlocking-potential-medical-imaging
+  title: Unlocking the Potential of Medical Imaging with ChatGPT's Intelligent Diagnostics
+  authors: A. Alzahem, **S. Latif**, W. Boulila, A. Koubaa
+  year: 2023
+  type: conference
+  venue: 27th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems (KES 2023)
+  details: Procedia Computer Science
+  publisher: elsevier
+  doi: ""
+
+- id: 2022-drann-pso-deep-random
+  title: "DRaNN_PSO: A Deep Random Neural Network with Particle Swarm Optimization for Intrusion Detection in the Industrial Internet of Things"
+  authors: J. Ahmad, S.A. Shah, **S. Latif**, F. Ahmed, Z. Zou, N. Pitropakis
+  year: 2022
+  type: journal
+  venue: Journal of King Saud University – Computer and Information Sciences
+  details: 34 (10)
+  publisher: elsevier
+  doi: ""
+
+- id: 2022-intrusion-detection-framework-internet
+  title: Intrusion Detection Framework for the Internet of Things Using a Dense Random Neural Network
+  authors: "**S. Latif**, S.S. Jamal, F. Ahmed, J. Ahmad, A. Zahid, K. Dashtipour, M.U. Aftab, et al."
+  year: 2022
+  type: journal
+  venue: IEEE Transactions on Industrial Informatics
+  details: 18 (9), 6435–6444
+  publisher: ieee
+  doi: ""
+
+- id: 2022-new-ensemble-based-intrusion
+  title: A New Ensemble-Based Intrusion Detection System for Internet of Things
+  authors: A. Abbas, M.A. Khan, **S. Latif**, M. Ajaz, A.A. Shah, J. Ahmad
+  year: 2022
+  type: journal
+  venue: Arabian Journal for Science and Engineering
+  details: 47 (2), 1805–1819
+  publisher: springer
+  doi: ""
+
+- id: 2021-deep-learning-industrial-internet
+  title: "Deep Learning for the Industrial Internet of Things (IIoT): A Comprehensive Survey of Techniques, Implementation Frameworks, Potential Applications, and Future Directions"
+  authors: "**S. Latif**, M. Driss, W. Boulila, Z.E. Huma, S.S. Jamal, Z. Idrees, J. Ahmad"
+  year: 2021
+  type: journal
+  venue: Sensors
+  details: 21 (22), 7518
+  publisher: mdpi
+  doi: ""
+
+- id: 2021-blockchain-technology-industrial-internet
+  title: "Blockchain Technology for the Industrial Internet of Things: A Comprehensive Survey on Security Challenges, Architectures, Applications, and Future Research Directions"
+  authors: "**S. Latif**, Z. Idrees, Z.E. Huma, J. Ahmad"
+  year: 2021
+  type: journal
+  venue: Transactions on Emerging Telecommunications Technologies, e4337
+  publisher: wiley
+  doi: ""
+
+- id: 2021-hybrid-deep-random-neural
+  title: A Hybrid Deep Random Neural Network for Cyberattack Detection in the Industrial Internet of Things
+  authors: Z. Huma, **S. Latif**, J. Ahmad, Z. Idrees, A. Ibrar, Z. Zou, F. Alqahtani, et al.
+  year: 2021
+  type: journal
+  venue: IEEE Access
+  details: 9, 55595–55605
+  publisher: ieee
+  doi: ""
+
+- id: 2021-blockchain-based-architecture-secure
+  title: A Blockchain-Based Architecture for Secure and Trustworthy Operations in the Industrial Internet of Things
+  authors: "**S. Latif**, Z. Idrees, J. Ahmad, L. Zheng, Z. Zou"
+  year: 2021
+  type: journal
+  venue: Journal of Industrial Information Integration
+  details: 21, 100190
+  publisher: elsevier
+  doi: ""
+
+- id: 2021-voting-classifier-based-intrusion
+  title: Voting Classifier-Based Intrusion Detection for IoT Networks
+  authors: M.A. Khan, M.A. Khan Khattak, **S. Latif**, A.A. Shah, M. Ur Rehman, W. Boulila, et al.
+  year: 2021
+  type: conference
+  venue: "Advances on Smart and Soft Computing: Proceedings of ICACIn 2021"
+  details: 313–328
+  publisher: springer
+  doi: ""
+
+- id: 2020-ieee-1588-clock-synchronization
+  title: "IEEE 1588 for Clock Synchronization in Industrial IoT and Related Applications: A Review on Contributing Technologies, Protocols and Enhancement Methodologies"
+  authors: Z. Idrees, J. Granados, Y. Sun, **S. Latif**, L. Gong, Z. Zou, L. Zheng
+  year: 2020
+  type: journal
+  venue: IEEE Access
+  details: 8, 155660–155678
+  publisher: ieee
+  doi: ""
+
+- id: 2020-novel-attack-detection-scheme
+  title: A Novel Attack Detection Scheme for the Industrial Internet of Things Using a Lightweight Random Neural Network
+  authors: "**S. Latif**, Z. Zou, Z. Idrees, J. Ahmad"
+  year: 2020
+  type: journal
+  venue: IEEE Access
+  details: 8 (1), 89337–89350
+  publisher: ieee
+  doi: ""
+
+- id: 2020-drann-deep-random-neural
+  title: "DRaNN: A Deep Random Neural Network Model for Intrusion Detection in Industrial IoT"
+  authors: "**S. Latif**, Z. Zou, Z. Idrees, J. Ahmad"
+  year: 2020
+  type: conference
+  venue: 2020 International Conference on UK-China Emerging Technologies (UCET)
+  publisher: ieee
+  doi: ""
+
+- id: 2019-design-development-wireless-controlled
+  title: Design and Development of a Wireless Controlled Human Aide Robot
+  authors: "**S. Latif**, S.A. Javed, Z.E. Huma, I. Fatima, A. Ejaz, U. Naeem"
+  year: 2019
+  type: conference
+  venue: 2019 International Symposium on Recent Advances in Electrical Engineering
+  publisher: ieee
+  doi: ""
+
+- id: 2019-implementation-ball-beam-system
+  title: Implementation of Ball and Beam System Using Classical and Advanced Control Techniques
+  authors: "**S. Latif**, E. Muhammad, U. Naeem"
+  year: 2019
+  type: conference
+  venue: 2019 International Conference on Applied and Engineering Mathematics (ICAEM)
+  publisher: ieee
+  doi: ""
+
+- id: 2019-design-development-muscle-flex
+  title: Design and Development of Muscle and Flex Sensor Controlled Robotic Hand for Disabled Persons
+  authors: "**S. Latif**, J. Javed, M. Ghafoor, M. Moazzam, A.A. Khan"
+  year: 2019
+  type: conference
+  venue: 2019 International Conference on Applied and Engineering Mathematics (ICAEM)
+  publisher: ieee
+  doi: ""
+

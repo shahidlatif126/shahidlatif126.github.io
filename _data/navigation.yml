@@ -14,7 +14,7 @@
   ready: false
 - label: Publications
   url: /publications/
-  ready: false
+  ready: true
 - label: Projects
   url: /projects/
   ready: false

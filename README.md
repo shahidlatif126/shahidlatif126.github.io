@@ -38,8 +38,8 @@ If something is mistyped, GitHub emails you, and the previous version of the sit
 
 ## Pages and the top menu
 
-Each tab in the top menu is a separate page: **Home** (`index.html`), **Education** (`education.html`, at `/education/`)
-and **Experience** (`experience.html`, at `/experience/`).
+Each tab in the top menu is a separate page: **Home** (`index.html`), **Education** (`/education/`),
+**Experience** (`/experience/`) and **Publications** (`/publications/`).
 More tabs are listed in `_data/navigation.yml`. Each one appears when its page is built and set to `ready: true`.
 
 ## Add a degree or a position
@@ -49,6 +49,26 @@ the line before the next one, paste it at the top, and change the text. To add a
 upload it to `assets/logos/institutions/` and put its file name after `logo:`. Every logo is shown at the
 same height automatically. Click **Commit changes**.
 
+## Publications
+
+All papers are in **`_data/publications.yml`**, one block per paper. The page groups them by year and by
+type (journal, conference, book) automatically, and the publication count on the Home page updates itself.
+
+**Add a paper:** copy one block (from `- id:` down), paste it, and edit it. The comments at the top of the file
+explain each field. Put your own name as `**S. Latif**` so it shows in bold. Add `featured: true` to show it in
+Featured Publications.
+
+**Abstracts and DOIs** are collected automatically into `_data/pub_meta.yml` by the
+**Fetch publication details** tool:
+
+1. On GitHub, open the **Actions** tab. If asked, click **I understand my workflows, go ahead and enable them**.
+2. Click **Fetch publication details** on the left, then **Run workflow → Run workflow**.
+3. After 2–3 minutes it finishes, saves the abstracts, and the site rebuilds. The run's summary lists any paper
+   it could not find; you can paste those abstracts into `_data/pub_meta.yml` by hand.
+
+The tool also runs by itself whenever you change `_data/publications.yml`, so new papers get their abstract
+automatically. Papers without an abstract show a link to the publisher's page instead.
+
 ## Folder guide
 
 | Path | What it is |
@@ -57,15 +77,21 @@ same height automatically. Click **Commit changes**.
 | `_data/profile.yml` | Your profile content |
 | `_data/experience.yml` | Professional experience (newest first) |
 | `_data/education.yml` | Education (newest first) |
+| `_data/publications.yml` | All publications |
+| `_data/pub_meta.yml` | DOIs and abstracts (filled automatically) |
+| `_data/publishers.yml` | Publisher names and logos |
 | `_data/navigation.yml` | Tabs in the top menu (each appears when its page is built) |
-| `index.html`, `education.html`, `experience.html` | The Home, Education and Experience pages |
-| `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `footer.html`, `icon.html` |
+| `index.html`, `education.html`, `experience.html`, `publications.html` | The pages |
+| `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `pub-item.html` (one publication), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
 | `assets/logos/tools/` | FedSim Studio and FedSim Studio PET logos |
+| `assets/logos/publishers/` | Publisher logos |
+| `scripts/fetch_metadata.py`, `.github/workflows/` | The tool that collects abstracts and DOIs |
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |
 | `assets/css/main.css` | Colours, fonts and layout |
 | `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers |
+| `assets/js/publications.js` | Publication filters, search and the detail panel |
 | `assets/img/` | Your profile photo |
 
 ## Credits

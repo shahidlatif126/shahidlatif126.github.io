@@ -1,0 +1,40 @@
+# Publisher logos used on the Publications page.
+# A publication's "publisher:" value must match one of these keys.
+# logo: shown large in the publication's detail panel.
+# logo_small: shown small in the list (optional; uses logo if missing).
+
+ieee:
+  name: IEEE
+  logo: ieee.png
+acm:
+  name: ACM
+  logo: acm.png
+  logo_small: acm-mark.png
+elsevier:
+  name: Elsevier
+  logo: elsevier.png
+  logo_small: elsevier-wordmark.png
+springer:
+  name: Springer Nature
+  logo: springer.png
+mdpi:
+  name: MDPI
+  logo: mdpi.png
+frontiers:
+  name: Frontiers
+  logo: frontiers.png
+wiley:
+  name: Wiley
+  logo: wiley.png
+techscience:
+  name: Tech Science Press
+  logo: techscience.png
+iop:
+  name: IOP Publishing
+  logo: iop.png
+cabi:
+  name: CABI
+  logo: cabi.png
+icck:
+  name: ICCK
+  logo: icck.png

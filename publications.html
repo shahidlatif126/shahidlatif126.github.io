@@ -1,0 +1,129 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+scripts: [publications.js]
+---
+{% assign pubs = site.data.publications %}
+{% assign years = pubs | map: "year" | uniq | sort | reverse %}
+{% assign scholar = site.data.profile.links | where: "icon", "scholar" | first %}
+
+<section class="page" aria-labelledby="page-title">
+  <div class="container">
+    <header class="page__head page__head--row">
+      <div>
+        <p class="eyebrow eyebrow--accent">Research output</p>
+        <h1 id="page-title" class="page__title">Publications</h1>
+        <p class="page__intro">Journal articles, conference papers and books, newest first. Select any title to read its abstract.</p>
+      </div>
+      {% if scholar %}
+      <a class="btn btn--ghost" href="{{ scholar.url }}" target="_blank" rel="noopener">{% include icon.html name="scholar" %}Google Scholar profile</a>
+      {% endif %}
+    </header>
+
+    <!-- Featured publications (featured: true in _data/publications.yml) -->
+    {% assign featured = pubs | where: "featured", true %}
+    {% if featured.size > 0 %}
+    <section class="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title" class="block-title">Featured Publications</h2>
+      <ul class="featured__grid">
+        {% for p in featured %}
+        {% assign pubr = site.data.publishers[p.publisher] %}
+        {% assign plogo = pubr.logo_small | default: pubr.logo %}
+        <li>
+          <a class="fcard" href="#{{ p.id }}" data-open="{{ p.id }}">
+            <span class="fcard__top">
+              <span class="fcard__meta">{% if p.type == 'journal' %}Journal article{% elsif p.type == 'conference' %}Conference paper{% else %}Book{% endif %} · {{ p.year }}</span>
+              {% if pubr %}<span class="pub-logo"><img src="{{ '/assets/logos/publishers/' | append: plogo | relative_url }}" alt="{{ pubr.name }}" loading="lazy"></span>{% endif %}
+            </span>
+            <span class="fcard__title">{{ p.title }}</span>
+            <span class="fcard__venue">{{ p.venue }}</span>
+            <span class="fcard__more">Read abstract{% include icon.html name="arrow" %}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <!-- Filters and search -->
+    <div class="pub-toolbar" role="search">
+      <div class="chips" role="group" aria-label="Filter by type">
+        <button type="button" class="chip-btn" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip-btn" data-filter="journal" aria-pressed="false">Journal Articles</button>
+        <button type="button" class="chip-btn" data-filter="conference" aria-pressed="false">Conference Papers</button>
+        <button type="button" class="chip-btn" data-filter="book" aria-pressed="false">Books</button>
+      </div>
+      <label class="search">
+        <span class="visually-hidden">Search publications</span>
+        {% include icon.html name="search" %}
+        <input type="search" id="pub-search" placeholder="Search title, author or venue" autocomplete="off">
+      </label>
+    </div>
+
+    <nav class="year-jump" aria-label="Jump to year">
+      {% for y in years %}<a href="#y-{{ y }}">{{ y }}</a>{% endfor %}
+    </nav>
+
+    <!-- Year-wise list -->
+    <div class="pub-list">
+      {% for y in years %}
+      {% assign in_year = pubs | where: "year", y %}
+      <section class="year" id="y-{{ y }}" aria-labelledby="yh-{{ y }}">
+        <h2 class="year__title" id="yh-{{ y }}">{{ y }}</h2>
+        {% assign groups = "journal:Journal Articles|conference:Conference Papers|book:Books" | split: "|" %}
+        {% for g in groups %}
+          {% assign gk = g | split: ":" | first %}
+          {% assign gl = g | split: ":" | last %}
+          {% assign items = in_year | where: "type", gk %}
+          {% if items.size > 0 %}
+          <div class="pub-group" data-group="{{ gk }}">
+            <h3 class="pub-group__title">{{ gl }}</h3>
+            <ol class="pubs">
+              {% for p in items %}{% include pub-item.html p=p %}{% endfor %}
+            </ol>
+          </div>
+          {% endif %}
+        {% endfor %}
+      </section>
+      {% endfor %}
+      <p class="pub-empty" id="pub-empty" hidden>No publications match your search.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Detail panel, filled by assets/js/publications.js -->
+<dialog class="pub-dialog" id="pub-dialog" aria-labelledby="pd-title">
+  <div class="pd">
+    <div class="pd__head">
+      <span class="pd__logo"><img id="pd-logo" src="" alt=""></span>
+      <button type="button" class="icon-btn pd__close" id="pd-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="pd__body">
+      <p class="pd__meta" id="pd-meta"></p>
+      <h2 class="pd__title" id="pd-title"></h2>
+      <p class="pd__authors" id="pd-authors"></p>
+      <div class="pd__venue">
+        <span class="pd__label">Published in</span>
+        <p id="pd-venue"></p>
+      </div>
+      <p class="pd__award" id="pd-award" hidden></p>
+      <div class="pd__abstract">
+        <span class="pd__label">Abstract</span>
+        <div id="pd-abstract"></div>
+      </div>
+    </div>
+    <div class="pd__actions">
+      <a class="btn btn--primary" id="pd-link" href="#" target="_blank" rel="noopener">View paper{% include icon.html name="external" %}</a>
+      <button type="button" class="btn btn--ghost" id="pd-cite">Copy citation</button>
+      <button type="button" class="btn btn--link" id="pd-share">Copy link</button>
+    </div>
+  </div>
+</dialog>
+
+<script type="application/json" id="pub-data">{{ pubs | jsonify }}</script>
+<script type="application/json" id="pub-meta">{{ site.data.pub_meta | jsonify }}</script>
+<script type="application/json" id="pub-publishers">{{ site.data.publishers | jsonify }}</script>
+<script>window.PUB_LOGO_BASE = "{{ '/assets/logos/publishers/' | relative_url }}";</script>

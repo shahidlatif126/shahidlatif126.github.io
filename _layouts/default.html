@@ -30,5 +30,6 @@
   </main>
   {% include footer.html %}
   <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ v }}" defer></script>
+  {% for js in page.scripts %}<script src="{{ '/assets/js/' | append: js | relative_url }}?v={{ v }}" defer></script>{% endfor %}
 </body>
 </html>
