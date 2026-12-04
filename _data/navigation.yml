@@ -18,9 +18,9 @@
 - label: Projects
   url: /projects/
   ready: false
-- label: Talks
+- label: Presentations
   url: /talks/
-  ready: false
+  ready: true
 - label: Contact
   url: /contact/
   ready: false

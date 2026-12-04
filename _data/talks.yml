@@ -1,0 +1,91 @@
+# ─────────────────────────────────────────────────────────────
+# CONFERENCE PRESENTATIONS — newest first.
+# To add a talk: copy one block (from "- acronym:" down), paste it at the top, and edit it.
+#   photo:  file name inside assets/img/talks/ (landscape; it is cropped to 16:9 automatically).
+#           Leave it out to show a plain card with the city name instead.
+#   papers: the talk(s) given. "id" links to the paper on the Publications page
+#           (copy the id from _data/publications.yml). Leave "id" out for a paper not yet listed.
+# ─────────────────────────────────────────────────────────────
+
+- acronym: IEEE ITNAC 2026
+  name: 36th IEEE International Telecommunication Networks and Applications Conference
+  dates: 25–27 November 2026
+  venue: RMIT University
+  city: Melbourne, Australia
+  photo: melbourne-itnac2026.jpg
+  landmark: Flinders Street Station, Melbourne
+  papers:
+    - title: "A Secure and Adaptive Edge-Intelligence Federated Learning Framework for Distributed Healthcare Networks: The CoA Use Case"
+      note: To appear in IEEE Xplore
+
+- acronym: IEEE VTC2026-Fall
+  name: IEEE 104th Vehicular Technology Conference
+  dates: 6–9 September 2026
+  city: Boston, MA, USA
+  photo: boston-vtc2026.jpg
+  landmark: Leonard P. Zakim Bridge and the Boston skyline
+  papers:
+    - id: 2026-digital-twin-loop-federated
+
+- acronym: IEEE PIMRC 2026
+  name: IEEE International Symposium on Personal, Indoor and Mobile Radio Communications
+  dates: 1–4 September 2026
+  venue: Marina Bay Sands Expo & Convention Centre
+  city: Singapore
+  photo: singapore-pimrc2026.jpg
+  landmark: Marina Bay Sands, Singapore
+  papers:
+    - id: 2026-cross-silo-federated-domain
+
+- acronym: IEEE ICC 2026
+  name: IEEE International Conference on Communications
+  dates: 24–28 May 2026
+  city: Glasgow, Scotland, UK
+  photo: glasgow-icc2026.jpg
+  landmark: The SEC Armadillo and Finnieston Crane on the River Clyde, Glasgow
+  papers:
+    - id: 2026-federated-few-shot-learning
+
+- acronym: IEEE ITNAC 2025
+  name: 35th IEEE International Telecommunication Networks and Applications Conference
+  dates: 26–28 November 2025
+  city: Christchurch, New Zealand
+  papers:
+    - id: 2025-two-tier-secure-federated
+    - id: 2025-serverless-federated-learning-framework
+
+- acronym: IEEE FMLDS 2025
+  name: IEEE International Conference on Future Machine Learning and Data Science
+  dates: 2–5 November 2025
+  city: Los Angeles, USA
+  photo: los-angeles-fmlds2025.jpg
+  landmark: Griffith Observatory, Los Angeles
+  papers:
+    - id: 2025-x-tinybert-explainable-lightweight
+
+- acronym: KES 2025
+  name: 29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems
+  dates: 10–12 September 2025
+  city: Osaka, Japan
+  photo: osaka-kes2025.jpg
+  landmark: Osaka Castle
+  papers:
+    - id: 2025-few-shot-learning-iot
+
+- acronym: IEEE IJCNN 2025
+  name: IEEE International Joint Conference on Neural Networks
+  dates: 30 June – 5 July 2025
+  venue: Pontifical Gregorian University
+  city: Rome, Italy
+  papers:
+    - id: 2025-integrated-approach-mitigate-poisoning
+
+- acronym: IEEE FNWF 2024
+  name: IEEE Future Networks World Forum
+  dates: 15–17 October 2024
+  city: Dubai, UAE
+  photo: dubai-fnwf2024.jpg
+  landmark: Burj Khalifa and the Dubai skyline
+  papers:
+    - id: 2024-lightweight-integrity-driven-federated
+    - id: 2024-novel-hybrid-framework-realistic

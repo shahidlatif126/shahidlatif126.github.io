@@ -1,0 +1,64 @@
+---
+layout: default
+title: Conference Presentations
+permalink: /talks/
+---
+<section class="page" aria-labelledby="page-title">
+  <div class="container">
+    <header class="page__head">
+      <p class="eyebrow eyebrow--accent">Talks around the world</p>
+      <h1 id="page-title" class="page__title">Conference Presentations</h1>
+    </header>
+
+    <ul class="talks">
+      {% for t in site.data.talks %}
+      <li>
+        <article class="talk" aria-labelledby="talk-{{ forloop.index }}">
+          <div class="talk__media">
+            {% if t.photo %}
+              <img src="{{ '/assets/img/talks/' | append: t.photo | relative_url }}" alt="{{ t.landmark | default: t.city }}" loading="lazy" width="1200" height="675">
+            {% else %}
+              <div class="talk__placeholder" aria-hidden="true">
+                <img src="{{ '/assets/brand/logo-mark.png' | relative_url }}" alt="">
+                <span>{{ t.city | split: ',' | first }}</span>
+              </div>
+            {% endif %}
+            <span class="talk__badge">{{ t.acronym }}</span>
+            <span class="talk__city">{% include icon.html name="pin" %}{{ t.city }}</span>
+          </div>
+
+          <div class="talk__body">
+            <h2 class="talk__name" id="talk-{{ forloop.index }}">{{ t.name }}</h2>
+            <p class="talk__meta">
+              <span>{% include icon.html name="calendar" %}{{ t.dates }}</span>
+              {% if t.venue %}<span>{% include icon.html name="pin" %}{{ t.venue }}</span>{% endif %}
+            </p>
+
+            {% if t.papers %}
+            <div class="talk__papers">
+              <span class="talk__label">{% if t.papers.size > 1 %}Papers presented{% else %}Paper presented{% endif %}</span>
+              <ul>
+                {% for tp in t.papers %}
+                  {% if tp.id %}
+                    {% assign pub = site.data.publications | where: "id", tp.id | first %}
+                    <li>
+                      <a class="talk__paper" href="{{ '/publications/' | relative_url }}#{{ tp.id }}">{{ pub.title | default: tp.title }}</a>
+                      {% if pub.award %}<span class="tag tag--award">{% include icon.html name="award" %}Highly Commended Paper</span>{% endif %}
+                    </li>
+                  {% else %}
+                    <li>
+                      <span class="talk__paper talk__paper--plain">{{ tp.title }}</span>
+                      {% if tp.note %}<span class="tag">{{ tp.note }}</span>{% endif %}
+                    </li>
+                  {% endif %}
+                {% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+          </div>
+        </article>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

@@ -39,7 +39,7 @@ If something is mistyped, GitHub emails you, and the previous version of the sit
 ## Pages and the top menu
 
 Each tab in the top menu is a separate page: **Home** (`index.html`), **Education** (`/education/`),
-**Experience** (`/experience/`) and **Publications** (`/publications/`).
+**Experience** (`/experience/`), **Publications** (`/publications/`) and **Presentations** (`/talks/`).
 More tabs are listed in `_data/navigation.yml`. Each one appears when its page is built and set to `ready: true`.
 
 ## Add a degree or a position
@@ -69,6 +69,14 @@ Featured Publications.
 The tool also runs by itself whenever you change `_data/publications.yml`, so new papers get their abstract
 automatically. Papers without an abstract show a link to the publisher's page instead.
 
+## Conference presentations
+
+Talks are in **`_data/talks.yml`**, newest first. To add one, copy a block, paste it at the top and edit it.
+Upload a landscape photo of the city to `assets/img/talks/` and put its file name after `photo:` (any size;
+it is cropped to the same shape automatically). Without a photo, the card shows the city name instead.
+Under `papers:`, put the paper's `id` from `_data/publications.yml` to link the talk to its paper,
+or a `title:` for a paper that is not in the list yet.
+
 ## Folder guide
 
 | Path | What it is |
@@ -80,8 +88,9 @@ automatically. Papers without an abstract show a link to the publisher's page in
 | `_data/publications.yml` | All publications |
 | `_data/pub_meta.yml` | DOIs and abstracts (filled automatically) |
 | `_data/publishers.yml` | Publisher names and logos |
+| `_data/talks.yml` | Conference presentations |
 | `_data/navigation.yml` | Tabs in the top menu (each appears when its page is built) |
-| `index.html`, `education.html`, `experience.html`, `publications.html` | The pages |
+| `index.html`, `education.html`, `experience.html`, `publications.html`, `talks.html` | The pages |
 | `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `pub-item.html` (one publication), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
 | `assets/logos/tools/` | FedSim Studio and FedSim Studio PET logos |
@@ -92,7 +101,7 @@ automatically. Papers without an abstract show a link to the publisher's page in
 | `assets/css/main.css` | Colours, fonts and layout |
 | `assets/js/main.js` | Theme switch, menu, name in the top bar on scroll, counting numbers |
 | `assets/js/publications.js` | Publication filters, search and the detail panel |
-| `assets/img/` | Your profile photo |
+| `assets/img/` | Your profile photo; `talks/` holds the landmark photos |
 
 ## Credits
 
