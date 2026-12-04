@@ -190,7 +190,7 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 .link-pill--email:hover .ic { color: var(--teal); }
 
 /* Photo side */
-.hero__visual { position: relative; width: 100%; max-width: 320px; margin: 0 auto; }
+.hero__visual { position: relative; width: 100%; max-width: 280px; margin: 0 auto; }
 .photo {
   position: relative; aspect-ratio: 4 / 5; border-radius: 28px; overflow: hidden;
   background: var(--photo); border: 1px solid var(--border);
@@ -324,7 +324,7 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
   .hero { padding: 40px 0 40px; }
   .hero__grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "visual" "body" "tools"; row-gap: 0; }
   .hero__side { display: contents; }
-  .hero__visual { margin: 36px auto 64px; max-width: 280px; }
+  .hero__visual { margin: 36px auto 64px; max-width: 260px; }
   .hero__tools { max-width: none; margin-top: 40px; }
   .chip--location { right: -6px; }
   .project-card { margin: -40px 8px 0 -8px; }
