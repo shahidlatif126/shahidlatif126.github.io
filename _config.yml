@@ -6,8 +6,8 @@ description: >-
 author: Dr Shahid Latif
 lang: en-GB
 
-# Your site address. If you later use a custom domain, change url to it.
-url: "https://shahidlatif126.github.io"
+# Your site address (custom domain). The CNAME file in this folder holds the same domain.
+url: "https://shahidlatifawan.com"
 baseurl: ""
 
 # Image shown when the link is shared on LinkedIn, X, WhatsApp, etc.

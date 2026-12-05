@@ -76,10 +76,10 @@ stats:
 tools_title: Technical Tools Developed
 tools:
   - name: FedSim Studio
-    url: https://shahidlatif126.github.io/FedSim-Studio/
+    url: https://shahidlatifawan.com/FedSim-Studio/
     logo: fedsim-studio.png
   - name: FedSim Studio PET
-    url: https://shahidlatif126.github.io/FedSim-PET-Lab/
+    url: https://shahidlatifawan.com/FedSim-PET-Lab/
     logo: fedsim-pet.png
 
 current_project:
