@@ -244,6 +244,37 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 .stat__value { font-family: var(--font-head); font-size: 40px; font-weight: 700; line-height: 1.1; color: var(--heading); }
 .stat__label { margin-top: 4px; font-size: 14px; color: var(--muted); line-height: 1.4; }
 
+/* ---------- Technical skills (Home page) ---------- */
+.skills { padding: 72px 0 88px; border-top: 1px solid var(--border); }
+.skills__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.skill-card {
+  padding: 22px 22px 24px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border);
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.skill-card:hover { border-color: var(--teal); box-shadow: var(--shadow); transform: translateY(-2px); }
+.skill-card__title { margin: 0 0 16px; display: flex; align-items: center; gap: 12px; font-size: 17px; }
+.skill-card__icon {
+  flex: none; width: 40px; height: 40px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(13, 148, 136, 0.12); color: var(--accent-text);
+}
+.skill-card__icon .ic { width: 22px; height: 22px; }
+.skill-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 12px 4px 4px;
+  border-radius: 999px; background: var(--bg); border: 1px solid var(--border);
+  font-size: 13.5px; font-weight: 500; color: var(--heading); line-height: 1.2;
+  transition: border-color .2s;
+}
+.skill-chip:hover { border-color: var(--teal); }
+.skill-chip__logo {   /* white disc keeps every brand colour readable in light and dark mode */
+  flex: none; width: 28px; height: 28px; border-radius: 50%; background: #FFFFFF; border: 1px solid #E5EAF1;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.skill-chip__logo img { width: 18px; height: 18px; object-fit: contain; }
+.skill-chip__logo .ic { width: 16px; height: 16px; color: #0B2545; }
+.skill-chip--wide { padding: 4px 14px; background: #FFFFFF; height: 38px; }
+.skill-chip__word { height: 13px; width: auto; }
+
 /* ---------- Inner pages ---------- */
 .page { padding: 72px 0 96px; }
 .page__head { margin-bottom: 40px; }
@@ -624,6 +655,9 @@ a.talk__paper:hover { color: var(--accent-text); text-decoration-color: var(--te
   .logo-tile img { height: 40px; max-width: 180px; }
   .talk__name { font-size: 17px; }
 }
+@media (max-width: 1080px) {
+  .skills__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 900px) {
   .talks, .svc__grid, .awards, .contact { grid-template-columns: minmax(0, 1fr); }
   .review { grid-template-columns: minmax(0, 1fr); }
@@ -631,6 +665,8 @@ a.talk__paper:hover { color: var(--accent-text); text-decoration-color: var(--te
 @media (max-width: 640px) {
   .ccard { flex-wrap: wrap; padding: 18px; }
   .ccard__logo { display: none; }
+  .skills { padding: 48px 0 64px; }
+  .skills__grid { grid-template-columns: minmax(0, 1fr); }
   .ccard__value { font-size: 16px; }
   .svc__title { font-size: 22px; }
 }
