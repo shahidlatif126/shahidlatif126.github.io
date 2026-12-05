@@ -1,0 +1,30 @@
+{% comment %} Technical Skills section on the Home page. Content: _data/skills.yml {% endcomment %}
+<section class="skills" id="skills" aria-labelledby="skills-title">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow eyebrow--accent">Expertise</p>
+      <h2 id="skills-title" class="section__title">Technical Skills</h2>
+    </header>
+    <div class="skills__grid">
+      {% for g in site.data.skills %}
+      <article class="skill-card">
+        <h3 class="skill-card__title"><span class="skill-card__icon">{% include icon.html name=g.icon %}</span>{{ g.group }}</h3>
+        <ul class="skill-chips">
+          {% for s in g.items %}
+          <li class="skill-chip{% if s.wide %} skill-chip--wide{% endif %}" title="{{ s.name }}">
+            {% if s.wide %}
+              <img class="skill-chip__word" src="{{ '/assets/logos/skills/' | append: s.logo | relative_url }}" alt="{{ s.name }}" loading="lazy">
+            {% else %}
+              <span class="skill-chip__logo">
+                {% if s.logo %}<img src="{{ '/assets/logos/skills/' | append: s.logo | relative_url }}" alt="" loading="lazy">{% else %}{% include icon.html name="chip" %}{% endif %}
+              </span>
+              <span>{{ s.name }}</span>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

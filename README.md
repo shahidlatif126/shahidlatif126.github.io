@@ -91,6 +91,11 @@ Copy a block in the right section, paste it and edit it. Award photos go in `ass
 The Contact page uses `emails`, `address_lines` and `map_url` in **`_data/profile.yml`**. Email addresses are put
 together by the browser, so spam robots that read the page's source code do not see them.
 
+## Technical skills
+
+The Technical Skills section on the Home page comes from **`_data/skills.yml`**: one card per group.
+To add a skill, add a line under `items:` with its name and, optionally, a logo file from `assets/logos/skills/`.
+
 ## Folder guide
 
 | Path | What it is |
@@ -105,13 +110,15 @@ together by the browser, so spam robots that read the page's source code do not 
 | `_data/talks.yml` | Conference presentations |
 | `_data/projects.yml` | Research projects |
 | `_data/service.yml` | Service & Awards |
+| `_data/skills.yml` | Technical Skills (Home page) |
 | `_data/navigation.yml` | Tabs in the top menu (each appears when its page is built) |
 | `index.html`, `education.html`, `experience.html`, `publications.html`, `projects.html`, `talks.html`, `service.html`, `contact.html` | The pages |
-| `_includes/` | Page parts: `header.html`, `hero.html`, `entry.html` (one timeline card), `pub-item.html` (one publication), `footer.html`, `icon.html` |
+| `_includes/` | Page parts: `header.html`, `hero.html`, `skills.html`, `entry.html` (one timeline card), `pub-item.html` (one publication), `footer.html`, `icon.html` |
 | `assets/logos/institutions/` | University logos |
 | `assets/logos/tools/` | FedSim Studio and FedSim Studio PET logos |
 | `assets/logos/publishers/` | Publisher logos |
 | `assets/logos/projects/` | Funder and partner logos |
+| `assets/logos/skills/` | Skill logos |
 | `scripts/fetch_metadata.py`, `.github/workflows/` | The tool that collects abstracts and DOIs |
 | `_layouts/default.html` | The page frame |
 | `assets/brand/` | Logo (light and dark), favicon, link-sharing image |

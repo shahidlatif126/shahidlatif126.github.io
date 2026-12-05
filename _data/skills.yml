@@ -1,0 +1,57 @@
+# ─────────────────────────────────────────────────────────────
+# TECHNICAL SKILLS — shown on the Home page below the key numbers.
+# Each group is one card. To add a skill, add a line under "items:".
+#   logo: file name inside assets/logos/skills/ (leave out to show a small chip icon instead)
+#   wide: true  → the logo is a word (like Blackboard) and is shown instead of the name
+# ─────────────────────────────────────────────────────────────
+
+- group: Programming
+  icon: code
+  items:
+    - { name: C++, logo: cplusplus.svg }
+    - { name: Python, logo: python.svg }
+    - { name: Microcontroller programming }
+
+- group: AI / Machine Learning
+  icon: nodes
+  items:
+    - { name: PyTorch, logo: pytorch.svg }
+    - { name: TensorFlow, logo: tensorflow.svg }
+    - { name: Keras, logo: keras.svg }
+    - { name: Flower, logo: flower.svg }
+    - { name: FedML, logo: fedml.png }
+    - { name: Hugging Face Transformers, logo: huggingface.svg }
+
+- group: Cybersecurity
+  icon: shield
+  items:
+    - { name: Wireshark, logo: wireshark.svg }
+
+- group: Embedded / Hardware
+  icon: chip
+  items:
+    - { name: Arduino, logo: arduino.svg }
+    - { name: STM microcontrollers, logo: stm.svg }
+    - { name: NVIDIA Jetson, logo: nvidia.svg }
+    - { name: Raspberry Pi, logo: raspberrypi.svg }
+    - { name: MATLAB, logo: matlab.png }
+
+- group: Research Tools
+  icon: flask
+  items:
+    - { name: LaTeX, logo: latex.svg }
+    - { name: GitHub, logo: github.svg }
+    - { name: Google Colab, logo: colab.svg }
+    - { name: Jupyter Notebook, logo: jupyter.svg }
+    - { name: AMD Vivado Design Suite, logo: amd.svg }
+
+- group: Teaching Tools
+  icon: cap
+  items:
+    - { name: Moodle, logo: moodle.svg }
+    - { name: Blackboard, logo: blackboard.png, wide: true }
+    - { name: Microsoft Teams, logo: teams.png }
+    - { name: Google Classroom, logo: classroom.svg }
+    - { name: Chaoxing Learning, logo: chaoxing.png }
+    - { name: Tencent Meeting, logo: tencentmeeting.png }
+    - { name: DingTalk, logo: dingtalk.png }
