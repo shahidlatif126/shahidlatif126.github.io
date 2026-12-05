@@ -244,6 +244,35 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); }
 .stat__value { font-family: var(--font-head); font-size: 40px; font-weight: 700; line-height: 1.1; color: var(--heading); }
 .stat__label { margin-top: 4px; font-size: 14px; color: var(--muted); line-height: 1.4; }
 
+/* ---------- Google Scholar badge (Home page) ---------- */
+.scholar {
+  margin-top: 20px; display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 28px;
+  padding: 20px 26px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border);
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.scholar:hover { border-color: #4285F4; box-shadow: var(--shadow); transform: translateY(-2px); color: inherit; }
+.scholar__brand { display: flex; align-items: center; gap: 14px; }
+.scholar__logo {
+  flex: none; width: 52px; height: 52px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center;
+  background: #FFFFFF; border: 1px solid #E5EAF1;
+}
+.scholar__logo .ic { width: 30px; height: 30px; color: #4285F4; }
+.scholar__head { display: flex; flex-direction: column; line-height: 1.25; }
+.scholar__name { font-family: var(--font-head); font-weight: 700; font-size: 18px; color: var(--heading); }
+.scholar__updated { font-size: 12.5px; color: var(--muted); }
+.scholar__metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding-left: 28px; border-left: 1px solid var(--border); }
+.scholar__metric { display: flex; flex-direction: column; }
+.scholar__value { font-family: var(--font-head); font-size: 32px; font-weight: 700; line-height: 1.1; color: var(--heading); }
+.scholar__label { font-size: 13.5px; font-weight: 600; color: var(--heading); }
+.scholar__since { font-size: 12px; color: var(--muted); }
+.scholar__chart { display: flex; align-items: flex-end; gap: 5px; height: 64px; }
+.scholar__bar { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; height: 100%; width: 18px; }
+.scholar__bar > span { width: 100%; border-radius: 4px 4px 0 0; background: #4285F4; opacity: .85; }
+.scholar__bar:last-child > span { opacity: .45; }   /* current year so far */
+.scholar__bar small { font-size: 10px; color: var(--muted); line-height: 1; }
+.scholar__cta { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--accent-text); white-space: nowrap; }
+.scholar__cta .ic { width: 15px; height: 15px; }
+
 /* ---------- Technical skills (Home page) ---------- */
 .skills { padding: 72px 0 88px; border-top: 1px solid var(--border); }
 .skills__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
@@ -657,6 +686,9 @@ a.talk__paper:hover { color: var(--accent-text); text-decoration-color: var(--te
 }
 @media (max-width: 1080px) {
   .skills__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .scholar { grid-template-columns: auto 1fr; }
+  .scholar__chart { grid-column: 1; }
+  .scholar__cta { justify-self: end; }
 }
 @media (max-width: 900px) {
   .talks, .svc__grid, .awards, .contact { grid-template-columns: minmax(0, 1fr); }
@@ -666,6 +698,10 @@ a.talk__paper:hover { color: var(--accent-text); text-decoration-color: var(--te
   .ccard { flex-wrap: wrap; padding: 18px; }
   .ccard__logo { display: none; }
   .skills { padding: 48px 0 64px; }
+  .scholar { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 18px; }
+  .scholar__metrics { padding-left: 0; border-left: 0; padding-top: 16px; border-top: 1px solid var(--border); }
+  .scholar__value { font-size: 26px; }
+  .scholar__cta { justify-self: start; }
   .skills__grid { grid-template-columns: minmax(0, 1fr); }
   .ccard__value { font-size: 16px; }
   .svc__title { font-size: 22px; }

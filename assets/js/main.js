@@ -49,13 +49,13 @@
   var counters = document.querySelectorAll('.count');
   function run(el) {
     var target = parseInt(el.getAttribute('data-target'), 10) || 0;
-    if (reduceMotion) { el.textContent = target; return; }
+    if (reduceMotion) { el.textContent = target.toLocaleString('en-GB'); return; }
     var start = null, dur = 1400;
     function step(ts) {
       if (!start) start = ts;
       var p = Math.min(1, (ts - start) / dur);
       var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased);
+      el.textContent = Math.round(target * eased).toLocaleString('en-GB');
       if (p < 1) requestAnimationFrame(step);
     }
     el.textContent = '0';
