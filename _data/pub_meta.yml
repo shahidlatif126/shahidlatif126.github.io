@@ -1,3 +1,933 @@
 # Filled automatically by the "Fetch publication details" tool (.github/workflows/fetch-publications.yml).
-# Holds each paper's DOI, link and abstract, keyed by the paper's id. You do not need to edit this file.
-{}
+# Holds each paper's DOI, link and abstract, keyed by the paper's id.
+# You can also paste or correct an abstract here by hand; the tool keeps it.
+2026-adversarially-robust-few-shot:
+  doi: 10.1007/s10586-026-06528-5
+  url: https://doi.org/10.1007/s10586-026-06528-5
+  abstract: The rapid expansion of Internet of Things (IoT) environments has introduced significant security
+    challenges, particularly due to limited labeled data and increasing vulnerability to adversarial attacks.
+    Traditional intrusion detection systems (IDS) struggle to generalize under such constraints, while
+    existing few-shot learning (FSL) approaches remain sensitive to adversarial perturbations. This work
+    proposes a hybrid intrusion detection framework that integrates prototypical few-shot learning with
+    adversarial training to address both data scarcity and robustness. The proposed model employs a Prototypical
+    Network to learn discriminative embeddings from limited samples and incorporates adversarial optimization
+    into the episodic training process to enhance resilience against gradient-based attacks, including
+    FGSM, C&W, DeepFool, and PGD. Experimental evaluation on the IDSIoT2024 dataset demonstrates that
+    the proposed framework achieves high classification performance with only three samples per class,
+    attaining over $$93\%$$ accuracy under benign conditions. In adversarial settings, performance initially
+    degrades significantly but is restored to $$80-90\%$$ accuracy after adversarial training under white-box
+    gradient-based attacks. The results confirm that integrating adversarial training within the few-shot
+    learning paradigm improves both generalization and robustness, making the proposed approach suitable
+    for secure and resource-constrained IoT environments.
+2026-toward-practical-migration-post:
+  doi: 10.3389/fcomp.2026.1844445
+  url: https://doi.org/10.3389/fcomp.2026.1844445
+  abstract: The migration of remote-access and industrial communication systems from classical public-key
+    cryptography to post-quantum cryptography (PQC) requires careful evaluation at both the protocol and
+    system levels. This paper presents PQC-E2E-CA, a system-level evaluation framework for reviewing post-quantum
+    and hybrid cryptographic configurations in Secure Shell (SSH). The framework integrates OQS-enabled
+    OpenSSH and OpenSSL with Linux netem network emulation, automated experiment execution, SCP integrity
+    verification, and statistical post-processing. The evaluation separates key exchange behavior from
+    host key authentication. Specifically, it measures ML-KEM and hybrid ML-KEM as SSH key exchange mechanisms,
+    and ML-DSA as a host-key signature mechanism. Experiments are conducted under controlled RTT and packet-loss
+    conditions using a gateway virtualised client-server testbed. The results show that ML-KEM and hybrid
+    ML-KEM can be integrated into SSH without prohibitive application-level session setup overhead in
+    the evaluated environment. Among the evaluated configurations, ML-KEM-768 demonstrates comparatively
+    lower SSH session establishment latency at 50 ms RTT with 0% packet loss. ML-DSA-44 achieves the lowest
+    host-key authentication latency under the same conditions and maintains relatively stable performance
+    at 150 ms RTT with 5% packet loss. SCP throughput results for 100 MB and 200 MB transfers indicate
+    that sustained transfer performance is mainly influenced by RTT and transport-layer dynamics using
+    a single dominant key exchange configuration. These findings support migration toward standardized
+    post-quantum mechanisms in SSH-based gateway and remote-access environments, provided that algorithm
+    choice and system configuration are validated under representative workloads and network conditions.
+2026-topology-aware-hybrid-graph:
+  doi: 10.3389/fncom.2026.1834764
+  url: https://doi.org/10.3389/fncom.2026.1834764
+  abstract: Introduction Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized
+    by localized cortical atrophy and large-scale disruption of brain connectivity. Although deep learning
+    (DL) methods have shown promise for neuroimaging-based diagnosis, many approaches fail to jointly
+    capture localized structural changes and global network-level degeneration. Methods We propose a topology-aware
+    hybrid DL framework for AD classification from structural MRI. The model integrates (1) a 3D convolutional
+    neural network (CNN) to extract volumetric morphometric features, (2) a dynamic graph attention network
+    (GAT) to infer patient-specific structural connectivity without predefined atlases, and (3) a topology-biased
+    Vision Transformer (Topo-ViT) that incorporates this connectivity into global attention. The framework
+    is trained under strict subject-level data segregation and optimized using focal loss with an AUC-driven
+    strategy. Results Evaluated on a structural MRI dataset derived from the OASIS cohort, the proposed
+    model achieved a test ROC-AUC of 0.857, with an overall accuracy of 85% and high sensitivity in detecting
+    demented cases. Ablation studies show that topology-guided attention improves performance over CNN
+    and hybrid baselines. Additional analyses reveal stable connectivity patterns and well-separated latent
+    representations Discussion The results demonstrate that integrating topology-aware mechanisms enables
+    more coherent modeling of AD as a network-level disorder. The proposed framework captures both local
+    and global structural patterns, offering improved diagnostic reliability. Further validation on larger
+    datasets is required for clinical deployment.
+2026-secure-federated-intrusion-detection:
+  doi: 10.20944/preprints202605.0029.v1
+  url: https://doi.org/10.20944/preprints202605.0029.v1
+  abstract: Federated learning (FL) enables distributed model training in IoT environments while keeping
+    raw data on local devices. However, protecting model-update exchange is difficult on microcontroller-class
+    devices due to strict latency, memory, and energy constraints. Existing studies often evaluate lightweight
+    cryptography outside complete FL pipelines or on more powerful hardware, leaving its practical overhead
+    on MCU-class devices insufficiently explored. This paper presents an end-to-end, hardware-validated
+    secure framework for exchanging model updates in federated learning on resource-constrained IoT microcontrollers.
+    Implemented on ESP32-based edge devices, the framework combines light-weight block ciphers (SPECK,
+    SIMON, and PRESENT), HMAC-SHA256 for integrity verification, and ECDH-HKDF for session-key establishment.
+    The evaluation assessed latency, throughput, RAM/ROM footprint, and energy consumption. Results show
+    that SPECK provides the lowest overhead (0.13 µs/byte, 8.68 MB/s, 138.3 mJ), SIMON offers intermediate
+    performance (0.41 µs/byte, 1.96 MB/s, 184.9 mJ), and PRESENT incurs the highest computational cost
+    (89.37 µs/byte, 0.011 MB/s, 446.2 mJ). In the CICIoT2023 federated intrusion detection evaluation,
+    the secure model maintained stable convergence and achieved 85.43% accuracy after 20 rounds, remaining
+    close to the centralized baseline. These findings demonstrate the practical feasibility of secure
+    model-update exchange in FL on real IoT microcontrollers and provide hardware-grounded guidance for
+    cipher selection under tight resource budgets.
+2026-adaptive-multi-model-hierarchical:
+  doi: 10.3390/s26103198
+  url: https://doi.org/10.3390/s26103198
+  abstract: The rapid growth of the Internet of Things (IoT) has introduced significant cybersecurity
+    challenges in highly distributed, heterogeneous, and privacy-sensitive environments. Traditional centralized
+    intrusion detection approaches and conventional federated learning (FL) frameworks, which rely on
+    single-model aggregation, are often inadequate in the presence of extreme non-IID data and adversarial
+    conditions. This study proposes an Adaptive Multi-Model Hierarchical Federated Learning (AMM-HFL)
+    framework for robust IoT intrusion detection. The framework operates across client, edge, and cloud
+    tiers and introduces a unified integration of similarity-aware clustering, multi-model aggregation,
+    and dynamic client-side model selection. Unlike existing hierarchical FL approaches, AMM-HFL maintains
+    multiple global models, enabling adaptive personalization and improved representation of heterogeneous
+    data distributions. At the edge level, model updates are clustered to isolate anomalous contributions,
+    while the cloud performs meta-aggregation to refine diverse model representations. Experimental evaluation
+    on the IDSIoT2024 dataset demonstrates detection accuracy up to 96.83–97.54% under IID and 95.64–97.52%
+    under non-IID conditions, while maintaining low computational and cryptographic overhead.
+2026-lightweight-authentication-protocols-secure:
+  doi: 10.1109/comst.2026.3691266
+  url: https://doi.org/10.1109/comst.2026.3691266
+  abstract: The exponential growth of the Internet of Things (IoT) demands robust yet efficient authentication
+    mechanisms to secure heterogeneous communication networks including resource-constrained devices and
+    multi-tier infrastructures. This paper presents a systematic and comprehensive survey of lightweight
+    authentication protocols in IoT communication networks, supported by a structured systematic literature
+    review methodology. The survey outlines foundational cryptographic primitives and security requirements,
+    and introduces a multi-dimensional taxonomy that maps authentication schemes across cryptographic
+    primitives, authentication types, application domains, security goals, and implementation environments.
+    Building on this taxonomy, the paper reviews cryptography-based, hardware-based, and hybrid authentication
+    approaches, followed by quantitative comparative analysis of computational cost, communication and
+    storage overhead, energy consumption, and formal security validation models. The results show that
+    hash/XOR-based schemes offer very low computation but remain vulnerable to advanced attacks, PUF-based
+    designs provide hardware-rooted trust yet suffer from environmental instability and reconstruction
+    overhead, ECC-based schemes achieve strong security with compact keys but incur non-trivial resource
+    cost, while post-quantum mechanisms enhance quantum resilience but currently impose significant communication
+    and latency burdens for constrained IoT devices. Blockchain-assisted authentication improves decentralised
+    trust at the expense of protocol and infrastructure overhead. Finally, the paper consolidates critical
+    insights and open challenges including scalable key management, lightweight formal security assurance,
+    reliable hardware trust, and post-quantum readiness, providing directions for future secure IoT authentication
+    research.
+2026-adversarially-optimized-multi-space:
+  doi: 10.1109/tmlcn.2026.3673694
+  url: https://doi.org/10.1109/tmlcn.2026.3673694
+  abstract: Existing state-of-the-art IDS solutions in 5G-enabled IoT, including deep convolutional architectures,
+    are constrained by data scarcity, limited edge resources, and poor robustness in few-shot learning
+    (FSL) scenarios with scarce attack samples. To address these limitations, we propose MSPL-IDS, a robust
+    FSL-based intrusion detection framework tailored for 5G-enabled IoT environments. Unlike existing
+    methods that rely on a single embedding space and are highly vulnerable to adversarial perturbations,
+    MSPL-IDS employs multi-space prototypical learning to project traffic features into multiple complementary
+    embedding spaces, generating diverse class prototypes that strengthen decision boundaries against
+    evasion attacks. A dual-loss adversarial training strategy jointly improves classification accuracy
+    and robustness, while an attention mechanism adaptively selects the most reliable embedding spaces
+    during inference, enabling low-latency deployment at the network edge. Comprehensive experiments on
+    the 5G-NIDD benchmark demonstrate that MSPL-IDS significantly outperforms state-of-the-art deep learning
+    and FSL-based IDSs under adversarial conditions. While representative models such as ResNet and Inception
+    experience catastrophic accuracy drops to as low as 21.2% under evasion attacks, MSPL-IDS consistently
+    maintains detection accuracy above 87% in identical few-shot settings. On average, the proposed framework
+    achieves accuracy gains of 31.8% under FGSM and 26.4% under PGD attacks, with improvements exceeding
+    54% at high perturbation levels (ϵ ≥ 0.15), while preserving near-optimal clean-data accuracy (88.2–94.9%).
+2026-neuromorphic-computing-energy-efficient:
+  doi: 10.1088/2631-8695/ae1d0c
+  url: https://doi.org/10.1088/2631-8695/ae1d0c
+  abstract: Neuromorphic computing has gained a significant amount of attention from industry as well
+    as the research community as a means of overcoming the growing energy demands of machine intelligence.
+    Neuromorphic systems offer promising computation approaches by mimicking the functioning of the human
+    brain’s energy-efficient neural processing. This perspective explores the significance of energy efficiency
+    in artificial intelligence (AI) systems, examines the potential issues associated with traditional
+    AI architectures, and highlights the importance of neuromorphic computing as a sustainable solution.
+    It also provides an overview of the working principle of neuromorphic systems, a spiking neural network
+    (SNN) implementation, and the comparative advantages over conventional computing architectures. This
+    perspective further investigates several real-world applications to assess the potential of neuromorphic
+    computing to perform real-time and energy-efficient operations. Although they offer significant advantages,
+    neuromorphic systems face multiple challenges regarding materials development, fabrication techniques,
+    large-scale deployments, and a lack of standard software tools. Finally, this perspective outlines
+    potential research directions to explore the role of neuromorphic computing in next-generation AI
+    systems.
+2026-digital-twin-loop-federated:
+  doi: 10.1109/vtc2026-fall68024.2026.11758535
+  url: https://doi.org/10.1109/vtc2026-fall68024.2026.11758535
+  abstract: Federated Learning (FL) enables collaborative intelligence in Internet of Vehicles (IoV) systems
+    while preserving data privacy; however, compromised vehicles can inject stealthy backdoors that propagate
+    through the global model, threatening safety-critical operations. Existing defenses primarily rely
+    on retraining after attack detection, resulting in severe service disruptions and significant communication
+    overhead. This paper proposes Digital Twin-in-the-Loop Federated Unlearning (DT-FU), a resilient recovery
+    framework that enables zeroround model restoration without retraining. DT-FU introduces a Gradient
+    Slicing protocol that isolates client updates into disjoint aggregation slices and integrates a Digital
+    Twin verification loop to detect anomalous behavior using Attack Success Rate (ASR) thresholds. Upon
+    detection, selective re-aggregation removes only malicious slice contributions, preserving benign
+    knowledge. Experiments on the GTSRB dataset under sequential multi-attack scenarios show that DT-FU
+    reduces final ASR to 0.48% while achieving 97.59% accuracy and 97.9% service availability. Compared
+    to retraining-based defenses, DT-FU eliminates recovery downtime and reduces communication overhead
+    by 34%, demonstrating secure and high-availability learning for vehicular networks.
+2026-cross-silo-federated-domain:
+  doi: 10.1109/pimrc69400.2026.11711583
+  url: https://doi.org/10.1109/pimrc69400.2026.11711583
+  abstract: The convergence of large-scale Internet of Things (IoT) deployments with emerging 5G-to-6G
+    wireless systems introduces unprecedented security challenges due to extreme network heterogeneity,
+    evolving traffic dynamics, and stringent privacy requirements. Deep learning (DL)-based intrusion
+    detection systems (IDS) often suffer from severe performance degradation when deployed across heterogeneous
+    domains, while centralized training is increasingly impractical in 6G multi-stakeholder ecosystems
+    due to data privacy and trust constraints. This paper proposes a unified, privacy-preserving, and
+    trustworthy security framework that integrates cross-silo federated learning (FL), progressive domain
+    adaptation (DA), and knowledge distillation (KD) to enable generalizable intrusion detection for next-generation
+    wireless systems. The framework first performs federated pre-training across distributed IoT silos
+    to construct a global backbone model without sharing raw data, supporting privacy-by-design principles
+    essential for 6G architectures. A progressive two-stage DA strategy based on correlation alignment
+    is then employed to mitigate distribu-tional discrepancies between IoT and 5G-to-6G traffic domains.
+    Finally, KD compresses the adapted teacher model into a lightweight student network suitable for real-time
+    deployment on resource-constrained edge devices. Extensive evaluations on the IDSIoT2024 and 5G-NIDD
+    datasets demonstrate that the proposed approach achieves over 90% accuracy on the source domain while
+    maintaining 78-80% accuracy and F1-scores above 0.82 on an unseen target domain, with a compact model
+    size of 0.19 M B and sub-millisecond inference latency. These results highlight the framework's effectiveness
+    in delivering trustworthy, privacy-aware, and adaptive security intelligence, positioning it as a
+    practical enabler for AI-enabled 6G wireless systems.
+2026-verifiable-adaptive-federated-learning:
+  doi: 10.1145/3820355.3820391
+  url: https://doi.org/10.1145/3820355.3820391
+  abstract: This article addresses the security of Federated Learning (FL) in distributed systems against
+    a range of attacks, including model poisoning and unverifiable client behavior, while ensuring the
+    semantic correctness of gradient updates. It proposes ZK-FedLedger, a verifiable and adaptive FL framework
+    that integrates multi-constraint zero-knowledge proofs with a reputation-weighted Byzantine fault-tolerant
+    blockchain consensus. Each client generates a zk-SNARK proof certifying that its update satisfies
+    both an adaptive norm bound and a geometric alignment constraint relative to a trusted reference gradient.
+    Verified commitments are recorded on-chain, while model parameters are aggregated off-chain using
+    a hybrid storage architecture that minimizes blockchain overhead. Experimental evaluation on MNIST
+    demonstrates stable convergence, with test accuracies of 98.17% (IID) and 94.93% (Non-IID), and near-perfect
+    detection of major poisoning attacks. The results show that ZK-FedLedger enables proactive, cryptographically
+    verifiable FL without compromising scalability or model performance.
+2026-federated-few-shot-learning:
+  doi: 10.1109/icc59461.2026.11587721
+  url: https://doi.org/10.1109/icc59461.2026.11587721
+  abstract: The use of data from IoT devices in critical applications, such as atrial fibrillation (AFib)
+    detection in the medical domain, faces significant challenges related to privacy, communication costs,
+    and computational limitations. Moreover, traditional cloud-based AI methods are often unsuitable due
+    to data privacy laws, high data transmission costs, and the statistical differences (non-IID data)
+    across devices and institutions. To overcome these limitations, this work introduces a Federated Few-Shot
+    Learning (FFSL) framework that combines prototypical networks with a lightweight one-dimensional convolutional
+    neural network (1D-CNN) encoder, enabling effective AFib classification with minimal labeled data
+    across distributed healthcare institutions. The proposed framework was evaluated using a real patient
+    ECG dataset, and the results show it achieved a peak accuracy of 91.25% with a high AFib recall of
+    96% across 1-shot, 5-shot, and 10-shot scenarios, which clearly outperforms all the benchmark models
+    compared to. The results demonstrate the framework’s practicality for privacy-preserving, resource-efficient,
+    and generalizable AFib detection in decentralized clinical settings.
+2026-lightweight-cryptography-enhanced-federated:
+  doi: 10.1109/sist61674.2026.11596099
+  url: https://doi.org/10.1109/sist61674.2026.11596099
+  abstract: Federated learning (FL) enables collaborative model training in Internet of Things (IoT) environments
+    while preserving data locality; however, transmitted model updates remain vulnerable to eavesdropping
+    and in-transit tampering over insecure communication channels. This paper presents a hardware-level
+    evaluation of lightweight cryptographic protection for FL update exchange on resource-constrained
+    ESP32 devices. In the proposed framework, client-side model updates are protected during transmission
+    using the lightweight block ciphers SIMON, SPECK, and PRESENT with integrity verification. The framework
+    was evaluated on the CICIoT2023 dataset under a practical FL setting with three clients and five communication
+    rounds. The main focus of the study is the analysis of securityinduced overhead in terms of RAM/ROM
+    footprint, encryption and decryption latency, throughput, and energy consumption. In addition, the
+    impact of protected update exchange on FL model performance was assessed. The results show that SPECK
+    provides the most favorable efficiency on ESP32, achieving an encryption latency of$0.1348 \mu \mathrm{s}
+    / \mathrm{B}$and energy consumption of 138.3 mJ, while the protected federated model achieved 89.12%
+    accuracy and outperformed the centralized baseline of 86.15 % under the evaluated conditions. These
+    findings demonstrate that lightweight confidentiality and integrity protection can be integrated into
+    FL update exchange on microcontroller-class IoT devices with practical overhead.
+2026-iotector-integrated-platform-monitoring:
+  doi: 10.1109/sist61674.2026.11596347
+  url: https://doi.org/10.1109/sist61674.2026.11596347
+  abstract: Existing intrusion detection system (IDS) research for Internet of Things (IoT) networks has
+    focused on centralized learning and attack-detection architectures, leading to the development of
+    predominantly centralized IDS platforms. While such approaches simplify system coordination, they
+    may not always be suitable for decentralized IoT environments, where traffic data are distributed
+    across autonomous devices and reduce communication network traffic. In this paper, we present IoTector,
+    a monitoring-oriented intrusion detection platform designed for decentralized IoT environments. IoTector
+    enables multiple distributed IoT clients to collaboratively train deep learning–based intrusion detection
+    models using local traffic data under a FedAvg-based federated learning paradigm, without sharing
+    raw data. The platform is evaluated across configurations of up to 10 distributed clients over 20
+    communication rounds. The platform supports continuous traffic capture, event logging and alerting,
+    device-level monitoring, and interactive visualization within a unified web-based environment. To
+    evaluate the proposed platform, multiple deep learning architectures, including DNN, CNN, and CNN–LSTM,
+    are evaluated on the CICIoT2023 dataset (80/20 train-test split) within the IoTector framework. Experimental
+    results from pilot deployment show that the CNN-based model delivers the best performance, achieving
+    95.27% accuracy, a 94.92% F1-score, and an average inference latency of approximately 1.4 ms per sample,
+    which validates IoTector as a practical system-level platform that bridges the gap between IDS research
+    and operational deployment in decentralized IoT environments.
+2026-gossip-learning-framework-distributed:
+  doi: 10.1109/icara69401.2026.11480348
+  url: https://doi.org/10.1109/icara69401.2026.11480348
+  abstract: The widespread adoption of the Robot Operating System (ROS) in modern robotics has introduced
+    significant cybersecurity vulnerabilities due to its distributed architecture. Traditional centralized,
+    server-dependent federated learning (FL)-based Intrusion Detection Systems (IDSs) struggle with single
+    points of failure, communication overhead, and poor scalability in dynamic robotic networks. To overcome
+    these challenges, this paper introduces a novel, fully decentralized IDS framework leveraging Gossip
+    Learning (GL). The proposed workflow involves each ROS node training a local classifier and periodically
+    sharing its model parameters with a random peer via gossiping. The receiving node integrates the incoming
+    model with its own via weighted averaging, enabling gradual knowledge dissemination. The framework's
+    performance is systematically investigated across fully connected, ring, and star network topologies
+    to assess the impact of communication constraints. Experimental validation on the ROSIDS 23 dataset
+    demonstrates rapid convergence and exceptional robustness, achieving over 96% accuracy and an ROC-AUC
+    score of approximately 0.99. Notably, the resource-efficient ring topology delivers performance nearly
+    identical to the fully connected network, highlighting the framework's practical viability for securing
+    distributed robotic systems.
+2026-edge-intelligence-advanced-deep:
+  doi: 10.1016/c2024-0-01578-0
+  url: https://doi.org/10.1016/c2024-0-01578-0
+2025-mgnn-ids-multi-graph:
+  doi: 10.1007/s11235-025-01352-5
+  url: https://doi.org/10.1007/s11235-025-01352-5
+2025-optimizing-agricultural-health-compact:
+  doi: 10.1079/ab.2025.0083
+  url: https://doi.org/10.1079/ab.2025.0083
+  abstract: 'Introduction: Plant diseases present a significant global challenge to agricultural productivity
+    and food security, necessitating efficient and accurate detection methods. Traditional convolutional
+    neural networks (CNNs) often struggle to capture long-range dependencies and global contextual information,
+    while vision transformers (ViTs) require substantial computational resources, limiting their practicality
+    in resource-constrained environments. Methods: This article introduces a compact convolutional transformer
+    (CCT) model that effectively combines the local feature extraction capabilities of CNNs with the global
+    contextual understanding of transformers. The proposed architecture employs a convolutional tokenization
+    stage to generate semantically rich patches, followed by a lightweight transformer encoder that models
+    complex spatial relationships essential for fine-grained disease recognition. Results: Extensive experiments
+    on a new plant disease dataset demonstrate the superior performance of the proposed framework, achieving
+    an overall accuracy of 93.55%. The model also exhibits remarkable efficiency, with a compact size
+    of 16.66 MB and an inference time of 0.7 ms per image, making it suitable for edge deployment. Conclusion:
+    Experimental outcomes significantly outperform existing state-of-the-art methods, highlighting the
+    potential of the proposed CCT-based framework for real-world, scalable plant disease diagnosis in
+    diverse agricultural settings.'
+2025-interpretable-deep-learning-framework:
+  doi: 10.1016/j.iot.2025.101681
+  url: https://doi.org/10.1016/j.iot.2025.101681
+2025-enhancing-ieee-1588-ptp:
+  doi: 10.2139/ssrn.5081686
+  url: https://doi.org/10.2139/ssrn.5081686
+  abstract: Highly precise clock synchronization is an important aspect of the Industrial Internet of
+    Things (IIoT) network because desynchronized clocks among nodes in IIoT can degrade system performance
+    and even lead to system failure. IEEE 1588 Precision Time Protocol (PTP) is widely used in such time-sensitive
+    networks. Resource efficiency and security have become the most important concerns in designing PTP
+    for IIoT applications. PTP provides unified and high-precision time, whereas it is resource inefficient
+    and insecure in its current form, particularly for resource-constrained IoT devices, such as battery
+    powered sensing nodes. To this end, this paper aims to advance the existing PTP to improve security
+    for IIoT networks without involving complex and power-consuming cryptographic algorithms. We study
+    and analyze the potential cyber-attacks that can affect the security and synchronization of the PTP
+    network. Considering the limitations of the PTP security defined by IEEE 1588 in its Annex K, we propose
+    a security extension to the PTP algorithm. This security model covers the full PTP attack surface
+    and allows the detection of attacks on all the PTP nodes in a timely manner. Along with the attack
+    detection, we establish an attack mitigation model to mitigate the attack effects on Master PTP nodes.
+    The proposed secure PTP model was evaluated under different network conditions and with varying important
+    parameters. It was observed that newly introduced functions do not compromise synchronization accuracy.
+    All the experimental evaluations demonstrate that the proposed approach is more secure and robust
+    to cyber-attacks and does not affect the operation of PTP devices in all considered network configurations.
+2025-mitigating-model-poisoning-tampering:
+  doi: 10.1109/tce.2025.3603143
+  url: https://doi.org/10.1109/tce.2025.3603143
+  abstract: The Consumer Internet of Things (CIoT) is rapidly transforming multiple aspects of daily life.
+    To optimize routine operations, ensure the privacy of valuable consumer data, and enhance decision-making,
+    CIoT devices require the adaptation of distributed machine learning frameworks such as Split Federated
+    Learning (SFL). SFL combines the key strengths of Federated Learning (FL) and Split Learning (SL)
+    to promote resource and communication efficiency. However, SFL architectures are susceptible to several
+    potential security threats, such as model poisoning and data tampering, which may compromise the integrity
+    and performance of the entire CIoT network. To address these significant security issues, this article
+    proposes a lightweight and efficient SFL architecture integrated with Hash-based Message Authentication
+    Code (HMAC). In the proposed framework, HMAC ensures the authenticity and integrity of model updates
+    by generating and verifying cryptographic signatures using three well-known SHA3 hash variants. To
+    analyze the effectiveness of the designed security framework, a comprehensive evaluation model was
+    developed to simulate and examine the behavior of the SFL architecture under model poisoning and tampering
+    attacks. The designed model exhibited a higher attack detection accuracy of 98.19% across different
+    client configurations. The system demonstrated good computational efficiency with an average attack
+    detection time of 12.09 ms. Experimental outcomes confirm the improved attack detection performance,
+    scalability, and reduced latency of our architecture, making it a promising approach to secure SFL-enabled
+    CIoT applications.
+2025-hardware-security-modules-secure:
+  doi: 10.1109/comst.2025.3600161
+  url: https://doi.org/10.1109/comst.2025.3600161
+  abstract: The Industrial Internet of Things (IIoT) offers transformative potential but introduces critical
+    security risks, including unauthorized access, data breaches, and privacy compromise. Hardware Security
+    Modules (HSMs) have emerged as robust solutions to protect IIoT ecosystems by enabling secure cryptographic
+    operations, providing tamperresistant hardware and creating trusted execution environments. This work
+    presents the first comprehensive review of HSMs tailored for secure IIoT communications, addressing
+    their architectural foundations, operational mechanisms, and deployment scenarios. It first outlines
+    the IIoT security landscape and HSM deployment architectures, including cloud-based, edge-integrated,
+    and distributed models. Next, cutting-edge HSM implementations are analyzed, emphasizing their effectiveness
+    in authentication, secure communication protocols, and physical tamper resistance. It then explores
+    attack surfaces and vulnerabilities, such as firmware exploits, logical flaws, and network-based threats,
+    along with mitigation strategies. Case studies from smart manufacturing, energy grids, and logistics
+    demonstrate practical HSM applications, while a comparative evaluation assesses commercial and open-source
+    solutions based on performance, compliance, and scalability. Emerging trends such as AI-driven threat
+    detection, post-quantum cryptography, and decentralized HSMs are also discussed. Finally, key challenges
+    are highlighted, including latency in real-time systems, supply chain risks, and regulatory hurdles,
+    and future directions for research and industry adoption are proposed. This work serves as a roadmap
+    for securing IIoT deployments, offering actionable insights for researchers, practitioners, and policymakers.
+2025-stochastic-prototypical-network-few:
+  doi: 10.1109/ojcoms.2025.3595980
+  url: https://doi.org/10.1109/ojcoms.2025.3595980
+  abstract: The Controller Area Network (CAN) acts as the backbone of intra-vehicle communication in modern
+    Internet of Vehicles (IoV) systems, enabling real-time coordination among critical automotive subsystems.
+    Despite its widespread adoption, CAN lacks essential security mechanisms such as encryption and message
+    authentication, rendering it highly vulnerable to cyberattacks that can jeopardize vehicle safety
+    and operational integrity. Developing an effective Few-Shot Learning (FSL)-based Intrusion Detection
+    System (IDS) for CAN networks presents challenges due to data scarcity, noisy traffic, dynamic attack
+    patterns, and the need for real-time efficiency. Existing FSL approaches often rely on deterministic
+    models that struggle to capture the uncertainty and variability inherent in CAN network traffic. To
+    address these challenges, we propose a Stochastic Prototypical Network based on a Random Neural Network
+    (RaNN) for few-shot intrusion detection in CAN-based networks. RaNNs are inherently stochastic, enabling
+    them to model uncertainty and variability in network traffic. By integrating RaNN with the prototypical
+    network, the proposed framework computes stochastic prototypes that represent the distribution of
+    normal and attack behaviors, improving robustness in noisy and dynamic environments. Additionally,
+    the framework quantifies uncertainty in its predictions, enabling the system to flag ambiguous cases
+    for further analysis, thereby reducing the risk of both false positives and negatives. The proposed
+    approach demonstrates high classification performance across all FSL scenarios, achieving a maximum
+    accuracy of 99.17% in a 15-shot configuration. The framework shows impressive computational efficiency
+    with millisecond inference times and minimal training overhead, making it suitable for real-time deployment.
+2025-hybrid-wasserstein-gan-autoencoder:
+  doi: 10.32604/cmes.2025.064874
+  url: https://doi.org/10.32604/cmes.2025.064874
+  abstract: The emergence of Generative Adversarial Network (GAN) techniques has garnered significant
+    attention from the research community for the development of Intrusion Detection Systems (IDS). However,
+    conventional GAN-based IDS models face several challenges, including training instability, high computational
+    costs, and system failures. To address these limitations, we propose a Hybrid Wasserstein GAN and
+    Autoencoder Model (WGAN-AE) for intrusion detection. The proposed framework leverages the stability
+    of WGAN and the feature extraction capabilities of the Autoencoder Model. The model was trained and
+    evaluated using two recent benchmark datasets, 5GNIDD and IDSIoT2024. When trained on the 5GNIDD dataset,
+    the model achieved an average area under the precision-recall curve is 99.8% using five-fold cross-validation
+    and demonstrated a high detection accuracy of % when tested on independent test data. Additionally,
+    the model is well-suited for deployment on resource-limited Internet-of-Things (IoT) devices due to
+    its ability to detect attacks within microseconds and its small memory footprint of kB. Similarly,
+    when trained on the IDSIoT2024 dataset, the model achieved an average PR-AUC of % and an attack detection
+    accuracy of % on independent test data, with a memory requirement of kB. Extensive simulation results
+    demonstrate that the proposed hybrid model effectively addresses the shortcomings of traditional GAN-based
+    IDS approaches in terms of detection accuracy, computational efficiency, and applicability to real-world
+    IoT environments.
+2025-aruc-gan-cyclegan-based:
+  doi: 10.1109/access.2025.3560945
+  url: https://doi.org/10.1109/access.2025.3560945
+  abstract: Low-dose computed tomography (LDCT) is increasingly adopted in medical imaging to minimize
+    radiation exposure. However, the diagnostic accuracy is primarily affected by different noise sources,
+    e.g., quantum, electronic, and reconstruction. Moreover, conventional denoising methods struggle with
+    the non-uniform noise distributions in LDCT images and often require complex projection data, which
+    limits their effectiveness and generalizability. Herein, we propose an AI-based denoising approach
+    using an Attention Residual U-Net (ARU-Net) architecture integrated into the CycleGAN framework named
+    Attention Residual U-Net CycleGAN (ARUC-GAN). The proposed framework outperforms state-of-the-art
+    denoising models, such as RED-CNN, EDCNN, and CTformer, according to experimental evaluation on the
+    Mayo Clinic abdominal CT dataset. The model exhibits a peak signal-to-noise ratio (PSNR) of 34.82
+    dB, a structural similarity index (SSIM) of 0.85, and an RMSE of 0.018. Furthermore, the model successfully
+    maintains edge structures with an Edge Keeping Index (EKI) of 0.835. The visual examination validates
+    ARUC-GAN’s superior texture and detail preservation. The results indicate that the suggested method
+    has great promise as a smart health tool for improving diagnosis accuracy in LDCT scans.
+2025-federated-learning-iot-environments:
+  doi: 10.1109/comst.2025.3557475
+  url: https://doi.org/10.1109/comst.2025.3557475
+  abstract: This survey paper provides an in-depth exploration of Federated Learning (FL) in Internet
+    of Things (IoT) environments, focusing on privacy-preserving techniques and their influence on model
+    performance and network efficiency. It highlights key challenges and opportunities at the intersection
+    of these technologies by offering a comprehensive review of FL applications in IoT. First, a customized
+    taxonomy is introduced to evaluate the privacy levels, quality of service (QoS) and network efficiency
+    of various Privacy-Preserving FL (PPFL) solutions in IoT configurations. Furthermore, the survey investigates
+    strategies to improve FL accuracy while addressing resource and network constraints, both independently
+    and together with privacy preservation techniques. Our findings underscore the complexity of optimizing
+    resource utilization, learning performance, and privacy resilience, revealing that no single PPFL
+    solution universally applies. The paper further identifies future research directions, including the
+    integration of advanced technologies beyond 5G networks, and discusses standards, protocols, real-world
+    PPFL projects from world-renowned industries for potential IoT applications.
+2025-explainable-ai-medical-imaging:
+  doi: 10.3389/fonc.2025.1535478
+  url: https://doi.org/10.3389/fonc.2025.1535478
+  abstract: Introduction A brain tumor is a collection of abnormal cells in the brain that can become
+    life-threatening due to its ability to spread. Therefore, a prompt and meticulous classification of
+    the brain tumor is an essential element in healthcare care. Magnetic Resonance Imaging (MRI) is the
+    central resource for producing high-quality images of soft tissue and is considered the principal
+    technology for diagnosing brain tumors. Recently, computer vision techniques such as deep learning
+    (DL) have played an important role in the classification of brain tumors, most of which use traditional
+    centralized classification models, which face significant challenges due to the insufficient availability
+    of diverse and representative datasets and exacerbate the difficulties in obtaining a transparent
+    model. This study proposes a collaborative federated learning model (CFLM) with explainable artificial
+    intelligence (XAI) to mitigate existing problems using state-of-the-art methods. Methods The proposed
+    method addresses four class classification problems to identify glioma, meningioma, no tumor, and
+    pituitary tumors. We have integrated GoogLeNet with a federated learning (FL) framework to facilitate
+    collaborative learning on multiple devices to maintain the privacy of sensitive information locally.
+    Moreover, this study also focuses on the interpretability to make the model transparent using Gradient-weighted
+    class activation mapping (Grad-CAM) and saliency map visualizations. Results In total, 10 clients
+    were selected for the proposed model with 50 communication rounds, each with decentralized local datasets
+    for training. The proposed approach achieves 94% classification accuracy. Moreover, we incorporate
+    Grad-CAM with heat maps and saliency maps to offer interpretability and meaningful graphical interpretations
+    for healthcare specialists. Conclusion This study outlines an efficient and interpretable model for
+    brain tumor classification by introducing an integrated technique using FL with GoogLeNet architecture.
+    The proposed framework has great potential to improve brain tumor classification to make them more
+    reliable and transparent for clinical use.
+2025-enhancing-fall-detection-alzheimer:
+  doi: 10.32604/cmes.2025.066517
+  url: https://doi.org/10.32604/cmes.2025.066517
+  abstract: Falls are a leading cause of injury and morbidity among older adults, especially those with
+    Alzheimer’s disease (AD), who face increased risks due to cognitive decline, gait instability, and
+    impaired spatial awareness. While wearable sensor-based fall detection systems offer promising solutions,
+    their effectiveness is often hindered by domain shifts resulting from variations in sensor placement,
+    sampling frequencies, and discrepancies in dataset distributions. To address these challenges, this
+    paper proposes a novel unsupervised domain adaptation (UDA) framework specifically designed for cross-dataset
+    fall detection in Alzheimer’s disease (AD) patients, utilizing advanced transfer learning to enhance
+    generalizability. The proposed method incorporates a ResNet-Transformer Network (ResT) as a feature
+    extractor, along with a novel DualAlign Loss formulation that aims to align feature distributions
+    while maintaining class separability. Experiments on the preprocessed KFall and SisFall datasets demonstrate
+    significant improvements in F1-score and recall, crucial metrics for reliable fall detection, outperforming
+    existing UDA methods, including a convolutional neural network (CNN), DeepCORAL, DANN, and CDAN. By
+    addressing domain shifts, the proposed approach enhances the practical viability of fall detection
+    systems for AD patients, providing a scalable solution to minimize injury risks and improve caregiving
+    outcomes in real-world environments.
+2025-neuroprivatevr-differential-privacy-framework:
+  doi: 10.62762/tisc.2025.954549
+  url: https://doi.org/10.62762/tisc.2025.954549
+  abstract: VR empirical data include the sensitive affective and behavioral data (e.g. gaze patterns,
+    physiological signals, facial expressions), placing a person at the risk of re-identification. Tailored
+    privacy-preserving approaches to immersive data have not, however, received much attention in the
+    recent affective-computing investigations. In the present paper, a differentially-privacy (DP) framework
+    is presented as that allows anonymizing VR-based studies of emotion without losing scientific value.
+    The first one is the quantification of re-identification risks through empirical linkage and inference
+    attacks and then the mitigation of the risk through DP mechanisms such as Laplace noise, that sought
+    to reduce the re-identification risks by 80%. At the same time, the strategy returned an 85% retention
+    with respect to utility relating to emotion-classification. The results can allow sharing VR-collected
+    affective data safely to use in research without infringing GDPR/HIPAA provisions and thus offer practical
+    procedures in implementing DP in VR-based empathy research and developing ethical data collection
+    practices in the field. Finally, on the one hand, the framework mediates between immersive technology
+    and information privacy, and on the other hand, it enables the development of emotional AI and psychological
+    research by providing anonymity of the participants. Among its contributions, VR-specific parameter
+    optimizations and a risk-utility assessment metric, there are specific findings towards the higher
+    priority of effectiveness of affective datasets in the VR-based therapy and social-emotional learning.
+2025-x-tinybert-explainable-lightweight:
+  doi: 10.1109/fmlds67896.2025.00020
+  url: https://doi.org/10.1109/fmlds67896.2025.00020
+  abstract: The rapid expansion of Internet of Things (IoT) has increased vulnerabilities to advanced
+    cyberattacks, requiring robust yet efficient Intrusion Detection Systems (IDS). Traditional machine
+    learning-based IDSs struggle with high-dimensional, imbalanced IoT traffic patterns, while deep learning
+    (DL) models face challenges from computational complexity and lack of interpretability. To address
+    these challenges, this paper introduces X-TinyBERT, an explainable and lightweight IDS framework that
+    utilizes a compressed TinyBERT architecture optimized for IoT limitations. The proposed approach adapts
+    transformer layers to tabular data via multi-head self-attention and GELU activations, combined with
+    SHapley Additive exPlanations (SHAP) for post-hoc interpretability. The model uses feature standardization,
+    label encoding, and a streamlined 4-layer transformer backbone to lower computational costs while
+    preserving contextual feature relationships. Experimental results demonstrate that the proposed X-TinyBERT
+    model achieves a superior attack detection accuracy of 98.56% while surpassing the standard BERT model
+    in terms of efficiency, with a significantly smaller model size of 5.33MB compared to 11.76MB and
+    a 28% reduction in inference latency. Moreover, integrating SHAP enhances the model’s interpretability
+    by providing actionable insights into feature attribution, thereby helping security analysts validate
+    threat classifications.
+2025-few-shot-learning-iot:
+  doi: 10.1016/j.procs.2025.09.581
+  url: https://doi.org/10.1016/j.procs.2025.09.581
+  abstract: The Internet of Things (IoT) has garnered significant attention from both industries and the
+    research community. The diverse nature of IoT devices makes them a prime target for cybercriminals.
+    An intelligent intrusion detection system (IDS) can quickly identify multiple types of cyberattacks
+    within an IoT system. However, operational efficiency and safety become challenging issues when managing
+    limited labeled data in IoT networks. This article proposes a novel cyberattack detection scheme using
+    few-shot learning (FSL). The proposed scheme employs a self-attention mechanism with a Siamese network
+    that learns to recognize normal and malicious network traffic patterns through FSL. The Siamese network
+    architecture facilitates efficient sample comparison by learning a shared representation. Incorporating
+    an attention mechanism further enhances its ability to focus on discriminative features, improving
+    attack detection accuracy for rapidly evolving intrusion patterns. The effectiveness of the proposed
+    framework is evaluated through extensive experiments on the latest Edge-IIoTset dataset. The experimental
+    findings demonstrate that the proposed IDS achieved the best accuracy of 99.75% with the complete
+    dataset. In a few-shot performance evaluation, the designed architecture achieved the best accuracy
+    of 78.69%, 81.19%, and 81.83% for 1 shot, 5 shots, and 10 shots, respectively.
+2025-two-tier-secure-federated:
+  doi: 10.1109/itnac66378.2025.11302704
+  url: https://doi.org/10.1109/itnac66378.2025.11302704
+  abstract: This paper deals with scalability and security for large-scale deployments of Federated Learning
+    (FL) and proposes a two-tier secure FL architecture that incorporates edge servers as intermediate
+    aggregators between clients and the cloud. This hierarchical framework enhances scalability and minimizes
+    cloud communication by utilizing edge-level aggregation. Security is maintained with lightweight cryptographic
+    protocols, including X25519 for key exchange, HKDF with BLAKE2b for key derivation, and ChaCha20-Poly1305
+    for authenticated encryption, ensuring end-to-end confidentiality and integrity of model updates.
+    An experimental evaluation on the MNIST dataset across three deployment scenarios (ranging from 9
+    to 100 clients) reveals improvements in model accuracy from 93.90% to 96.04%. Communication overhead
+    to the cloud was reduced by up to 90%, and cryptographic overhead remained under 5.3ms per operation.
+    Additionally, the architecture achieved 100% resistance to model poisoning, 97.8% prevention of gradient
+    leakage, and 100% confidentiality preservation. The proposed approach outperformed existing state-of-the-art
+    methods by a margin of 1.27% to 7.64% and demonstrated a strong balance between performance, security,
+    and communication efficiency in edge-cloud FL environments.
+2025-serverless-federated-learning-framework:
+  doi: 10.1109/itnac66378.2025.11302589
+  url: https://doi.org/10.1109/itnac66378.2025.11302589
+  abstract: Traditional federated learning (FL) architectures are vulnerable to significant security risks.
+    Centralized servers create single points of failure and are susceptible to adversarial attacks such
+    as model poisoning. Additionally, they lack auditability and do not provide cryptographic privacy
+    during model aggregation. This paper proposes a serverless FL framework that integrates blockchain
+    technology with CKKS homomorphic encryption to address these challenges. The framework utilizes a
+    decentralized consensus mechanism based on Practical Byzantine Fault Tolerance (PBFT), eliminating
+    the need for a central coordinator and ensuring robustness against Byzantine faults. It incorporates
+    CKKS encryption to enable secure aggregation through computation on encrypted gradients, preserving
+    data privacy throughout the training process. Furthermore, it introduces an auditable trust management
+    system using smart contracts for immutable logging and decentralized reputation tracking. Experimental
+    results on the MNIST dataset, with $20 \%$ malicious clients, demonstrate that the framework achieves
+    a final global accuracy of $98.68 \%$ and attains $100 \%$ precision in rejecting malicious updates
+    without false positives. The computational overhead remains practical, with encryption and consensus
+    times of 0.814 sec and 1.695 $ms$ per round, respectively. Compared to existing methods, the proposed
+    approach improves accuracy by $1.68 \%$ to $10.68 \%$, demonstrating its effectiveness in enabling
+    secure and privacypreserving FL.
+2025-adaptive-edge-cloud-collaboration:
+  doi: 10.1109/cscn67557.2025.11230705
+  url: https://doi.org/10.1109/cscn67557.2025.11230705
+  abstract: The proliferation of IoT devices presents significant security challenges because traditional
+    intrusion detection systems (IDS) are insufficient in handling resource constraints, latency sensitivity,
+    and dynamic network conditions. To address these issues, this paper proposes an adaptive edge–cloud
+    collaborative IDS framework that dynamically divides threat detection tasks between edge and cloud
+    resources. The framework features key innovations, including a context-aware decision engine that
+    adjusts offloading thresholds based on real-time metrics like threat confidence, CPU and memory usage,
+    and network latency. It incorporates a lightweight edge-based Random Forest classifier for quick inference
+    and a cloud-based deep neural network for comprehensive analysis. This design ensures efficient resource
+    use while maintaining high detection accuracy and low latency. Experimental evaluations using the
+    IDSIoT2024 dataset demonstrate that the hybrid model achieves 99.48% accuracy with a latency of 0.034ms,
+    outperforming both edge-only and cloud-only solutions. The system maintains 98.6% accuracy under various
+    network conditions and adapts to adversarial noise by intelligently increasing offloading rates from
+    42.8% to 83.0%, thereby enhancing robustness.
+2025-integrated-approach-mitigate-poisoning:
+  doi: 10.1109/ijcnn64981.2025.11228082
+  url: https://doi.org/10.1109/ijcnn64981.2025.11228082
+  abstract: While Federated learning (FL) is considered privacy-preserving by nature, it remains vulnerable
+    to many attacks, such as data and model poisoning, that compromise data integrity and model accuracy.
+    Conventional privacy-preserving federated learning (PPFL) mechanisms, including homomorphic encryption
+    (HE), secure aggregation, and secure multiparty computation (SMPC) demonstrate several limitations,
+    such as high computational complexity, significant communication overhead, and scalability challenges.
+    To overcome the aforementioned issues, we propose an end-to-end secure FL architecture that integrates
+    differential privacy (DP), zero-knowledge proof (ZKP), and median aggregation. DP prevents data leakage
+    during model updates by introducing Laplacian noise for privacy preservation. ZKP is implemented through
+    Schnorr’s protocol, which enables lightweight and efficient client authentication without revealing
+    sensitive information. Finally, median aggregation is incorporated to mitigate the impact of outliers
+    and adversarial updates, ensuring robust prediction aggregation. The experimental results indicate
+    that the proposed approach outperforms other well-known PPFL methods including partially homomorphic
+    encryption (PHE), fully homomorphic encryption (FHE) and SMPC. It delivers substantial improvements
+    in global accuracy, especially for larger client counts, with gains of 10%-30% over the other methods.
+    The client training time is significantly reduced by 70%-90%, ensuring faster processing. The approach
+    also excels at reducing average round latency by 80%-95%, enhancing the overall efficiency of the
+    system. Communication overhead is significantly reduced by 65%-85%, lowering data transfer costs per
+    round. Furthermore, the size of the model is minimized by 60%-85%, making it more resource efficient
+    and scalable for larger deployments.
+2025-enhancing-security-privacy-federated:
+  doi: 10.1007/978-3-032-09555-8_4
+  url: https://doi.org/10.1007/978-3-032-09555-8_4
+  abstract: 'Federated Learning (FL) enables collaborative model training without centralizing raw data,
+    but distributed deployments remain exposed to typical poisoning and inference attacks and must operate
+    across resource-constrained edge environments. The REMINDER project addresses these challenges by
+    designing an edge-centric framework that provides privacy and security mechanisms with byzantine-robust
+    learning approaches. This paper reports some of the project’s mechanisms and their implications for
+    the development of robust and secure FL deployments, including: (i) a threat model addressing poisoning
+    and inference risks; (ii) a modular architecture with differential privacy, secure authenticated updates,
+    and robust aggregation against malicious clients; and (iii) two representative validation scenarios,
+    such as eHealth and smart buildings, which ground design choices and highlight domain-specific constraints.
+    Building on these contributions, the present work formalizes the end-to-end workflow, specifies component
+    interfaces, and links attack classes to concrete mitigations within REMINDER, while outlining open
+    challenges such as verifiable aggregation and the privacy–utility trade-off introduced by differential
+    privacy in common FL settings.'
+2025-federated-learning-meets-recursive:
+  doi: 10.1109/vtc2025-spring65109.2025.11174742
+  url: https://doi.org/10.1109/vtc2025-spring65109.2025.11174742
+  abstract: This paper proposes an integrated approach called FL-RSD, leveraging the key advantages of
+    Federated Learning (FL) and Recursive Self-Distillation (RSD) for malware detection in the Internet
+    of Vehicles (IoV). The proposed FL-RSD framework enhances model generalization, mitigates overfitting
+    to non-IID data, and improves adaptability to new malware variants. The RSD process iteratively transfers
+    knowledge from a teacher model to a lightweight student model, reducing model complexity and communication
+    overhead while preserving detection accuracy. Experimental results have confirmed that FL-RSD achieves
+    significant performance improvements over baseline models in terms of malware detection accuracy and
+    adversarial robustness. FL-RSD attains a malware detection accuracy and an average adversarial robustness
+    scores over 92%, outperforming Federated Proximal, FedNova, and Hierarchical FL. The improvements
+    range from 3% to 48% for detection accuracy, and 6% to 81% for the adversarial robustness score. Additionally,
+    FL-RSD demonstrates a minimal memory footprint with a final global model size of 373.17 KB and maintains
+    knowledge retention with an Average Catastrophic Forgetting Score of 93.66%. These results confirm
+    that FL-RSD offers a lightweight, efficient, and scalable solution for malware detection in IoV.
+2024-dtl-ids-optimized-intrusion:
+  doi: 10.1016/j.jnca.2023.103784
+  url: https://doi.org/10.1016/j.jnca.2023.103784
+  abstract: 'In the dynamic field of the Industrial Internet of Things (IIoT), the networks are increasingly
+    vulnerable to a diverse range of cyberattacks. This vulnerability necessitates the development of
+    advanced intrusion detection systems (IDSs). Addressing this need, our research contributes to the
+    existing cybersecurity literature by introducing an optimized Intrusion Detection System based on
+    Deep Transfer Learning (DTL), specifically tailored for heterogeneous IIoT networks. Our framework
+    employs a tri-layer architectural approach that synergistically integrates Convolutional Neural Networks
+    (CNNs), Genetic Algorithms (GA), and bootstrap aggregation ensemble techniques. The methodology is
+    executed in three critical stages: First, we convert a state-of-the-art cybersecurity dataset, Edge_IIoTset,
+    into image data, thereby facilitating CNN-based analytics. Second, GA is utilized to fine-tune the
+    hyperparameters of each base learning model, enhancing the model’s adaptability and performance. Finally,
+    the outputs of the top-performing models are amalgamated using ensemble techniques, bolstering the
+    robustness of the IDS. Through rigorous evaluation protocols, our framework demonstrated exceptional
+    performance, reliably achieving a 100% attack detection accuracy rate. This result establishes our
+    framework as highly effective against 14 distinct types of cyberattacks. The findings bear significant
+    implications for the ongoing development of secure, efficient, and adaptive IDS solutions in the complex
+    landscape of IIoT networks.'
+2024-novel-hybrid-framework-realistic:
+  doi: 10.1109/fnwf63303.2024.11028859
+  url: https://doi.org/10.1109/fnwf63303.2024.11028859
+  abstract: Advances in Unmanned Aerial Vehicles (UAVs) empower a plethora of applications but also raise
+    significant security and privacy challenges. Effective UAVs detection systems are crucial for mitigating
+    these risks. This paper deals with this problem and tackles the challenges associated with real-world
+    testing and the limitations of existing simulation methodologies for validating and evaluating UAVs
+    detection protocols. A novel, realistic, and extensible framework is introduced, which includes a
+    MATLAB-based surveillance system, a Python-based detection module utilizing Stacked Denoising Autoencoder
+    (SDAE) and Local Outlier Factor (LOF) algorithms, and a hybrid database of both real and synthetic
+    wireless RF signals. The synthetic wireless dataset is generated by the proposed surveillance system
+    module. The alignment between the synthetic and real data is validated with an average Mean Squared
+    Error (MSE) of less than 0.25. The detection module proves highly effective, achieving 96% accuracy
+    in correctly classifying Wi-Fi signals and 88% accuracy in identifying UAV signals as anomalies (outliers).
+    This innovative approach facilitates ongoing research and development in UAV detection, with the extensibility
+    to incorporate new RF signal types and UAV models.
+2024-lightweight-integrity-driven-federated:
+  doi: 10.1109/fnwf63303.2024.11028863
+  url: https://doi.org/10.1109/fnwf63303.2024.11028863
+  abstract: Despite its distributed nature and being privacy-preserving by nature, Federated Learning
+    (FL) is vulnerable to poisoning attacks in which malicious actors can inject fake model parameters
+    or false data to compromise the learning process. This article introduces a lightweight and efficient
+    integrity verification scheme to mitigate these attacks on FL platforms in Internet of Things (IoT)
+    networks. The core design of the proposed scheme is based on a customized feed-forward neural network
+    (FFNN) integrated with a fast, secure, and efficient Keccak512 hashing algorithm. This combination
+    balances security, speed, efficiency, and suitability for resource-constrained IoT devices. The proposed
+    model was trained and evaluated using the real-time IDSIoT2024 dataset, and the results demonstrated
+    a higher classification accuracy of 98.29% with a lower memory footprint of 87.58KB. Furthermore,
+    the lower computation and communication overheads, low CPU and GPU memory utilization confirm the
+    resource and time efficiency of the proposed scheme to effectively mitigate the poisoning attacks
+    in FL architectures.
+2023-exploring-chatgpt-capabilities-limitations:
+  doi: 10.1109/access.2023.3326474
+  url: https://doi.org/10.1109/access.2023.3326474
+  abstract: ChatGPT, a groundbreaking natural language processing technology released a few months ago,
+    has attracted significant attention due to its remarkable capabilities. This AI milestone has urged
+    researchers, industry, decision-makers, and governments to examine this technology, including its
+    implications, threats, and benefits. Despite the short period since its release, several researchers
+    have examined ChatGPT from different perspectives. This paper presents a comprehensive review of ChatGPT,
+    highlighting its technical novelties compared to previous models and analyzing existing research from
+    various perspectives. We followed a rigorous methodology to conduct a critical review of existing
+    research on ChatGPT and developed a taxonomy for the different areas of study. Additionally, we identify
+    future challenges and research trends associated with ChatGPT. Our paper is the first critical review
+    of ChatGPT literature, providing valuable insights for practitioners and policymakers. This paper
+    is a reference for researchers seeking to advance research on ChatGPT, including its applications
+    and development.
+2023-unlocking-potential-medical-imaging:
+  doi: 10.1016/j.procs.2023.10.496
+  url: https://doi.org/10.1016/j.procs.2023.10.496
+  abstract: 'Medical imaging is an essential tool for diagnosing various healthcare diseases and conditions.
+    However, analyzing medical images is a complex and time-consuming task that requires expertise and
+    experience. This article aims to design a decision support system to assist healthcare providers and
+    patients in making decisions about diagnosing, treating, and managing health conditions. The proposed
+    architecture contains three stages: 1) data collection and labeling, 2) model training, and 3) diagnosis
+    report generation. The key idea is to train a deep learning model on a medical image dataset to extract
+    four types of information: the type of image scan, the body part, the test image, and the results.
+    This information is then fed into ChatGPT to generate automatic diagnostic reports. The proposed system
+    has the potential to enhance decision-making, reduce costs, and improve the capabilities of healthcare
+    providers. The efficacy of the proposed system is analyzed by conducting extensive experiments on
+    a large medical image dataset. The experimental outcomes exhibited promising performance for automatic
+    diagnosis through medical images.'
+2022-drann-pso-deep-random:
+  doi: 10.1016/j.jksuci.2022.07.023
+  url: https://doi.org/10.1016/j.jksuci.2022.07.023
+  abstract: The Industrial Internet of Things (IIoT) is a rapidly emerging technology that increases the
+    efficiency and productivity of industrial environments by integrating smart sensors and devices with
+    the internet. The advancements in communication technologies have introduced stable connectivity and
+    a higher data transfer rate in the IIoT. The IIoT devices generate a massive amount of information
+    that requires intelligent data processing techniques for the development of cybersecurity mechanisms.
+    In this regard, deep learning (DL) can be an appropriate choice. This paper proposes a Deep Random
+    Neural Network (DRaNN) based fast and reliable attack detection scheme for IIoT environments. The
+    RaNN is an advanced variant of the traditional Artificial Neural Network (ANN) with a highly distributed
+    nature and better generalization capabilities. To attain a higher attack detection accuracy, the proposed
+    RaNN is optimally trained by incorporating hybrid particle swarm optimization (PSO) with sequential
+    quadratic programming (SQP). The SQP-enabled PSO facilitates the neural network to select optimal
+    hyperparameters. The efficacy of the suggested scheme is analyzed in both binary and multiclass configurations
+    by conducting extensive experiments on three new IIoT datasets. The experimental outcomes demonstrates
+    the promising performance of the proposed design for all datasets.
+2022-intrusion-detection-framework-internet:
+  doi: 10.1109/tii.2021.3130248
+  url: https://doi.org/10.1109/tii.2021.3130248
+  abstract: The Internet of Things (IoT) devices, networks, and applications have become an integral part
+    of modern societies. Despite their social, economic, and industrial benefits, these devices and networks
+    are frequently targeted by cybercriminals. Hence, IoT applications and networks demand lightweight,
+    fast, and flexible security solutions to overcome these challenges. In this regard, artificial-intelligence-based
+    solutions with Big Data analytics can produce promising results in the field of cybersecurity. This
+    article proposes a lightweight dense random neural network (DnRaNN) for intrusion detection in the
+    IoT. The proposed scheme is well suited for implementation in resource-constrained IoT networks due
+    to its inherent improved generalization capabilities and distributed nature. The suggested model was
+    evaluated by conducting extensive experiments on a new generation IoT security dataset ToN_IoT. All
+    the experiments were conducted under different hyperparameters and the efficiency of the proposed
+    DnRaNN was evaluated through multiple performance metrics. The findings of the proposed study provide
+    recommendations and insights in binary class and multiclass scenarios. The proposed DnRaNN model attained
+    attack detection accuracy of 99.14% and 99.05% for binary class and multiclass classifications, respectively.
+2022-new-ensemble-based-intrusion:
+  doi: 10.1007/s13369-021-06086-5
+  url: https://doi.org/10.1007/s13369-021-06086-5
+  abstract: The domain of Internet of Things (IoT) has witnessed immense adaptability over the last few
+    years by drastically transforming human lives to automate their ordinary daily tasks. This is achieved
+    by interconnecting heterogeneous physical devices with different functionalities. Consequently, the
+    rate of cyber threats has also been raised with the expansion of IoT networks which puts data integrity
+    and stability on stake. In order to secure data from misuse and unusual attempts, several intrusion
+    detection systems (IDSs) have been proposed to detect the malicious activities on the basis of predefined
+    attack patterns. The rapid increase in such kind of attacks requires improvements in the existing
+    IDS. Machine learning has become the key solution to improve intrusion detection systems. In this
+    study, an ensemble-based intrusion detection model has been proposed. In the proposed model, logistic
+    regression, naive Bayes, and decision tree have been deployed with voting classifier after analyzing
+    model’s performance with some prominent existing state-of-the-art techniques. Moreover, the effectiveness
+    of the proposed model has been analyzed using CICIDS2017 dataset. The results illustrate significant
+    improvement in terms of accuracy as compared to existing models in terms of both binary and multi-class
+    classification scenarios.
+2021-deep-learning-industrial-internet:
+  doi: 10.3390/s21227518
+  url: https://doi.org/10.3390/s21227518
+  abstract: The Industrial Internet of Things (IIoT) refers to the use of smart sensors, actuators, fast
+    communication protocols, and efficient cybersecurity mechanisms to improve industrial processes and
+    applications. In large industrial networks, smart devices generate large amounts of data, and thus
+    IIoT frameworks require intelligent, robust techniques for big data analysis. Artificial intelligence
+    (AI) and deep learning (DL) techniques produce promising results in IIoT networks due to their intelligent
+    learning and processing capabilities. This survey article assesses the potential of DL in IIoT applications
+    and presents a brief architecture of IIoT with key enabling technologies. Several well-known DL algorithms
+    are then discussed along with their theoretical backgrounds and several software and hardware frameworks
+    for DL implementations. Potential deployments of DL techniques in IIoT applications are briefly discussed.
+    Finally, this survey highlights significant challenges and future directions for future research endeavors.
+2021-blockchain-technology-industrial-internet:
+  doi: 10.1002/ett.4337
+  url: https://doi.org/10.1002/ett.4337
+  abstract: The blockchain has emerged as an innovative and powerful technology that shows the tremendous
+    potential to enhance the smart industrial frameworks by providing encryption, immutable storage, and
+    decentralization. In the past few years, several applications in the industrial Internet of Things
+    (IIoT) have emerged and blockchain technologies gained great attention from academia and industry.
+    To discover the great potential of blockchain technology for the IIoT, we present a comprehensive
+    survey on security issues, blockchain architectures, and applications from the industrial perspective.
+    This article starts with a comparison of exiting state‐of‐the‐art surveys of blockchain technologies
+    for IoT/IIoT applications. A four‐layer reference architecture of IIoT is presented along with the
+    functionalities and security issues of each layer. To address these challenges, we assess the potential
+    of blockchain technology by considering the key characteristics, architectures, consensus algorithms,
+    and implementation platforms. Furthermore, we also discussed some use cases of blockchain for the
+    IIoT frameworks. Finally, this survey is concluded by highlighting some open issues and future research
+    directions.
+2021-hybrid-deep-random-neural:
+  doi: 10.1109/access.2021.3071766
+  url: https://doi.org/10.1109/access.2021.3071766
+  abstract: 'The Industrial Internet of Things (IIoT) refers to the use of traditional Internet of Things
+    (IoT) concepts in industrial sectors and applications. IIoT has several applications in smart homes,
+    smart cities, smart grids, connected cars, and supply chain management. However, these systems are
+    being more frequently targeted by cybercriminals. Deep learning and big data analytics have great
+    potential in designing and developing robust security mechanisms for IIoT networks. In this paper,
+    a novel hybrid deep random neural network (HDRaNN) for cyberattack detection in the IIoT is presented.
+    The HDRaNN combines a deep random neural network and a multilayer perceptron with dropout regularization.
+    The proposed technique is evaluated using two IIoT security-related datasets: (i) DS2OS and (ii) UNSW-NB15.
+    The performance of the proposed scheme is analyzed through a number of performance metrics such as
+    accuracy, precision, recall, F1 score, log loss, Region of Convergence (ROC), and Area Under the Curve
+    (AUC). The HDRaNN classified 16 different types of cyberattacks using with higher accuracy of 98%
+    and 99% for DS2OS and UNSW-NB15, respectively. To measure the effectiveness of the proposed scheme,
+    the performance metrics are also compared with several state-of-the-art attack detection algorithms.
+    The findings of HDRaNN proved its superior performance over other DL-based schemes. The deployment
+    perspective of the proposed work is also highlighted in this work.'
+2021-blockchain-based-architecture-secure:
+  doi: 10.1016/j.jii.2020.100190
+  url: https://doi.org/10.1016/j.jii.2020.100190
+  abstract: The industrial Internet of Things (IIoT) plays an important role in the industrial sector,
+    where secure, scalable, and easily adopted technologies are being implemented for the smart industry.
+    The traditional IIoT architectures are generally based on centralized architectures that are vulnerable
+    to a single point of failure and to several cyber-attacks. Blockchain technology is frequently adopted
+    in the modern industry because of its security and decentralization. This paper proposes a blockchain-based
+    architecture that ensures secure and trustworthy industrial operations. A private and lightweight
+    blockchain architecture is proposed to regulate access to valuable sensor and actuator data. To enhance
+    the computational performance of the proposed architecture, real-time cryptographic algorithms are
+    processed using a low-power ARM Cortex-M4 processor, and a highly scalable, fast, and energy-efficient
+    consensus mechanism proof of authentication (PoAh) is deployed in the blockchain network. Extensive
+    experiments and analysis proved the effectiveness of the proposed framework for smart industrial environments.
+    Finally, we transform a conventional fruit processing plant into a secure and smart industrial platform
+    by implementing the proposed architecture.
+2021-voting-classifier-based-intrusion:
+  doi: 10.1007/978-981-16-5559-3_26
+  url: https://doi.org/10.1007/978-981-16-5559-3_26
+2020-ieee-1588-clock-synchronization:
+  doi: 10.1109/access.2020.3013669
+  url: https://doi.org/10.1109/access.2020.3013669
+  abstract: Precise time synchronization becomes a vital constituent due to the rigorous needs of several
+    time-sensitive applications. The clock synchronization protocol is one of the fundamental factors
+    that can define the quality of communication. Our study starts with a brief discussion on the application
+    domain of precise time synchronization and comes with an in-depth study of the synchronization with
+    the main focus on the IEEE 1588 Precision Time Protocol (PTP). We have compared the well-known synchronization
+    techniques and conclude that the PTP is the most appropriate answer to robust clock synchronization
+    though challenges are there that requires thoughtful efforts and modification in the current version.
+    The working mechanism and main components of the PTP network are discussed. We have established a
+    testbench using commercially available devices and development boards to evaluate the PTP performance
+    under different configurations. Major sources of synchronization error and other aspects contributing
+    to precision are examined. This paper discussed numerous approaches that could enhance the performance
+    of the PTP protocol. Structures for PTP based wireless clock synchronization required by advanced
+    applications has also been discussed. In the end, paper focuses on the main industrial application
+    areas in which PTP plays an important role, including WLAN, optical data centers, Smart grid, IEC
+    61850, etc. We conclude the paper by identifying the future trends and research directions for PTP
+    based clock synchronization.
+2020-novel-attack-detection-scheme:
+  doi: 10.1109/access.2020.2994079
+  url: https://doi.org/10.1109/access.2020.2994079
+  abstract: The Industrial Internet of Things (IIoT) brings together many sensors, machines, industrial
+    applications, databases, services, and people at work. The IIoT is improving our lives in several
+    ways including smarter cities, agriculture, and e-healthcare, etc. Although the IIoT shares several
+    characteristics with the consumer IoT, different cybersecurity mechanisms are adopted for both networks.
+    Unlike consumer IoT solutions that are used by an individual user for a single purpose, IIoT solutions
+    tend to be integrated into larger operational systems. As a result, IIoT security solutions require
+    additional planning and awareness to ensure the security and privacy of the system. In this paper,
+    different cybersecurity attacks such as denial of service (DoS), malicious operation, malicious control,
+    data type probing, spying, scan, and wrong setup are predicted by applying machine learning techniques.
+    To predict the aforementioned attacks, a novel lightweight random neural network (RaNN)-based prediction
+    model has been proposed in this article. To investigate the performance of the RaNN-based prediction
+    model, several evaluation parameters such as accuracy, precision, recall, and F1 score were calculated
+    and compared with the traditional artificial neural network (ANN), support vector machine (SVM) and
+    decision tree (DT). The evaluation results show that the proposed RaNN model achieves an accuracy
+    of 99.20% for a learning rate of 0.01, with a prediction time of 34.51 milliseconds. Other performance
+    parameters such as the precision, recall, and F1 score were 99.11%, 99.13%, and 99.20%, respectively.
+    The proposed scheme improves the attack detection accuracy by an average of 5.65% compared to that
+    of state-of-the-art machine learning schemes for IoT security.
+2020-drann-deep-random-neural:
+  doi: 10.1109/ucet51115.2020.9205361
+  url: https://doi.org/10.1109/ucet51115.2020.9205361
+  abstract: Industrial Internet of Things (IIoT) has arisen as an emerging trend in the industrial sector.
+    Millions of sensors present in IIoT networks generate a massive amount of data that can open the doors
+    for several cyber-attacks. An intrusion detection system (IDS) monitors real-time internet traffic
+    and identify the behavior and type of network attacks. In this paper, we presented a deep random neural
+    (DRaNN) based scheme for intrusion detection in IIoT. The proposed scheme is evaluated by using a
+    new generation IIoT security dataset UNSW-NB15. Experimental results prove that the proposed model
+    successfully classified nine different types of attacks with a low false-positive rate and great accuracy
+    of 99.54%. To validate the feasibility of the proposed scheme, experimental results are also compared
+    with state-of-the-art deep learning-based intrusion detection schemes. The proposed model achieved
+    a higher attack detection rate of 99.41%.
+2019-design-development-wireless-controlled:
+  doi: 10.1109/raee.2019.8886930
+  url: https://doi.org/10.1109/raee.2019.8886930
+  abstract: This paper presents a prototype design of a robot for household purpose which aims to act
+    as an aide for humans especially bed-ridden or handicapped people. It can perform various tasks without
+    the need of human assistance. These tasks include lifting and moving objects that are performed with
+    the help of robotic arm and chassis. It can also be configured as surveillance robot within home premises.
+    The robotic chassis has been fitted with 2 gear motors that can displace weight up to 15 kg while
+    the robotic arm is controlled using six servo motors of different torque capacities. These servo motors
+    can be moved at any angle as per requirement. The robotic arm is a six Degrees of Freedom (DOF) arm
+    which has 6 different motions, one associated with every servo motor. DOF can be defined as the freedom
+    of movement of a rigid body in a 3-dimensional space. These movements include surging, swaying, heaving,
+    rolling, pitching and yawing. Its Main Control Unit (MCU) is based upon Raspberry Pi and Arduino.
+    The robot has been wirelessly controlled with the help of RF Transceivers NRF24L01, which can provide
+    user the control of robot up to range of 100m. Joysticks have ben interfaced with an Arduino which
+    is used to transmit instructions to the MCU, via RF transceivers, which correspondingly operate the
+    robot as desired. Video transmission capability has been added to the robot enabling it to operate
+    beyond visual range and provide surveillance of premises for the user. This transmission can be viewed
+    within the local network on the web browser of any device.
+2019-implementation-ball-beam-system:
+  doi: 10.1109/icaem.2019.8853822
+  url: https://doi.org/10.1109/icaem.2019.8853822
+  abstract: The Ball and Beam System (B&BS) is an extensively used experimental setup to study, verify
+    and to compare the performance of the conventional and advanced control techniques. The main thrust
+    of this research is to develop a low cost and user-friendly model of the B&BS. First, a detailed mathematical
+    model has been developed by considering the physical parameters of the system. This research has produced
+    two controllers for stabilizing the designed B&BS setup. The first controller is a two degrees of
+    freedom (2DOF) Proportional Integral Derivative (PID) controller. Its performance has been evaluated
+    through MATLAB simulations and real-time experiments. The second one is a Fuzzy Logic controller.
+    In this controller, Mamdani inference engine is used due to its intuitiveness, widespread acceptance
+    and suitability to human-input. Triangular membership functions are selected for fuzzification process
+    because of its ease in implementation. The whole system was fabricated using readily available materials
+    and components. The real-time experimental data accruing from this system was used to validate the
+    simulation results.
+2019-design-development-muscle-flex:
+  doi: 10.1109/icaem.2019.8853757
+  url: https://doi.org/10.1109/icaem.2019.8853757
+  abstract: The designed robotic hand is a prototype robot for household purpose which aims to act as
+    an aide for humans especially those who have lost their one hand. It can perform various tasks without
+    the need of human help. These tasks include lifting and moving objects. The robotic hand is controlled
+    by five servo motors i.e. one for each finger. These servo motors can be moved at any angle as per
+    requirement. These servo motors are interfaced with Main Control Unit (MCU). Its MCU is based upon
+    Arduino. The robot has been wirelessly controlled with the help of Bluetooth Transceivers HC-05.,
+    which can provide user the control of robot up to range of 100m. We used two methods to control the
+    movement of robotic hand i.e. through flex sensor and by extracting the muscle signals of hand. The
+    robotic hand can also be used for multiple tasks such as bomb diffusion, aid for needy people, surgical
+    purposes etc.
