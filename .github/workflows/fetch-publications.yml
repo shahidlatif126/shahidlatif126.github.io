@@ -1,0 +1,61 @@
+# Collects DOIs, links and abstracts for your publications and saves them to _data/pub_meta.yml.
+# Runs when you click "Run workflow" (Actions tab), and automatically whenever _data/publications.yml changes.
+name: Fetch publication details
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Fetch again for every paper (not only new ones)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["_data/publications.yml"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: fetch-publications
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Fetch DOIs and abstracts
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+        run: python scripts/fetch_metadata.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Save results
+        run: |
+          if git diff --quiet -- _data/pub_meta.yml; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_ENV"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add _data/pub_meta.yml
+            git commit -m "Update publication details (DOIs and abstracts)"
+            git push
+            echo "changed=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Rebuild the website
+        if: env.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
