@@ -1,4 +1,24 @@
 # Google Scholar metrics, updated automatically every week by
 # .github/workflows/update-scholar.yml (via SerpApi). You do not need to edit this file.
-# It is empty until the first update runs; the badge stays hidden until then.
-{}
+citations: 2617
+citations_since: 2595
+h_index: 18
+h_index_since: 18
+i10_index: 23
+i10_index_since: 23
+since_year: 2021
+per_year:
+- year: 2021
+  citations: 87
+- year: 2022
+  citations: 256
+- year: 2023
+  citations: 397
+- year: 2024
+  citations: 566
+- year: 2025
+  citations: 628
+- year: 2026
+  citations: 631
+updated: '2026-12-05'
+profile_url: https://scholar.google.com/citations?user=CThRoJQAAAAJ&hl=en
