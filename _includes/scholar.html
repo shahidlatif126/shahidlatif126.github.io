@@ -1,0 +1,47 @@
+{% comment %}
+  Google Scholar badge on the Home page. Numbers come from _data/scholar.yml,
+  which the weekly "Update Google Scholar metrics" tool fills in. Hidden until the first update.
+{% endcomment %}
+{% assign gs = site.data.scholar %}
+{% if gs and gs.citations %}
+<a class="scholar" href="{{ gs.profile_url }}" target="_blank" rel="noopener" aria-label="Google Scholar profile: {{ gs.citations }} citations, h-index {{ gs.h_index }}, i10-index {{ gs.i10_index }}">
+  <span class="scholar__brand">
+    <span class="scholar__logo">{% include icon.html name="scholar" %}</span>
+    <span class="scholar__head">
+      <span class="scholar__name">Google Scholar</span>
+      <span class="scholar__updated">Updated {{ gs.updated | date: "%-d %b %Y" }}</span>
+    </span>
+  </span>
+
+  <span class="scholar__metrics">
+    <span class="scholar__metric">
+      <span class="scholar__value"><span class="count" data-target="{{ gs.citations }}">{{ gs.citations }}</span></span>
+      <span class="scholar__label">Citations</span>
+      {% if gs.citations_since %}<span class="scholar__since">{{ gs.citations_since }} since {{ gs.since_year }}</span>{% endif %}
+    </span>
+    <span class="scholar__metric">
+      <span class="scholar__value"><span class="count" data-target="{{ gs.h_index }}">{{ gs.h_index }}</span></span>
+      <span class="scholar__label">h-index</span>
+      {% if gs.h_index_since %}<span class="scholar__since">{{ gs.h_index_since }} since {{ gs.since_year }}</span>{% endif %}
+    </span>
+    <span class="scholar__metric">
+      <span class="scholar__value"><span class="count" data-target="{{ gs.i10_index }}">{{ gs.i10_index }}</span></span>
+      <span class="scholar__label">i10-index</span>
+      {% if gs.i10_index_since %}<span class="scholar__since">{{ gs.i10_index_since }} since {{ gs.since_year }}</span>{% endif %}
+    </span>
+  </span>
+
+  {% if gs.per_year and gs.per_year.size > 1 %}
+  {% assign top = gs.per_year | sort: "citations" | last %}
+  {% assign skip = gs.per_year.size | minus: 8 %}{% if skip < 0 %}{% assign skip = 0 %}{% endif %}
+  <span class="scholar__chart" aria-hidden="true" title="Citations per year">
+    {% for g in gs.per_year offset: skip %}
+      {% assign h = g.citations | times: 100 | divided_by: top.citations %}{% if h < 4 %}{% assign h = 4 %}{% endif %}
+      <span class="scholar__bar"><span style="height: {{ h }}%"></span><small>’{{ g.year | append: '' | slice: 2, 2 }}</small></span>
+    {% endfor %}
+  </span>
+  {% endif %}
+
+  <span class="scholar__cta">View profile{% include icon.html name="external" %}</span>
+</a>
+{% endif %}

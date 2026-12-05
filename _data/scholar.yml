@@ -1,0 +1,4 @@
+# Google Scholar metrics, updated automatically every week by
+# .github/workflows/update-scholar.yml (via SerpApi). You do not need to edit this file.
+# It is empty until the first update runs; the badge stays hidden until then.
+{}
