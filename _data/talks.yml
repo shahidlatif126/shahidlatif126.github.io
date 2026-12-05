@@ -21,6 +21,7 @@
 - acronym: IEEE VTC2026-Fall
   name: IEEE 104th Vehicular Technology Conference
   dates: 6–9 September 2026
+  venue: The Hilton Boston Park Plaza
   city: Boston, MA, USA
   photo: boston-vtc2026.jpg
   landmark: Leonard P. Zakim Bridge and the Boston skyline
@@ -40,6 +41,7 @@
 - acronym: IEEE ICC 2026
   name: IEEE International Conference on Communications
   dates: 24–28 May 2026
+  venue: Scottish Event Campus (SEC)
   city: Glasgow, Scotland, UK
   photo: glasgow-icc2026.jpg
   landmark: The SEC Armadillo and Finnieston Crane on the River Clyde, Glasgow
@@ -49,6 +51,7 @@
 - acronym: IEEE ITNAC 2025
   name: 35th IEEE International Telecommunication Networks and Applications Conference
   dates: 26–28 November 2025
+  venue: University of Canterbury
   city: Christchurch, New Zealand
   photo: christchurch-itnac2025.jpg
   landmark: Peacock Fountain and the Arts Centre, Christchurch
@@ -59,6 +62,7 @@
 - acronym: IEEE FMLDS 2025
   name: IEEE International Conference on Future Machine Learning and Data Science
   dates: 2–5 November 2025
+  venue: Holiday Inn La Mirada - Buena Park
   city: Los Angeles, USA
   photo: los-angeles-fmlds2025.jpg
   landmark: Griffith Observatory, Los Angeles
@@ -68,6 +72,7 @@
 - acronym: KES 2025
   name: 29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems
   dates: 10–12 September 2025
+  venue: Ritsumeikan University - Osaka Ibaraki Campus (OIC)
   city: Osaka, Japan
   photo: osaka-kes2025.jpg
   landmark: Osaka Castle
@@ -87,6 +92,7 @@
 - acronym: IEEE FNWF 2024
   name: IEEE Future Networks World Forum
   dates: 15–17 October 2024
+  venue: Raffles Dubai
   city: Dubai, UAE
   photo: dubai-fnwf2024.jpg
   landmark: Burj Khalifa and the Dubai skyline
